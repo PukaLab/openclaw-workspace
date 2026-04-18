@@ -122,6 +122,16 @@ No introducir tiers/routing A-B-C mientras solo exista un modelo
 disponible vía OAuth. Cuando aparezcan modelos adicionales,
 retomar el diseño de routing con datos reales.
 
+### 2026-04-18: Memory search semántica diferida
+OAuth Codex no expone embedding models. Mantener búsqueda
+léxica/FTS mientras MEMORY.md sea pequeño. Revisitar cuando
+MEMORY.md supere 20 KB o cuando aparezcan quejas concretas
+sobre queries que FTS falla en resolver. Opciones
+contempladas en orden de preferencia futura: (a) embedding
+model local vía Ollama con nomic-embed-text o similar,
+(b) text-embedding-3-small con API key separada. No activar
+sin disparador claro.
+
 ### 2026-04-18: Principio de especialización por función
 Los subagentes especializan por función cognitiva, no por dominio
 temático. Proyectos concretos viven como entradas en este archivo,

@@ -1,0 +1,39 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Active runtime config backups / local mutable state
+openclaw.json.bak*
+exec-approvals.json
+
+# Runtime state
+agents/
+credentials/
+delivery-queue/
+devices/
+identity/
+logs/
+memory/
+tasks/
+telegram/
+canvas/
+extensions/
+
+# Optional local skills, unless explicitly curated later
+skills/
+
+# Workspace transient state
+workspace/.git/
+workspace/state/
+workspace/.openclaw/
+
+# Common runtime / DB artifacts
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+*.lock
+*.jsonl
+*.tmp
+*.swp
+.DS_Store

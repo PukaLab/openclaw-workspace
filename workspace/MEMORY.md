@@ -138,6 +138,14 @@ temático. Proyectos concretos viven como entradas en este archivo,
 no como subagentes nuevos. Esto evita proliferación de agentes y
 mantiene la arquitectura escalable.
 
+### 2026-04-18: Deuda técnica tras migración de repo raíz
+Tras migrar el repo a /data/.openclaw, la búsqueda de memoria
+sigue disponible por FTS, pero `openclaw status --deep` mostró
+momentáneamente `Memory: 0 files · 0 chunks`. Conviene verificar
+en la próxima sesión si el índice builtin vuelve a incluir
+workspace/MEMORY.md de forma estable o si necesita reindexado
+manual.
+
 ## Mantenimiento
 Revisar este archivo periódicamente para:
 - quitar ruido que ya no sea útil

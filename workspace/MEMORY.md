@@ -146,6 +146,16 @@ en la próxima sesión si el índice builtin vuelve a incluir
 workspace/MEMORY.md de forma estable o si necesita reindexado
 manual.
 
+### 2026-04-18: Fase de hardening completada
+Sistema Puka operativo al nivel de configuración base: identidad,
+valores, contexto de usuario, arquitectura multi-agente, memoria
+curada, seguridad hardened, secretos en .env, workspace trimeado,
+compaction nativa activa, versionado git unificado. Próxima fase
+constructiva: scout como primer subagente funcional, approach
+prototipo manual antes de infraestructura persistente. No
+introducir features adicionales al sistema base hasta que scout
+esté validado en uso real.
+
 ## Mantenimiento
 Revisar este archivo periódicamente para:
 - quitar ruido que ya no sea útil

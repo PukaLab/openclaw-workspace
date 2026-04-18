@@ -156,6 +156,33 @@ prototipo manual antes de infraestructura persistente. No
 introducir features adicionales al sistema base hasta que scout
 esté validado en uso real.
 
+### 2026-04-19: Excepción consciente para voz local y stack STT
+JC autorizó una excepción explícita a la regla práctica de no
+introducir features nuevas antes de validar scout, solo para
+habilitar transcripción local de notas de voz por Telegram. La
+stack aprobada queda restringida a local CLI, sin proveedores de
+pago ni STT remotos. Implementación inicial: `whisper-cli` de
+`ggml-org/whisper.cpp` compilado localmente, commit de config
+`0d08367`, modelo `ggml-base-q5_1.bin` (SHA-256
+`422f1ae452ade6f30a004d7e5c6a43195e4433bc370bf23fac9cc591f01a8898`),
+ruta `/data/.openclaw/models/whisper/ggml-base-q5_1.bin`.
+Parámetros base duraderos: español, 2 hilos, `-nt`, prompt
+biomédico en prosa. Criterio de upgrade ya acordado: si en las
+primeras 10 notas reales aparecen 2 o más errores clínicamente
+relevantes, subir automáticamente a `small-q5_1`. Revertir la
+configuración quitando `tools.media.audio` de `openclaw.json` y
+retirando el binario/modelo local.
+
+### 2026-04-19: ffmpeg estático local para Telegram voice notes
+Para decodificar `.ogg`/Opus de Telegram sin depender de apt ni
+Homebrew, usar binario estático oficial de johnvansickle.com.
+Versión validada: `ffmpeg version 7.0.2-static`, instalada el
+2026-04-19 en `/data/linuxbrew/.linuxbrew/bin/ffmpeg` y
+`/data/linuxbrew/.linuxbrew/bin/ffprobe`, con verificación MD5 del
+tarball antes de extraer. Esta capa permite conversión local a WAV
+16 kHz mono previa a `whisper-cli` y mantiene todo el pipeline STT
+local y reproducible.
+
 ## Mantenimiento
 Revisar este archivo periódicamente para:
 - quitar ruido que ya no sea útil

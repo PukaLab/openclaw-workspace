@@ -1,0 +1,118 @@
+{
+  "update": {
+    "channel": "stable",
+    "checkOnStart": false
+  },
+  "browser": {
+    "headless": true,
+    "noSandbox": true,
+    "defaultProfile": "openclaw"
+  },
+  "commands": {
+    "bash": true,
+    "native": "auto",
+    "nativeSkills": "auto",
+    "restart": true
+  },
+  "tools": {
+    "profile": "full",
+    "elevated": {
+      "enabled": true
+    }
+  },
+  "agents": {
+    "list": [
+      {
+        "id": "main",
+        "name": "main"
+      }
+    ],
+    "defaults": {
+      "workspace": "/data/.openclaw/workspace",
+      "model": {
+        "primary": "openai-codex/gpt-5.4"
+      },
+      "models": {
+        "openai-codex/gpt-5.4": {}
+      },
+      "thinkingDefault": "low",
+      "compaction": {
+        "mode": "safeguard",
+        "identifierPolicy": "strict",
+        "memoryFlush": {
+          "enabled": true,
+          "softThresholdTokens": 4000
+        }
+      }
+    }
+  },
+  "gateway": {
+    "mode": "local",
+    "controlUi": {
+      "allowedOrigins": [
+        "http://localhost:18789",
+        "http://127.0.0.1:18789"
+      ]
+    },
+    "auth": {
+      "mode": "token",
+      "token": "${OPENCLAW_GATEWAY_TOKEN}",
+      "rateLimit": {
+        "maxAttempts": 10,
+        "windowMs": 60000,
+        "lockoutMs": 300000
+      }
+    },
+    "remote": {
+      "token": "${OPENCLAW_GATEWAY_TOKEN}"
+    }
+  },
+  "plugins": {
+    "entries": {
+      "browser": {
+        "enabled": true
+      },
+      "openai": {
+        "enabled": true
+      }
+    }
+  },
+  "skills": {
+    "load": {
+      "extraDirs": [
+        "/data/.openclaw/skills"
+      ]
+    },
+    "entries": {
+      "hhmail": {
+        "enabled": true
+      }
+    }
+  },
+  "models": {
+    "mode": "merge"
+  },
+  "hooks": {
+    "token": "${OPENCLAW_HOOKS_TOKEN}"
+  },
+  "meta": {
+    "lastTouchedAt": "2026-04-18T18:23:37.356Z",
+    "lastTouchedVersion": "2026.4.12"
+  },
+  "auth": {
+    "profiles": {
+      "openai-codex:jcarloshurtado@gmail.com": {
+        "provider": "openai-codex",
+        "mode": "oauth"
+      }
+    }
+  },
+  "channels": {
+    "telegram": {
+      "botToken": "${TELEGRAM_BOT_TOKEN}",
+      "dmPolicy": "pairing",
+      "groupPolicy": "allowlist",
+      "enabled": true
+    }
+  }
+}

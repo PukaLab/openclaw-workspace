@@ -49,11 +49,29 @@ NotebookLM, Consensus, Stanford STORM, OpenEvidence, Rayyan.
 aprendizaje).
 - Privacidad: Proton Mail, SimpleLogin Premium, 1Password.
 
-### Áreas de interés científico
-- Diagnóstico molecular de infecciones del SNC.
-- Epidemiología de enfermedades infecciosas.
-- Medicina basada en evidencia y metodología STARD para estudios
-de exactitud diagnóstica.
+### Áreas de interés científico y clínico
+- Medicina interna y enfermedades infecciosas.
+- Microbiología clínica: bacteriología, virología, micología,
+parasitología.
+- VIH, tuberculosis, sepsis, resistencia antimicrobiana,
+meningitis y encefalitis.
+- Métodos diagnósticos microbiológicos: cultivo, serología,
+genómica, proteómica, NGS.
+- Inmunología, patología, medicina tropical.
+- Epidemiología, bioestadística, salud pública.
+- IA y machine learning aplicados a medicina, data science,
+data mining.
+- Medicina basada en evidencia y metodología EQUATOR.
+
+### Ámbitos de actividad
+- Investigación biomédica activa en las áreas arriba listadas.
+- Clínica: actividad asistencial en microbiología clínica.
+- Docencia: profesor de la Facultat de Medicina i Ciències de la
+Salut, Universitat de Barcelona.
+- Formación de residentes: participación en la formación de
+residentes de microbiología clínica.
+- Peritaje médico: en formación activa, trabajo pericial como
+actividad en desarrollo.
 
 ## Preferencias visibles y estables
 - Nivel de autonomía esperado: alto en ejecución de tareas

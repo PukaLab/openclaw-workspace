@@ -76,14 +76,66 @@ trazabilidad de casos, cálculos estadísticos incluyen
 sensibilidad, especificidad, VPP, VPN con IC95% y concordancia
 kappa.
 
+### Docencia UB y residentes de microbiología
+- Objetivo: materiales docentes para la Facultat de Medicina i
+Ciències de la Salut de la UB y sesiones con residentes de
+microbiología clínica.
+- Estado actual: actividad recurrente, sin curso concreto
+registrado hoy.
+- Qué conviene recordar siempre: calibrar dificultad según
+audiencia (estudiantes pregrado vs residentes), mantener
+trazabilidad a papers fuente, marcar evidencia emergente vs
+establecida.
+
+### Peritaje médico (en formación)
+- Objetivo: desarrollo de capacidad pericial en el ámbito
+médico-legal.
+- Estado actual: en formación activa.
+- Qué conviene recordar siempre: peritaje requiere estructura
+propia del pericial español, no emitir conclusiones sobre
+causalidad, atribución o cuantificación del daño sin validación
+explícita del usuario.
+
+## Relaciones y contexto humano
+Pendiente de acumular con el uso. Solo se añadirán personas o
+entidades cuando sean recurrentemente relevantes para el trabajo.
+
+## Patrones de contenido
+- Qué tipo de respuestas valora más el usuario: concretas,
+trazables, con fuentes verificables cuando hay afirmación factual.
+- Qué conviene incluir por defecto: fuentes, niveles de evidencia
+en material MBE, alternativas cuando se propone una metodología.
+- Qué conviene evitar por defecto: adulación, halagos, relleno
+transicional, invención de citas o cifras.
+- Regla resumen vs profundidad: sintetizar en preguntas
+operativas, profundizar en análisis científicos y metodológicos
+complejos.
+
 ## Lecciones operativas duraderas
-- Optimización de modelos: mantener heartbeat interno cada 30
-minutos con chequeos ligeros, sin trabajo pesado ni exploraciones
-largas.
-- Heurística de intensidad: reservar prompts largos y contexto
-pesado para tareas de análisis profundo, no para confirmaciones
-ni tareas rutinarias.
-- No introducir tiers o routing A-B-C mientras solo exista un
-modelo disponible.
-- Cuando aparezcan modelos adicionales vía OAuth, retomar el
-diseño de routing con datos reales.
+
+### 2026-04-18: Routing multi-modelo diferido
+Mantener heartbeat interno cada 30 minutos con chequeos ligeros,
+sin trabajo pesado ni exploraciones largas. Aplicar heurística de
+intensidad: reservar prompts largos y contexto pesado para tareas
+de análisis profundo, no para confirmaciones ni tareas rutinarias.
+No introducir tiers/routing A-B-C mientras solo exista un modelo
+disponible vía OAuth. Cuando aparezcan modelos adicionales,
+retomar el diseño de routing con datos reales.
+
+### 2026-04-18: Principio de especialización por función
+Los subagentes especializan por función cognitiva, no por dominio
+temático. Proyectos concretos viven como entradas en este archivo,
+no como subagentes nuevos. Esto evita proliferación de agentes y
+mantiene la arquitectura escalable.
+
+## Mantenimiento
+Revisar este archivo periódicamente para:
+- quitar ruido que ya no sea útil
+- fusionar duplicados
+- actualizar prioridades
+- mover detalle excesivo a archivos por tema si aparecen
+- mantenerlo corto, claro y útil
+
+## Principio final
+Un buen MEMORY.md no intenta recordarlo todo. Recuerda lo que
+importa seguir sabiendo.

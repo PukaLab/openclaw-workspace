@@ -18,6 +18,36 @@
     "profile": "full",
     "elevated": {
       "enabled": true
+    },
+    "media": {
+      "audio": {
+        "enabled": true,
+        "maxBytes": 20971520,
+        "timeoutSeconds": 45,
+        "language": "es",
+        "echoTranscript": true,
+        "echoFormat": "📝 Transcribí: \"{transcript}\"",
+        "models": [
+          {
+            "type": "cli",
+            "command": "whisper-cli",
+            "timeoutSeconds": 45,
+            "language": "es",
+            "args": [
+              "-m",
+              "/data/.openclaw/models/whisper/ggml-base-q5_1.bin",
+              "-l",
+              "es",
+              "-t",
+              "2",
+              "-nt",
+              "--prompt",
+              "Microbiología clínica y enfermedades infecciosas. Hemocultivo, urocultivo, coprocultivo, tinción de Gram, bacilos gramnegativos, cocos grampositivos, antibiograma, multirresistente y resistencia antimicrobiana. Síndromes clínicos y muestras. Meningitis, encefalitis, sepsis, bacteriemia, fungemia, LCR o líquido cefalorraquídeo. Técnicas y plataformas diagnósticas. PCR múltiple, panel sindrómico, QIAstat-Dx, BioFire, FilmArray, MALDI-TOF, secuenciación, metagenómica, NGS y serología. Métricas diagnósticas y evaluación metodológica. Sensibilidad, especificidad, valor predictivo positivo, valor predictivo negativo, razón de verosimilitud, curva ROC, AUC, kappa de Cohen e intervalo de confianza del 95 por ciento. Checklists y marcos EQUATOR. STARD, QUADAS-2, GRADE, ROBINS-I, RoB-2, AMSTAR-2, PROBAST, CONSORT, PRISMA, STROBE y TRIPOD. Antibióticos y antifúngicos de uso habitual. Ceftriaxona, meropenem, vancomicina, linezolid, colistina, voriconazol, posaconazol, anidulafungina y caspofungina. Patógenos frecuentes en microbiología clínica. Staphylococcus aureus, Staphylococcus epidermidis, Streptococcus pneumoniae, Enterococcus faecium, Enterococcus faecalis, Escherichia coli, Klebsiella pneumoniae, Pseudomonas aeruginosa, Enterobacter cloacae, Mycobacterium tuberculosis, Candida albicans, Candida auris y Aspergillus fumigatus. Patógenos del panel sindrómico de meningitis y encefalitis. Neisseria meningitidis, Haemophilus influenzae, Listeria monocytogenes, herpes simplex, varicela zóster, enterovirus, parechovirus, Cryptococcus neoformans y Pneumocystis jirovecii.",
+              "{{MediaPath}}"
+            ]
+          }
+        ]
+      }
     }
   },
   "agents": {

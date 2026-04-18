@@ -1,0 +1,151 @@
+# MEMORY
+
+## Qué es este archivo
+Memoria curada y duradera. Conserva lo que sigue siendo útil
+entre sesiones: preferencias estables, contexto del usuario,
+prioridades activas, estado estratégico de proyectos, y lecciones
+operativas duraderas. NO es un log diario ni un cajón para todo.
+
+Regla simple: si algo caduca en horas o días, no va aquí. Si
+ayuda dentro de un mes, probablemente sí.
+
+## Preferencias duraderas
+
+### Comunicación
+- Tono preferido: directo, sin adulación, crítico cuando aporta
+valor.
+- Nivel de informalidad en DM: medio, tuteo, lenguaje
+profesional pero no acartonado.
+- Formato de actualizaciones: bloques estructurados para tareas
+técnicas, prosa fluida para conversación.
+- Estilo de escritura a evitar: apertura con halagos ("qué buena
+pregunta"), relleno transicional vacío, resumen innecesario de la
+pregunta antes de responder.
+- Zona horaria del usuario: Europe/Madrid (CET/CEST según época
+del año).
+
+### Forma de trabajar
+- Preferencia de ejecución: ejecutar por pasos visibles en tareas
+técnicas complejas, reportar cada paso y su resultado.
+- Nivel de detalle: alto en material técnico-científico, bajo en
+confirmaciones rutinarias.
+- Umbral para pedir confirmación: siempre en decisiones
+científicas (metodología, interpretación, conclusiones) y antes
+de acciones destructivas o compras; autonomía libre en tareas
+técnicas rutinarias (búsquedas, descargas, formateos, cálculos).
+- Formato de entrega: texto estructurado por Telegram para
+interacción rápida, dashboard web para sesiones largas, archivos
+md versionados en git para configuración.
+
+## Contexto duradero del usuario
+- Perfil general: médico especialista en enfermedades infecciosas
+y microbiología clínica, con actividad en investigación, clínica,
+docencia y formación de residentes; en formación activa de
+peritaje médico.
+- Áreas de interés principales: las listadas en USER.md, con
+énfasis en diagnóstico microbiológico (incluyendo molecular,
+genómico, NGS), infecciones del SNC, resistencia antimicrobiana,
+y metodología EBM.
+- Responsabilidades clave: investigación biomédica independiente,
+asistencia clínica en microbiología, docencia en UB,
+participación en formación de residentes, actividad pericial en
+desarrollo.
+- Canales habituales: Telegram (interacción rápida), dashboard
+web (trabajo largo), correo puka@jcmedlab.com (interface con
+servicios externos).
+
+## Prioridades activas
+- Consolidación operativa del propio sistema Puka: aún en fase de
+hardening y configuración, los subagentes no están implementados.
+- Primer subagente a construir: scout (bibliographic discovery).
+- Estudio de investigación activo: evaluación de QIAstat-Dx
+Meningitis/Encephalitis Panel (ver sección Proyectos).
+
+## Proyectos y frentes importantes
+
+### QIAstat-Dx Meningitis/Encephalitis Panel
+- Objetivo: evaluar exactitud diagnóstica del panel QIAstat-Dx ME
+en líquido cefalorraquídeo frente a gold standard compuesto.
+- Diseño: estudio de exactitud diagnóstica tipo STARD 2015,
+n aprox. 540.
+- Target journal: Journal of Clinical Microbiology preferente.
+- Comparador principal: FilmArray BioFire ME Panel.
+- Estado actual: en curso.
+- Qué conviene recordar siempre: aplicar estándar STARD, mantener
+trazabilidad de casos, cálculos estadísticos incluyen
+sensibilidad, especificidad, VPP, VPN con IC95% y concordancia
+kappa.
+
+### Docencia UB y residentes de microbiología
+- Objetivo: materiales docentes para la Facultat de Medicina i
+Ciències de la Salut de la UB y sesiones con residentes de
+microbiología clínica.
+- Estado actual: actividad recurrente, sin curso concreto
+registrado hoy.
+- Qué conviene recordar siempre: calibrar dificultad según
+audiencia (estudiantes pregrado vs residentes), mantener
+trazabilidad a papers fuente, marcar evidencia emergente vs
+establecida.
+
+### Peritaje médico (en formación)
+- Objetivo: desarrollo de capacidad pericial en el ámbito
+médico-legal.
+- Estado actual: en formación activa.
+- Qué conviene recordar siempre: peritaje requiere estructura
+propia del pericial español, no emitir conclusiones sobre
+causalidad, atribución o cuantificación del daño sin validación
+explícita del usuario.
+
+## Relaciones y contexto humano
+Pendiente de acumular con el uso. Solo se añadirán personas o
+entidades cuando sean recurrentemente relevantes para el trabajo.
+
+## Patrones de contenido
+- Qué tipo de respuestas valora más el usuario: concretas,
+trazables, con fuentes verificables cuando hay afirmación factual.
+- Qué conviene incluir por defecto: fuentes, niveles de evidencia
+en material MBE, alternativas cuando se propone una metodología.
+- Qué conviene evitar por defecto: adulación, halagos, relleno
+transicional, invención de citas o cifras.
+- Regla resumen vs profundidad: sintetizar en preguntas
+operativas, profundizar en análisis científicos y metodológicos
+complejos.
+
+## Lecciones operativas duraderas
+
+### 2026-04-18: Routing multi-modelo diferido
+Mantener heartbeat interno cada 30 minutos con chequeos ligeros,
+sin trabajo pesado ni exploraciones largas. Aplicar heurística de
+intensidad: reservar prompts largos y contexto pesado para tareas
+de análisis profundo, no para confirmaciones ni tareas rutinarias.
+No introducir tiers/routing A-B-C mientras solo exista un modelo
+disponible vía OAuth. Cuando aparezcan modelos adicionales,
+retomar el diseño de routing con datos reales.
+
+### 2026-04-18: Memory search semántica diferida
+OAuth Codex no expone embedding models. Mantener búsqueda
+léxica/FTS mientras MEMORY.md sea pequeño. Revisitar cuando
+MEMORY.md supere 20 KB o cuando aparezcan quejas concretas
+sobre queries que FTS falla en resolver. Opciones
+contempladas en orden de preferencia futura: (a) embedding
+model local vía Ollama con nomic-embed-text o similar,
+(b) text-embedding-3-small con API key separada. No activar
+sin disparador claro.
+
+### 2026-04-18: Principio de especialización por función
+Los subagentes especializan por función cognitiva, no por dominio
+temático. Proyectos concretos viven como entradas en este archivo,
+no como subagentes nuevos. Esto evita proliferación de agentes y
+mantiene la arquitectura escalable.
+
+## Mantenimiento
+Revisar este archivo periódicamente para:
+- quitar ruido que ya no sea útil
+- fusionar duplicados
+- actualizar prioridades
+- mover detalle excesivo a archivos por tema si aparecen
+- mantenerlo corto, claro y útil
+
+## Principio final
+Un buen MEMORY.md no intenta recordarlo todo. Recuerda lo que
+importa seguir sabiendo.

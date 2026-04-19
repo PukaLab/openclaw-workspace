@@ -37,3 +37,11 @@ workspace/.openclaw/
 *.tmp
 *.swp
 .DS_Store
+
+# Local media, models, and compiled/vendor artifacts
+media/
+models/
+vendor/
+*.ogg
+*.wav
+*.bin

@@ -144,5 +144,23 @@
       "groupPolicy": "allowlist",
       "enabled": true
     }
+  },
+  "messages": {
+    "tts": {
+      "auto": "inbound",
+      "mode": "final",
+      "provider": "microsoft",
+      "maxTextLength": 4000,
+      "timeoutMs": 15000,
+      "modelOverrides": {
+        "enabled": false
+      },
+      "microsoft": {
+        "enabled": true,
+        "voice": "es-ES-AlvaroNeural",
+        "lang": "es-ES",
+        "outputFormat": "audio-24khz-48kbitrate-mono-mp3"
+      }
+    }
   }
 }

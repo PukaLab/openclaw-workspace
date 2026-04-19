@@ -102,6 +102,9 @@
       "browser": {
         "enabled": true
       },
+      "microsoft": {
+        "enabled": true
+      },
       "openai": {
         "enabled": true
       }
@@ -155,11 +158,13 @@
       "modelOverrides": {
         "enabled": false
       },
-      "microsoft": {
-        "enabled": true,
-        "voice": "es-ES-AlvaroNeural",
-        "lang": "es-ES",
-        "outputFormat": "audio-24khz-48kbitrate-mono-mp3"
+      "providers": {
+        "microsoft": {
+          "enabled": true,
+          "voice": "es-ES-AlvaroNeural",
+          "lang": "es-ES",
+          "outputFormat": "audio-24khz-48kbitrate-mono-mp3"
+        }
       }
     }
   }

@@ -25,8 +25,7 @@
         "maxBytes": 20971520,
         "timeoutSeconds": 45,
         "language": "es",
-        "echoTranscript": true,
-        "echoFormat": "📝 Transcribí: \"{transcript}\"",
+        "echoTranscript": false,
         "models": [
           {
             "type": "cli",

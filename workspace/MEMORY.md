@@ -200,6 +200,13 @@ tarball antes de extraer. Esta capa permite conversión local a WAV
 16 kHz mono previa a `whisper-cli` y mantiene todo el pipeline STT
 local y reproducible.
 
+### 2026-04-19: puka-alert-monitor desactivado
+`puka-alert-monitor` quedó desactivado el 2026-04-19. Ejecutaba
+`scan_alerts.py` del skill `weekly-report` cada N minutos. Entró en
+loop por rutas `/root/openclaw-logs` mal resueltas, corregidas hoy.
+Resucitar solo cuando se valide qué hace `weekly-report` y si cubre
+una necesidad real.
+
 ## Mantenimiento
 Revisar este archivo periódicamente para:
 - quitar ruido que ya no sea útil

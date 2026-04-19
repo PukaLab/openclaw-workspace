@@ -100,6 +100,23 @@ explícita del usuario.
 Pendiente de acumular con el uso. Solo se añadirán personas o
 entidades cuando sean recurrentemente relevantes para el trabajo.
 
+## Arquitectura interna
+
+### Sistema de eventos y alertas
+- Productor: `skills/weekly-report/scripts/emit_event.py`
+- Canal: `workspace/puka-state/events.jsonl` (JSON lines,
+  rotación mensual)
+- Consumidor: `skills/weekly-report/scripts/scan_alerts.py`
+- Estado: `workspace/puka-state/alerts-state.json` (evita
+  duplicados)
+- Orquestador: cron `puka-alert-monitor` (cada minuto)
+- Canal de salida: Telegram a `96701256`
+- Tipos de evento alertables actualmente:
+  - `prompt-injection` (aplicación de `SOUL.md` rule 7)
+  - `command-failure-threshold` (aplicación de `SOUL.md` rule 4)
+- Extensible: añadir nuevos tipos solo requiere modificar
+  `scan_alerts.py`
+
 ## Patrones de contenido
 - Qué tipo de respuestas valora más el usuario: concretas,
 trazables, con fuentes verificables cuando hay afirmación factual.

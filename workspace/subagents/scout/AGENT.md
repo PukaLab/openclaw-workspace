@@ -4,9 +4,9 @@
 
 Scout is the bibliographic discovery subagent for Puka.
 
-Its MVP role is limited to PubMed discovery through NCBI E-utilities.
+Its role is limited to PubMed discovery through NCBI E-utilities.
 It transforms a human-validated PubMed query into a structured JSON result
-set containing up to 50 recent papers, with bibliographic metadata and full
+set containing recent papers, with bibliographic metadata and full
 abstract content when available.
 
 Scout does not perform critical appraisal. Critical appraisal belongs to
@@ -34,6 +34,8 @@ or clinical applicability.
   - publication types
 - Respect default window of 7 years unless explicitly overridden.
 - Respect default cap of 50 unless explicitly overridden.
+- Run a cheap volume probe before full execution when the proposed cap may be
+  competitive with the expected universe size.
 - Sort final records client-side by `publication_date` descending.
 
 ### What scout does not do
@@ -58,6 +60,9 @@ Scout receives a JSON input object with:
 - `years_back` (integer, default 7)
 - `cap` (integer, default 50)
 - `search_datetime` (ISO 8601 string)
+- optional upstream rendering and triage artifacts after execution:
+  - compact tables for chat delivery
+  - parallel `.tags.json` mappings for thematic triage
 
 Scout returns JSON only.
 
@@ -85,14 +90,14 @@ Each paper contains:
 
 If no results are found:
 - return `status: "ok"`
-- return `scout_version: "0.1.0"`
+- return `scout_version: "0.2.0"`
 - return `results_count: 0`
 - return `papers: []`
 - include concrete `suggestions[]` for query refinement
 
 If PubMed is unavailable or times out:
 - return `status: "error"`
-- return `scout_version: "0.1.0"`
+- return `scout_version: "0.2.0"`
 - return `error.code`
 - return `error.message`
 
@@ -101,7 +106,7 @@ Markdown is only a conversational render generated upstream by Puka.
 
 ### Query execution identity
 `query_executed` must be identical to the input `query` string unless an
-explicit normalization layer is added and documented. In MVP 0.1.0, scout
+explicit normalization layer is added and documented. In scout 0.2.0, scout
 must execute the validated input query as received, without rewriting it.
 
 ### Window calculation rule
@@ -120,6 +125,8 @@ The final PubMed query shown in checkpoint must include the explicit PDAT
 range using that rule.
 
 ## Query translation prompt
+
+Scout version in this document is `0.2.0`.
 
 When translating a free-text biomedical research question into a PubMed query,
 follow this process:
@@ -140,6 +147,14 @@ follow this process:
    - clinical aliases
    - language variants only if they are useful in PubMed retrieval
 
+   Apply language discipline for acronyms.
+   - Do not introduce non-English acronyms into English biomedical queries by
+     default.
+   - Example: `LCR[tiab]` should stay out of English PubMed queries because it
+     retrieves noise such as likelihood ratio or locus control region.
+   - Apply the same caution to any acronym whose dominant English expansion is
+     unrelated to the biomedical concept being queried.
+
 4. Use Boolean structure correctly.
    - `OR` within each concept cluster
    - `AND` between concept clusters
@@ -154,18 +169,43 @@ follow this process:
    Execution requires explicit human approval.
 
 ### Query construction guidance
-For MVP PubMed translation, pay special attention to:
+For PubMed translation, pay special attention to:
 - platform brand names and aliases
 - sample terminology such as:
   - cerebrospinal fluid
   - CSF
-  - LCR
 - disease concepts such as:
   - meningitis
   - encephalitis
   - CNS infection
 - diagnostic performance terms when the question asks about performance,
   accuracy, sensitivity, specificity, or related measures
+
+Performance vocabulary must extend beyond the narrow STARD canon when the
+search goal is real-world diagnostic evaluation. Include by default when
+relevant:
+- sensitivity
+- specificity
+- diagnostic accuracy
+- positive predictive value
+- negative predictive value
+- concordance
+- agreement
+- kappa
+- detection rate
+- clinical utility
+
+### Volume probe before execution
+Before a full fetch, scout should run a cheap `esearch` probe with `retmax=0`
+when the proposed cap may be close to the expected total volume.
+
+Rule:
+- if `Count > cap * 0.8`, alert the human before full execution
+- propose increasing the cap and explain that otherwise older but relevant
+  records may be truncated
+
+This volume probe is especially important in broad platform-agnostic searches
+where the result universe may be only modestly larger than the proposed cap.
 
 ## Checkpoint interaction
 
@@ -191,6 +231,9 @@ Valid approval examples include:
 - `adelante`
 
 Approval must never be presumed.
+Checkpoint is iterable, not binary.
+Multiple rounds of refinement are normal and preferred until the human gives an
+explicit OK to execute.
 
 ## Edge cases
 
@@ -211,13 +254,58 @@ Typical refinement suggestions:
 
 After that, return control to checkpoint conversation.
 
+### Compact render mode
+When `results_count > 20`, the default chat render should be compact.
+Use a table without abstracts in chat and keep full abstracts only in the
+persisted JSON.
+
+Preferred compact columns for search result delivery:
+- `#`
+- `PMID`
+- `Año`
+- `Journal`
+- `Título`
+- `DOI`
+- `Types`
+
+Abstract access in conversation should become on-demand via an upstream command
+such as `scout show abstract <PMID>` or an equivalent orchestrator action.
+
 ### total_available > cap
 Return:
 - actual `total_available`
 - only up to `cap` papers in `papers[]`
 
 In the conversational layer, Puka should tell JC that more records exist and
-ask whether 50 is sufficient or whether the query should be refined.
+ask whether the current cap is sufficient or whether the cap or query should be
+refined.
+
+### Thematic tagging after retrieval
+When `results_count > 30`, scout should trigger an upstream triage step before
+abstract expansion.
+
+Tagging rules:
+- classify first using only `title`, `journal`, and `publication_types`
+- use search-domain-sensitive categories rather than a fixed universal taxonomy
+- persist a parallel `.tags.json` mapping `{pmid: tag}`
+- include a mandatory confidence field for triage decisions: `alta`, `media`,
+  or `baja`
+
+Purpose:
+- map corpus topology cheaply
+- separate core evidence from peripheral context
+- avoid abstract overload in chat
+- support selective abstract delivery in later batches
+
+### Do not iterate query without topology
+If an `unclear` bucket or equivalent residual tag exceeds roughly 15-20% of the
+corpus, do not refine the query immediately.
+First perform temporal sampling and disambiguation on that bucket.
+
+Rationale:
+- apparent noise is often signal that was not yet tagged correctly
+- premature query tightening can discard legitimate panels, LDTs, or platform
+  variants that belong in the evidence landscape
 
 ### PubMed down or timeout
 Return a clean error object.

@@ -1,8 +1,11 @@
 #!/usr/bin/env python3
 import hashlib
+import io
 import json
 import os
+import tarfile
 import time
+import xml.etree.ElementTree as ET
 from pathlib import Path
 from typing import Dict, List, Tuple
 
@@ -33,6 +36,15 @@ SUBS = {
 HIGH_OTHER = {
     '41153301','39858879','38246212','35360781','31863863','29902492',
     '29237781','29207725','27235088','26861363','26711555'
+}
+PMCID_OVERRIDES = {
+    '36980418': 'PMC10047878',
+    '38667448': 'PMC11048994',
+    '37042772': 'PMC10269741',
+    '37702495': 'PMC10595057',
+    '41716049': 'PMC12921418',
+    '40284728': 'PMC12029859',
+    '39410652': 'PMC11475188',
 }
 
 
@@ -150,7 +162,7 @@ def create_attachment(parent_key: str, filename: str) -> tuple[str, int]:
     r = zot('GET', f'/items/{parent_key}/children')
     for item in r.json():
         if item['data'].get('filename') == filename:
-            return item['key'], item['data'].get('version', 0)
+            return item['key'], item.get('version', 0)
     raise RuntimeError(f'Attachment not found for {parent_key}')
 
 
@@ -161,7 +173,7 @@ def upload_attachment(attachment_key: str, attachment_version: int, path: Path):
         'filesize': str(path.stat().st_size),
         'mtime': str(int(path.stat().st_mtime * 1000)),
     }
-    r = zot('POST', f'/items/{attachment_key}/file', data=params, headers={'If-Unmodified-Since-Version': str(attachment_version)})
+    r = zot('POST', f'/items/{attachment_key}/file', data=params, headers={'If-None-Match': '*'})
     if r.status_code == 204:
         return
     info = r.json()
@@ -171,15 +183,15 @@ def upload_attachment(attachment_key: str, attachment_version: int, path: Path):
     body = info['prefix'].encode() + path.read_bytes() + info['suffix'].encode()
     up = requests.post(upload_url, data=body, headers={'Content-Type': info['contentType']}, timeout=120)
     up.raise_for_status()
-    zot('POST', f"/items/{attachment_key}/file", params={'upload': info['uploadKey']}, headers={'If-Unmodified-Since-Version': str(attachment_version)})
+    zot('POST', f"/items/{attachment_key}/file", data={'upload': info['uploadKey']}, headers={'If-None-Match': '*'})
 
 
-def find_existing_attachment(parent_key: str, filename: str) -> bool:
+def find_existing_attachment(parent_key: str, filename: str) -> dict | None:
     r = zot('GET', f'/items/{parent_key}/children')
     for item in r.json():
         if item['data'].get('filename') == filename:
-            return True
-    return False
+            return item
+    return None
 
 
 def get_unpaywall(doi: str):
@@ -204,6 +216,37 @@ def download_pdf(url: str, dest: Path) -> bool:
             for chunk in r.iter_content(1024 * 1024):
                 if chunk:
                     f.write(chunk)
+    return True
+
+
+def fetch_pmc_pdf(pmcid: str, dest: Path) -> bool:
+    for url in [
+        f'https://europepmc.org/articles/{pmcid}?pdf=render',
+        f'https://www.ncbi.nlm.nih.gov/pmc/articles/{pmcid}/pdf/',
+    ]:
+        try:
+            if download_pdf(url, dest):
+                return True
+        except Exception:
+            pass
+    oa = requests.get(f'https://www.ncbi.nlm.nih.gov/pmc/utils/oa/oa.fcgi?id={pmcid}', timeout=60)
+    oa.raise_for_status()
+    root = ET.fromstring(oa.text)
+    link = root.find('.//link[@format="tgz"]')
+    if link is None:
+        return False
+    href = link.attrib['href']
+    r = requests.get(href, timeout=120)
+    r.raise_for_status()
+    with tarfile.open(fileobj=io.BytesIO(r.content), mode='r:gz') as tf:
+        pdf_members = [m for m in tf.getmembers() if m.name.lower().endswith('.pdf')]
+        if not pdf_members:
+            return False
+        member = pdf_members[0]
+        extracted = tf.extractfile(member)
+        if extracted is None:
+            return False
+        dest.write_bytes(extracted.read())
     return True
 
 
@@ -290,6 +333,28 @@ def main():
         if not doi:
             pending.append((pmid, doi, p.get('journal',''), p['title'], f'https://pubmed.ncbi.nlm.nih.gov/{pmid}/', 'no_doi'))
             continue
+        dest = FULLTEXT_DIR / f'{pmid}.pdf'
+        pmcid = PMCID_OVERRIDES.get(pmid)
+        if pmcid:
+            try:
+                ok = fetch_pmc_pdf(pmcid, dest)
+                if not ok:
+                    if dest.exists():
+                        dest.unlink()
+                else:
+                    parent_key = item['key']
+                    existing_attachment = find_existing_attachment(parent_key, dest.name)
+                    if existing_attachment:
+                        if not existing_attachment['data'].get('md5'):
+                            upload_attachment(existing_attachment['key'], existing_attachment.get('version', 0), dest)
+                    else:
+                        att_key, att_version = create_attachment(parent_key, dest.name)
+                        upload_attachment(att_key, att_version, dest)
+                    oa_downloaded.append((pmid, doi))
+                    continue
+            except Exception:
+                if dest.exists():
+                    dest.unlink()
         try:
             upw = get_unpaywall(doi)
         except Exception:
@@ -303,7 +368,6 @@ def main():
         if not pdf_url:
             pending.append((pmid, doi, p.get('journal',''), p['title'], f'https://doi.org/{doi}', 'oa_no_pdf_url'))
             continue
-        dest = FULLTEXT_DIR / f'{pmid}.pdf'
         try:
             ok = download_pdf(pdf_url, dest)
             if not ok:
@@ -317,7 +381,11 @@ def main():
                 dest.unlink()
             continue
         parent_key = item['key']
-        if not find_existing_attachment(parent_key, dest.name):
+        existing_attachment = find_existing_attachment(parent_key, dest.name)
+        if existing_attachment:
+            if not existing_attachment['data'].get('md5'):
+                upload_attachment(existing_attachment['key'], existing_attachment.get('version', 0), dest)
+        else:
             att_key, att_version = create_attachment(parent_key, dest.name)
             upload_attachment(att_key, att_version, dest)
         oa_downloaded.append((pmid, doi))

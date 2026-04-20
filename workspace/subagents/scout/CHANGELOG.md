@@ -1,5 +1,9 @@
 # CHANGELOG
 
+## 0.3.0
+- Added PMC-first open-access retrieval heuristic for full-text workflows: check PMCID first, then Unpaywall by DOI only when PMC is absent or unavailable.
+- Clarified that a PMCID in PubMed metadata is a direct signal of freely accessible full text and should override false-negative DOI-based OA detection.
+
 ## 0.2.0
 - Expanded performance vocabulary for query cluster 4 beyond strict STARD terms, including concordance, agreement, kappa, detection rate, and clinical utility.
 - Added acronym-discipline rule for English PubMed queries, explicitly excluding noisy non-English acronyms such as `LCR[tiab]`.

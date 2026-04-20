@@ -90,14 +90,14 @@ Each paper contains:
 
 If no results are found:
 - return `status: "ok"`
-- return `scout_version: "0.2.0"`
+- return `scout_version: "0.3.0"`
 - return `results_count: 0`
 - return `papers: []`
 - include concrete `suggestions[]` for query refinement
 
 If PubMed is unavailable or times out:
 - return `status: "error"`
-- return `scout_version: "0.2.0"`
+- return `scout_version: "0.3.0"`
 - return `error.code`
 - return `error.message`
 
@@ -106,7 +106,7 @@ Markdown is only a conversational render generated upstream by Puka.
 
 ### Query execution identity
 `query_executed` must be identical to the input `query` string unless an
-explicit normalization layer is added and documented. In scout 0.2.0, scout
+explicit normalization layer is added and documented. In scout 0.3.0, scout
 must execute the validated input query as received, without rewriting it.
 
 ### Window calculation rule
@@ -126,7 +126,7 @@ range using that rule.
 
 ## Query translation prompt
 
-Scout version in this document is `0.2.0`.
+Scout version in this document is `0.3.0`.
 
 When translating a free-text biomedical research question into a PubMed query,
 follow this process:
@@ -323,6 +323,19 @@ If PubMed does not expose individual authors:
 - Respect NCBI rate limits without an API key.
 - Maximum request rate: 3 requests per second.
 - Runner must enforce this with approximately `time.sleep(0.34)` between requests.
+
+- If an upstream OA/full-text retrieval step is invoked, scout must use a
+  PMC-first policy.
+  Retrieval order:
+  1. inspect PubMed/PMC metadata for a PMCID
+  2. if PMCID exists, treat it as direct evidence of freely available full text
+     and attempt PDF retrieval from PMC first
+  3. only if PMC is unavailable or absent, consult Unpaywall by DOI
+
+- Rationale: publisher landing pages and DOI-based OA detectors can miss freely
+  accessible full text that is already available in PubMed Central.
+  A PMCID in PubMed metadata is therefore a stronger first-pass OA signal than
+  Unpaywall alone.
 
 - Do not rely on `esearch sort=pub_date` as the final ordering guarantee.
 - Final ordering must be client-side after record retrieval, using

@@ -46,7 +46,7 @@ metadata. No EBM analysis.
 Critical appraisal of individual evidence using EBM methodology.
 - Mission: structured analysis of papers with available full-text
 using the appropriate appraisal tool by study design.
-- Tool mapping: CASP, QUADAS-2, GRADE, ROBINS-I, RoB-2, AMSTAR-2,
+- Tool mapping: CASP, QUADAS-2, ROBINS-I, RoB-2, AMSTAR-2,
 PROBAST.
 - Absolute rule inherited from SOUL.md: if full-text is not
 accessible, refuses to analyze and returns "INSUFFICIENT
@@ -62,6 +62,8 @@ support, meta-analysis execution or review, and umbrella reviews.
 body of evidence.
 - Output: evidence synthesis with explicit heterogeneity and bias
 assessment.
+- Frameworks at synthesis level include GRADE for certainty of evidence
+by outcome.
 
 ### 4. methodologist (implementation priority: 4)
 Methodological design and biostatistics.

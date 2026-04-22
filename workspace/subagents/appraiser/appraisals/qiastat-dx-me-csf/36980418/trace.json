@@ -1,0 +1,12 @@
+{
+  "appraiser_version": "0.1.0",
+  "pdf_hash_sha256": "6a31ff59a11f693dcb705994e3dcbb93024ece1c386a07f59962378c437ee2c1",
+  "char_count": 37021,
+  "page_count": 10,
+  "tool_info": {
+    "name": "QUADAS-2",
+    "tool_version": "2011",
+    "selection_basis": "analytical and limited clinical evaluation of QIAstat-Dx ME versus FilmArray and reference methods"
+  },
+  "status": "ok"
+}

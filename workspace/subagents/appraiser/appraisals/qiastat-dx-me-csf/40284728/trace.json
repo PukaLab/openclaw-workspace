@@ -1,0 +1,12 @@
+{
+  "appraiser_version": "0.1.0",
+  "pdf_hash_sha256": "726e3d41d7e84caab61a210414a6e298f30e1ef27f5f9654b4e8434e415a8d98",
+  "char_count": 35842,
+  "page_count": 9,
+  "tool_info": {
+    "name": "QUADAS-2",
+    "tool_version": "2011",
+    "selection_basis": "publication_types=Journal Article + design_hint diagnostic_accuracy_study + performance/comparator study context"
+  },
+  "status": "ok"
+}

@@ -1,0 +1,12 @@
+{
+  "appraiser_version": "0.1.0",
+  "pdf_hash_sha256": "22aab33538466c58ac1f0658f1d48dc11f95a0ca00532453c73d1fc935819189",
+  "char_count": 42271,
+  "page_count": 11,
+  "tool_info": {
+    "name": "QUADAS-2",
+    "tool_version": "2011",
+    "selection_basis": "QIAstat-Dx ME used on CSF in a prospective clinical cohort relevant to diagnostic-performance review"
+  },
+  "status": "ok"
+}

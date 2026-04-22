@@ -1,0 +1,252 @@
+{
+  "status": "ok",
+  "appraiser_version": "0.1.0",
+  "pmid": "38206519",
+  "project_tag": "qiastat-dx-me-csf",
+  "appraisal_datetime": "2026-04-22T23:38:00+02:00",
+  "full_text_path": "workspace/subagents/scout/fulltext/38206519.pdf",
+  "full_text_verification": {
+    "text_extracted": true,
+    "char_count": 30537,
+    "pdf_hash_sha256": "71089b8d2b4c175f1d820b8b5e80cd9adacb72b2937bb2ee96deb9fa26d7fe5c"
+  },
+  "tool": {
+    "name": "QUADAS-2",
+    "tool_version": "2011",
+    "selection_basis": "multicenter retrospective diagnostic performance study of QIAstat-Dx ME versus conventional microbiology workflow"
+  },
+  "risk_of_bias": {
+    "patient_selection": {
+      "domain_judgment": "high",
+      "signalling_questions": [
+        {
+          "id": "PS1",
+          "question": "Was a consecutive or random sample of patients enrolled?",
+          "answer": "no",
+          "supporting_citation": {
+            "verbatim_quote": "In the current study, the QS-ME was applied to a retrospective set of 110 cerebrospinal fluid (CSF) samples that had previously been tested positive for one of the QS-ME targets by the current laboratory workflows in two academic medical centers in the Netherlands",
+            "locator": "p.2",
+            "citation_verification": "verified"
+          },
+          "reasoning_note": "La muestra fue retrospectiva y enriquecida con positivos previos, no consecutiva ni aleatoria."
+        },
+        {
+          "id": "PS2",
+          "question": "Was a case-control design avoided?",
+          "answer": "no",
+          "supporting_citation": {
+            "verbatim_quote": "Only the M. pneumoniae QS-ME target could not be evaluated in this study as no M. pneumoniae-positive samples were available.",
+            "locator": "p.2",
+            "citation_verification": "verified"
+          },
+          "reasoning_note": "Se seleccionaron muestras por estado diagnóstico y por target, aproximándose a un diseño artificial/enriquecido."
+        },
+        {
+          "id": "PS3",
+          "question": "Did the study avoid inappropriate exclusions?",
+          "answer": "no",
+          "supporting_citation": {
+            "verbatim_quote": "Only samples with sufficient remnant CSF for testing the QS-ME panel as well as re-testing our current, real-time PCR-based workflow were selected.",
+            "locator": "p.2",
+            "citation_verification": "verified"
+          },
+          "reasoning_note": "La inclusión dependió de remanente suficiente y de positividad previa, con riesgo claro de sesgo de selección."
+        }
+      ]
+    },
+    "index_test": {
+      "domain_judgment": "unclear",
+      "signalling_questions": [
+        {
+          "id": "IT1",
+          "question": "Were the index test results interpreted without knowledge of the results of the reference standard?",
+          "answer": "unclear",
+          "supporting_citation": {
+            "verbatim_quote": "All samples had been previously tested by real-time PCR, IS-pro, culture, or cryptococcal antigen (CrAg) testing in our ISO15189 accredited laboratories as described below.",
+            "locator": "p.2",
+            "citation_verification": "verified"
+          },
+          "reasoning_note": "El QS-ME se aplicó después de conocer resultados previos, pero el paper no declara cegamiento explícito de la lectura."
+        },
+        {
+          "id": "IT2",
+          "question": "If a threshold was used, was it pre-specified?",
+          "answer": "yes",
+          "supporting_citation": {
+            "verbatim_quote": "The assay was performed according to the instructions for use (IFU).",
+            "locator": "p.2",
+            "citation_verification": "verified"
+          },
+          "reasoning_note": "El umbral/call del ensayo comercial estaba preespecificado por fabricante."
+        }
+      ]
+    },
+    "reference_standard": {
+      "domain_judgment": "low",
+      "signalling_questions": [
+        {
+          "id": "RS1",
+          "question": "Is the reference standard likely to correctly classify the target condition?",
+          "answer": "yes",
+          "supporting_citation": {
+            "verbatim_quote": "The results obtained were compared to the results of laboratory-developed real-time PCR assays (LDTs), IS-pro, bacterial culture, and cryptococcal antigen (CrAg) testing.",
+            "locator": "p.1",
+            "citation_verification": "verified"
+          },
+          "reasoning_note": "La referencia se basa en métodos microbiológicos establecidos y acreditados, razonables para clasificación de targets."
+        },
+        {
+          "id": "RS2",
+          "question": "Were the reference standard results interpreted without knowledge of the results of the index test?",
+          "answer": "yes",
+          "supporting_citation": {
+            "verbatim_quote": "All samples had been previously tested by real-time PCR, IS-pro, culture, or cryptococcal antigen (CrAg) testing in our ISO15189 accredited laboratories as described below.",
+            "locator": "p.2",
+            "citation_verification": "verified"
+          },
+          "reasoning_note": "Los resultados de referencia existían previamente al análisis QS-ME."
+        }
+      ]
+    },
+    "flow_and_timing": {
+      "domain_judgment": "high",
+      "signalling_questions": [
+        {
+          "id": "FT1",
+          "question": "Was there an appropriate interval between index test and reference standard?",
+          "answer": "no",
+          "supporting_citation": {
+            "verbatim_quote": "the samples had been collected in 2018 and 2019 and stored at − 80 °C.",
+            "locator": "p.2",
+            "citation_verification": "verified"
+          },
+          "reasoning_note": "El index test se aplicó retrospectivamente tras almacenamiento prolongado."
+        },
+        {
+          "id": "FT2",
+          "question": "Did all patients receive a reference standard?",
+          "answer": "yes",
+          "supporting_citation": {
+            "verbatim_quote": "All samples had been previously tested by real-time PCR, IS-pro, culture, or cryptococcal antigen (CrAg) testing",
+            "locator": "p.2",
+            "citation_verification": "verified"
+          },
+          "reasoning_note": "Todas las muestras incluidas habían pasado por el workflow de referencia."
+        },
+        {
+          "id": "FT3",
+          "question": "Did all patients receive the same reference standard?",
+          "answer": "no",
+          "supporting_citation": {
+            "verbatim_quote": "The results obtained were compared to the results of laboratory-developed real-time PCR assays (LDTs), IS-pro, bacterial culture, and cryptococcal antigen (CrAg) testing.",
+            "locator": "p.1",
+            "citation_verification": "verified"
+          },
+          "reasoning_note": "La referencia fue heterogénea, variando según patógeno."
+        },
+        {
+          "id": "FT4",
+          "question": "Were all patients included in the analysis?",
+          "answer": "no",
+          "supporting_citation": {
+            "verbatim_quote": "Four of the 110 samples tested failed to produce a valid QS-ME result. In the remaining 106 samples",
+            "locator": "p.3",
+            "citation_verification": "verified"
+          },
+          "reasoning_note": "No todas las muestras iniciales se incluyeron en el análisis principal por inválidos y falta de volumen para repetir."
+        }
+      ]
+    },
+    "overall_risk_of_bias": "high"
+  },
+  "applicability": {
+    "patient_selection": {
+      "domain_judgment": "high",
+      "signalling_questions": [
+        {
+          "id": "AP-PS1",
+          "question": "Do the included patients and sampling strategy match the review question for real-world diagnostic accuracy of QIAstat-Dx ME in suspected CNS infection?",
+          "answer": "no",
+          "supporting_citation": {
+            "verbatim_quote": "In the current study, the QS-ME was applied to a retrospective set of 110 cerebrospinal fluid (CSF) samples that had previously been tested positive for one of the QS-ME targets by the current laboratory workflows in two academic medical centers in the Netherlands",
+            "locator": "p.2",
+            "citation_verification": "verified"
+          },
+          "reasoning_note": "La selección retrospectiva enriquecida con positivos previos no representa una cohorte clínica consecutiva."
+        },
+        {
+          "id": "AP-PS2",
+          "question": "Was the case-mix clinically applicable to the review question?",
+          "answer": "no",
+          "supporting_citation": {
+            "verbatim_quote": "Only samples with sufficient remnant CSF for testing the QS-ME panel as well as re-testing our current, real-time PCR-based workflow were selected.",
+            "locator": "p.2",
+            "citation_verification": "verified"
+          },
+          "reasoning_note": "El case-mix quedó condicionado por remanente disponible y positividad previa."
+        }
+      ]
+    },
+    "index_test": {
+      "domain_judgment": "low",
+      "signalling_questions": [
+        {
+          "id": "AP-IT1",
+          "question": "Is the index test, as described, applicable to the review question?",
+          "answer": "yes",
+          "supporting_citation": {
+            "verbatim_quote": "In 2022, a second syndromic panel for ME has been launched, the QIAstat-Dx® ME panel (QS-ME) (Qiagen, Hilden, Germany).",
+            "locator": "p.2",
+            "citation_verification": "verified"
+          },
+          "reasoning_note": "El index test es exactamente el panel QIAstat-Dx ME de interés."
+        },
+        {
+          "id": "AP-IT2",
+          "question": "Was the index test used in a technically relevant way for the review question?",
+          "answer": "yes",
+          "supporting_citation": {
+            "verbatim_quote": "The assay was performed according to the instructions for use (IFU).",
+            "locator": "p.2",
+            "citation_verification": "verified"
+          },
+          "reasoning_note": "El ensayo se realizó conforme a IFU."
+        }
+      ]
+    },
+    "reference_standard": {
+      "domain_judgment": "unclear",
+      "signalling_questions": [
+        {
+          "id": "AP-RS1",
+          "question": "Is the reference standard definition applicable to the review question?",
+          "answer": "yes",
+          "supporting_citation": {
+            "verbatim_quote": "The results obtained were compared to the results of laboratory-developed real-time PCR assays (LDTs), IS-pro, bacterial culture, and cryptococcal antigen (CrAg) testing.",
+            "locator": "p.1",
+            "citation_verification": "verified"
+          },
+          "reasoning_note": "La referencia microbiológica es clínicamente relevante y fuerte para varios targets."
+        },
+        {
+          "id": "AP-RS2",
+          "question": "Does the reference standard allow clinically meaningful interpretation of QIAstat-Dx ME performance for the review question?",
+          "answer": "unclear",
+          "supporting_citation": {
+            "verbatim_quote": "In contrast, the analytical performance of the Cryptococcus target reached a concordance of just 50% when comparing results to cryptococcal culture (n = 4) and 56% when comparing results to CrAg testing (n = 9), raising concerns about analytical sensitivity",
+            "locator": "p.4",
+            "citation_verification": "verified"
+          },
+          "reasoning_note": "La interpretabilidad es buena para varios targets, pero limitada por la heterogeneidad del estándar y la debilidad frente a Cryptococcus."
+        }
+      ]
+    },
+    "overall_applicability": "high"
+  },
+  "global_judgment": {
+    "risk_of_bias": "high",
+    "applicability": "high",
+    "summary": "This multicenter study is relatively robust in microbiological reference methods and multicenter execution, but it remains limited for real-world diagnostic-accuracy inference because it uses a retrospective, reference-positive enriched sample set with remnant-volume selection and delayed testing on stored specimens."
+  },
+  "markdown_render_path": "workspace/subagents/appraiser/appraisals/qiastat-dx-me-csf/38206519/appraisal.md"
+}

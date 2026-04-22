@@ -1,0 +1,252 @@
+{
+  "status": "ok",
+  "appraiser_version": "0.1.0",
+  "pmid": "39892371",
+  "project_tag": "qiastat-dx-me-csf",
+  "appraisal_datetime": "2026-04-23T00:03:00+02:00",
+  "full_text_path": "workspace/subagents/scout/fulltext/39892371.pdf",
+  "full_text_verification": {
+    "text_extracted": true,
+    "char_count": 45746,
+    "pdf_hash_sha256": "c7c2cd7eff77ed722819585c646017aba699cc1b671293b5a1b712eea116db6a"
+  },
+  "tool": {
+    "name": "QUADAS-2",
+    "tool_version": "2011",
+    "selection_basis": "retrospective cohort evaluating QIAstat-Dx ME concordance and exploratory Ct prognostic value in community-acquired meningoencephalitis"
+  },
+  "risk_of_bias": {
+    "patient_selection": {
+      "domain_judgment": "high",
+      "signalling_questions": [
+        {
+          "id": "PS1",
+          "question": "Was a consecutive or random sample of patients enrolled?",
+          "answer": "unclear",
+          "supporting_citation": {
+            "verbatim_quote": "This retrospective observational cohort study included data from both children and adults with suspected meningoencephalitis, in whom CSF samples were sent to the Department of Clinical Microbiology of La Paz University Hospital from October 2019 to August 2023. The primary inclusion criterion was the availability of remaining CSF after routine testing to conduct the QIAstat-Dx® ME test.",
+            "locator": "p.1",
+            "citation_verification": "verified"
+          },
+          "reasoning_note": "Es una cohorte retrospectiva de sospecha clínica, pero no se declara inclusión consecutiva ni aleatoria."
+        },
+        {
+          "id": "PS2",
+          "question": "Was a case-control design avoided?",
+          "answer": "yes",
+          "supporting_citation": {
+            "verbatim_quote": "This retrospective observational cohort study included data from both children and adults with suspected meningoencephalitis",
+            "locator": "p.1",
+            "citation_verification": "verified"
+          },
+          "reasoning_note": "El diseño es de cohorte observacional retrospectiva, no caso-control."
+        },
+        {
+          "id": "PS3",
+          "question": "Did the study avoid inappropriate exclusions?",
+          "answer": "no",
+          "supporting_citation": {
+            "verbatim_quote": "The primary inclusion criterion was the availability of remaining CSF after routine testing to conduct the QIAstat-Dx® ME test. All samples were stored at a temperature of −80◦C from the time of initial diagnosis until the execution of the QIAstat-Dx® ME Panel in August 2023. CSF samples from patients with documented viral meningoencephalitis were not routinely stored at our center. Furthermore, it has been described that multiplex PCR can have lower sensitivity for viral detection compared to commercial PCR [13]. Therefore, we excluded samples with a viral result.",
+            "locator": "pp.1-2",
+            "citation_verification": "verified"
+          },
+          "reasoning_note": "La selección dependió de remanente disponible y además excluyó explícitamente los casos virales, alterando la población objetivo del panel."
+        }
+      ]
+    },
+    "index_test": {
+      "domain_judgment": "unclear",
+      "signalling_questions": [
+        {
+          "id": "IT1",
+          "question": "Were the index test results interpreted without knowledge of the results of the reference standard?",
+          "answer": "unclear",
+          "supporting_citation": {
+            "verbatim_quote": "Finally, we compared the performance of the QIAstat-Dx® ME Panel against routine methods. For this analysis, we also included seven samples from individuals with meningoencephalitis caused by bacterial isolates not covered by the panel to evaluate the potential for cross-detection of bacteria beyond the panel’s coverage. We used FilmArray® or/and culture results as comparators because not all CSF samples evaluated were tested by FilmArray® .",
+            "locator": "p.2",
+            "citation_verification": "verified"
+          },
+          "reasoning_note": "No hay declaración explícita de cegamiento en la lectura del QIAstat respecto a los comparadores."
+        },
+        {
+          "id": "IT2",
+          "question": "If a threshold was used, was it pre-specified?",
+          "answer": "no",
+          "supporting_citation": {
+            "verbatim_quote": "We categorized PCR Ct values into terciles based on prior evidence from other infections [8,9,19,20]. Given our sample size, we grouped the first and second terciles, which represent low Ct values (≤ 30), while the third tercile represents high Ct values (> 30). Participants with a negative value were assigned an artificially high Ct value of 40 for analysis purposes [8].",
+            "locator": "p.2",
+            "citation_verification": "verified"
+          },
+          "reasoning_note": "El umbral analítico-clínico de Ct para estratificación se definió post hoc dentro del estudio, no como threshold prespecificado del test diagnóstico."
+        }
+      ]
+    },
+    "reference_standard": {
+      "domain_judgment": "unclear",
+      "signalling_questions": [
+        {
+          "id": "RS1",
+          "question": "Is the reference standard likely to correctly classify the target condition?",
+          "answer": "yes",
+          "supporting_citation": {
+            "verbatim_quote": "Routine CSF testing for CAM at our center includes Gram stain and bacterial culture on 5% sheep blood agar, chocolate agar, and Brain Heart Infusion broth... Cryptococcal antigen, India ink stain and pneumococcal antigen testing are performed according to clinical/epidemiological suspicion using standard methods. The CSF Biofire FilmArray® ME Panel is routinely conducted upon suspicion of meningoencephalitis with abnormal CSF parameters according to the manufacturer’s instructions.",
+            "locator": "p.2",
+            "citation_verification": "verified"
+          },
+          "reasoning_note": "La referencia es compuesta pero clínicamente razonable, con cultivo, antígenos y FilmArray según práctica rutinaria."
+        },
+        {
+          "id": "RS2",
+          "question": "Were the reference standard results interpreted without knowledge of the results of the index test?",
+          "answer": "yes",
+          "supporting_citation": {
+            "verbatim_quote": "All samples were stored at a temperature of −80◦C from the time of initial diagnosis until the execution of the QIAstat-Dx® ME Panel in August 2023.",
+            "locator": "p.2",
+            "citation_verification": "verified"
+          },
+          "reasoning_note": "Los métodos de rutina/comparadores se realizaron antes del QIAstat retrospectivo, así que la referencia no dependió del index test."
+        }
+      ]
+    },
+    "flow_and_timing": {
+      "domain_judgment": "high",
+      "signalling_questions": [
+        {
+          "id": "FT1",
+          "question": "Was there an appropriate interval between index test and reference standard?",
+          "answer": "no",
+          "supporting_citation": {
+            "verbatim_quote": "All samples were stored at a temperature of −80◦C from the time of initial diagnosis until the execution of the QIAstat-Dx® ME Panel in August 2023.",
+            "locator": "p.2",
+            "citation_verification": "verified"
+          },
+          "reasoning_note": "El QIAstat se aplicó en diferido sobre muestras congeladas, no en el mismo momento del workflow diagnóstico."
+        },
+        {
+          "id": "FT2",
+          "question": "Did all patients receive a reference standard?",
+          "answer": "yes",
+          "supporting_citation": {
+            "verbatim_quote": "Routine CSF testing for CAM at our center includes Gram stain and bacterial culture... The CSF Biofire FilmArray® ME Panel is routinely conducted upon suspicion of meningoencephalitis with abnormal CSF parameters",
+            "locator": "p.2",
+            "citation_verification": "verified"
+          },
+          "reasoning_note": "Todos los incluidos pasaron por evaluación rutinaria microbiológica."
+        },
+        {
+          "id": "FT3",
+          "question": "Did all patients receive the same reference standard?",
+          "answer": "no",
+          "supporting_citation": {
+            "verbatim_quote": "We used FilmArray® or/and culture results as comparators because not all CSF samples evaluated were tested by FilmArray® .",
+            "locator": "p.2",
+            "citation_verification": "verified"
+          },
+          "reasoning_note": "No hubo estándar uniforme para todos los participantes."
+        },
+        {
+          "id": "FT4",
+          "question": "Were all patients included in the analysis?",
+          "answer": "unclear",
+          "supporting_citation": {
+            "verbatim_quote": "Frozen CSF from 30 individuals with suspected CAM were analyzed using the QIAstat-Dx® ME Panel.",
+            "locator": "p.1",
+            "citation_verification": "verified"
+          },
+          "reasoning_note": "Se reportan 30 analizados, pero el flujo desde la población fuente hasta esos 30 depende de remanente y almacenamiento, sin diagrama detallado de pérdidas."
+        }
+      ]
+    },
+    "overall_risk_of_bias": "high"
+  },
+  "applicability": {
+    "patient_selection": {
+      "domain_judgment": "high",
+      "signalling_questions": [
+        {
+          "id": "AP-PS1",
+          "question": "Do the included patients and sampling strategy match the review question for real-world diagnostic accuracy of QIAstat-Dx ME in suspected CNS infection?",
+          "answer": "no",
+          "supporting_citation": {
+            "verbatim_quote": "CSF samples from patients with documented viral meningoencephalitis were not routinely stored at our center. Furthermore, it has been described that multiplex PCR can have lower sensitivity for viral detection compared to commercial PCR [13]. Therefore, we excluded samples with a viral result.",
+            "locator": "p.2",
+            "citation_verification": "verified"
+          },
+          "reasoning_note": "La exclusión sistemática de casos virales distorsiona de forma importante la población diana de un panel sindrómico ME."
+        },
+        {
+          "id": "AP-PS2",
+          "question": "Was the case-mix clinically applicable to the review question?",
+          "answer": "no",
+          "supporting_citation": {
+            "verbatim_quote": "The primary inclusion criterion was the availability of remaining CSF after routine testing to conduct the QIAstat-Dx® ME test.",
+            "locator": "p.1",
+            "citation_verification": "verified"
+          },
+          "reasoning_note": "El case-mix quedó condicionado por disponibilidad de remanente, lo que limita representatividad clínica."
+        }
+      ]
+    },
+    "index_test": {
+      "domain_judgment": "low",
+      "signalling_questions": [
+        {
+          "id": "AP-IT1",
+          "question": "Is the index test, as described, applicable to the review question?",
+          "answer": "yes",
+          "supporting_citation": {
+            "verbatim_quote": "The QIAstat-Dx® ME allows detection of eight bacterial pathogenic targets ... one fungal group ... and six viral pathogens",
+            "locator": "p.2",
+            "citation_verification": "verified"
+          },
+          "reasoning_note": "El index test es exactamente el panel QIAstat-Dx ME de interés."
+        },
+        {
+          "id": "AP-IT2",
+          "question": "Was the index test used in a clinically relevant way for the review question?",
+          "answer": "yes",
+          "supporting_citation": {
+            "verbatim_quote": "The QIAstat-Dx® ME (Qiagen® GmbH, Hilden, Germany) was used according to the manufacturer’s instructions with QIAstat-Dx® Analyzer 1.0",
+            "locator": "p.2",
+            "citation_verification": "verified"
+          },
+          "reasoning_note": "El panel se ejecutó conforme a IFU y además se explotan los Ct, que son una salida propia y relevante del sistema."
+        }
+      ]
+    },
+    "reference_standard": {
+      "domain_judgment": "unclear",
+      "signalling_questions": [
+        {
+          "id": "AP-RS1",
+          "question": "Is the reference standard definition applicable to the review question?",
+          "answer": "yes",
+          "supporting_citation": {
+            "verbatim_quote": "Routine CSF testing for CAM at our center includes Gram stain and bacterial culture ... Cryptococcal antigen, India ink stain and pneumococcal antigen testing are performed according to clinical/epidemiological suspicion ... The CSF Biofire FilmArray® ME Panel is routinely conducted upon suspicion of meningoencephalitis with abnormal CSF parameters",
+            "locator": "p.2",
+            "citation_verification": "verified"
+          },
+          "reasoning_note": "La referencia refleja práctica clínica real y es razonable para múltiples patógenos."
+        },
+        {
+          "id": "AP-RS2",
+          "question": "Does the reference standard allow clinically meaningful interpretation of QIAstat-Dx ME performance for the review question?",
+          "answer": "unclear",
+          "supporting_citation": {
+            "verbatim_quote": "We used FilmArray® or/and culture results as comparators because not all CSF samples evaluated were tested by FilmArray® .",
+            "locator": "p.2",
+            "citation_verification": "verified"
+          },
+          "reasoning_note": "La interpretación es clínicamente útil, pero queda limitada por el uso de comparadores no uniformes entre participantes."
+        }
+      ]
+    },
+    "overall_applicability": "high"
+  },
+  "global_judgment": {
+    "risk_of_bias": "high",
+    "applicability": "high",
+    "summary": "This study is clinically more relevant than several earlier analytical evaluations because it uses a retrospective cohort of suspected community-acquired meningoencephalitis, but inference for full syndromic diagnostic accuracy remains limited by remnant-sample selection, exclusion of viral cases, retrospective frozen-sample testing, and heterogeneous comparators."
+  },
+  "markdown_render_path": "workspace/subagents/appraiser/appraisals/qiastat-dx-me-csf/39892371/appraisal.md"
+}

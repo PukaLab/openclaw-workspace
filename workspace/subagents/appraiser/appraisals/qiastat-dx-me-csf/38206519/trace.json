@@ -1,0 +1,12 @@
+{
+  "appraiser_version": "0.1.0",
+  "pdf_hash_sha256": "71089b8d2b4c175f1d820b8b5e80cd9adacb72b2937bb2ee96deb9fa26d7fe5c",
+  "char_count": 30537,
+  "page_count": 6,
+  "tool_info": {
+    "name": "QUADAS-2",
+    "tool_version": "2011",
+    "selection_basis": "multicenter retrospective diagnostic performance study of QIAstat-Dx ME versus conventional microbiology workflow"
+  },
+  "status": "ok"
+}

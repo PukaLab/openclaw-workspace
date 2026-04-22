@@ -1,0 +1,12 @@
+{
+  "appraiser_version": "0.1.0",
+  "pdf_hash_sha256": "20584c749db61e063c0594a6d2162455abb9f05b38766ee4fd7b26c0234088bc",
+  "char_count": 40871,
+  "page_count": 12,
+  "tool_info": {
+    "name": "QUADAS-2",
+    "tool_version": "2011",
+    "selection_basis": "diagnostic accuracy study of QIAstat-Dx ME on CSF against conventional methods/clinical diagnosis"
+  },
+  "status": "ok"
+}

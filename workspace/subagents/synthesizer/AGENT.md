@@ -42,6 +42,10 @@ Optional:
 - prisma_mode: boolean (activates PRISMA flow tracking)
 - target_journal: string (stored in manifest, used by writer downstream)
 
+## Dependencies
+- `requests`
+- `pypdf` for ad-hoc full-text PDF extraction when synthesizer must extract reported accuracy metrics directly from article PDFs before GRADE-DTA work.
+
 ## Outputs
 All outputs written to syntheses/<project_tag>/:
 
@@ -146,3 +150,4 @@ Synthesizer never auto-commits or auto-finalizes any artifact.
 4.One checkpoint confirmation before each major step.
 5. Git commit after each approved output artifact, with descriptive message.
 6. YAGNI: no features, dependencies, or outputs not defined in this AGENT.md.
+7. When extracting accuracy data directly from full-text PDFs, treat `pypdf` extraction as a convenience layer for reading the article text, not as a source of inferred data; every metric must still be verified against the paper text/tables.

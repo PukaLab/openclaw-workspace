@@ -117,6 +117,20 @@ entidades cuando sean recurrentemente relevantes para el trabajo.
 - Extensible: añadir nuevos tipos solo requiere modificar
   `scan_alerts.py`
 
+### Gestión de secretos
+- Corrección: existen dos archivos `.env` distintos con propósitos
+  distintos.
+- `/docker/openclaw-fktl/.env` (host): 4 variables `PORT`, `TZ`,
+  `OPENCLAW_GATEWAY_TOKEN`, `TRAEFIK_HOST`. Este lo carga
+  `docker-compose` como environment del contenedor.
+- `/docker/openclaw-fktl/data/.openclaw/.env` (host) =
+  `/data/.openclaw/.env` (contenedor). Este es el que OpenClaw lee
+  internamente vía `openclaw secrets reload`. Contiene
+  `TELEGRAM_BOT_TOKEN`, `OPENCLAW_HOOKS_TOKEN`, `ZOTERO_USER_ID`,
+  `ZOTERO_API_KEY`, `OPENAI_API_KEY`, `DEEPSEEK_API_KEY`.
+- La referencia `${VAR}` en `openclaw.json` se resuelve contra el
+  segundo, no el primero.
+
 ## Patrones de contenido
 - Qué tipo de respuestas valora más el usuario: concretas,
 trazables, con fuentes verificables cuando hay afirmación factual.
@@ -207,15 +221,24 @@ loop por rutas `/root/openclaw-logs` mal resueltas, corregidas hoy.
 Resucitar solo cuando se valide qué hace `weekly-report` y si cubre
 una necesidad real.
 
-### 2026-04-26: bug de catálogo bundled en OpenClaw v2026.4.12
-Diagnóstico cerrado para el fallo `404` al usar DeepSeek V4 Flash:
-no era configuración local sino un bug del catálogo bundled en
-OpenClaw `v2026.4.12`. El fix ya está publicado en `v2026.4.24`
-(incorpora V4 Flash/V4 Pro al catálogo bundled y deja V4 Flash como
-onboarding default). Decisión operativa: no tocar la configuración
-actual; cuando se actualice a `v2026.4.24`, V4 Flash debería quedar
-funcional sin cambios adicionales. Mantener un test final pendiente
-inmediatamente después del update.
+#### 2026-04-26 — Bug catálogo bundled OpenClaw v2026.4.12 con DeepSeek V4
+
+Provider `deepseek/deepseek-v4-flash` se registra como `configured:true`
+en `openclaw.json` pero requests fallan con `404` silencioso desde
+OpenClaw. Verificación cruzada: `curl` directo al API funciona (HTTP
+200, modelo responde). Diagnóstico: catálogo bundled de `v2026.4.12`
+no contiene metadatos correctos para V4. Fix disponible en `v2026.4.24`
+("DeepSeek V4 Flash and V4 Pro in bundled catalog, V4 Flash
+onboarding default").
+
+Aprendizaje arquitectónico: patches sobre catálogos bundled requieren
+update de versión completo, no solo edición de `openclaw.json`.
+
+Lección secundaria registrada misma sesión: tras editar `.env` interno +
+referencias `${VAR}` en `openclaw.json`, el patrón correcto es
+`docker restart` → `openclaw secrets reload` → test. El reload no es opcional.
+
+Estado actual: config DeepSeek aplicada y pausada hasta update a `v2026.4.24`.
 
 ## Mantenimiento
 Revisar este archivo periódicamente para:

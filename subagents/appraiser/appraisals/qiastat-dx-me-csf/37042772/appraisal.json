@@ -1,0 +1,252 @@
+{
+  "status": "ok",
+  "appraiser_version": "0.1.0",
+  "pmid": "37042772",
+  "project_tag": "qiastat-dx-me-csf",
+  "appraisal_datetime": "2026-04-22T23:49:00+02:00",
+  "full_text_path": "workspace/subagents/scout/fulltext/37042772.pdf",
+  "full_text_verification": {
+    "text_extracted": true,
+    "char_count": 48353,
+    "pdf_hash_sha256": "d4258b90ee612cb39576097fc672d22c50713c279f7d90ce124923a4aa9af2f8"
+  },
+  "tool": {
+    "name": "QUADAS-2",
+    "tool_version": "2011",
+    "selection_basis": "evaluation study of QIAstat-Dx ME versus FilmArray and routine reference methods using patient samples, dilutions, and QC material"
+  },
+  "risk_of_bias": {
+    "patient_selection": {
+      "domain_judgment": "high",
+      "signalling_questions": [
+        {
+          "id": "PS1",
+          "question": "Was a consecutive or random sample of patients enrolled?",
+          "answer": "no",
+          "supporting_citation": {
+            "verbatim_quote": "We analyzed the CSF samples in parallel using QIA/ME and FA/ME. FA/ME was considered a comparator method in this analysis.",
+            "locator": "p.3",
+            "citation_verification": "verified"
+          },
+          "reasoning_note": "El set no se presenta como consecutivo ni aleatorio. Es un panel evaluativo montado con muestras positivas de paciente, diluciones y controles, no una cohorte clínica consecutiva."
+        },
+        {
+          "id": "PS2",
+          "question": "Was a case-control design avoided?",
+          "answer": "no",
+          "supporting_citation": {
+            "verbatim_quote": "The study was further continued by focusing specifically on HSV-1, HSV-2, and VZV detection performance by comparing six different commercial assays using dilution series.",
+            "locator": "p.2",
+            "citation_verification": "verified"
+          },
+          "reasoning_note": "La evaluación incluye selección artificial de muestras positivas y experimentos con diluciones, alejándose de un diseño clínico de exactitud diagnóstica natural."
+        },
+        {
+          "id": "PS3",
+          "question": "Did the study avoid inappropriate exclusions?",
+          "answer": "unclear",
+          "supporting_citation": {
+            "verbatim_quote": "In total, 16 negative samples were run.",
+            "locator": "p.3",
+            "citation_verification": "verified"
+          },
+          "reasoning_note": "La desproporción entre positivas y negativas sugiere un set enriquecido. No queda completamente descrito el proceso de selección inicial ni las exclusiones sistemáticas de pacientes."
+        }
+      ]
+    },
+    "index_test": {
+      "domain_judgment": "unclear",
+      "signalling_questions": [
+        {
+          "id": "IT1",
+          "question": "Were the index test results interpreted without knowledge of the results of the reference standard?",
+          "answer": "unclear",
+          "supporting_citation": {
+            "verbatim_quote": "The performance of the newly released QIA/ME assay was evaluated by comparing it with the performances of FA/ME and the reference methods used in our laboratory.",
+            "locator": "p.2",
+            "citation_verification": "verified"
+          },
+          "reasoning_note": "No encuentro declaración explícita de cegamiento para lectura de QIA/ME frente a referencia/comparador."
+        },
+        {
+          "id": "IT2",
+          "question": "If a threshold was used, was it pre-specified?",
+          "answer": "yes",
+          "supporting_citation": {
+            "verbatim_quote": "Clear advantages of QIA/ME are the reported Cq values and PCR amplification curves.",
+            "locator": "p.5",
+            "citation_verification": "verified"
+          },
+          "reasoning_note": "No se describe ajuste post hoc de thresholds; juicio mantenido como yes por uso del sistema comercial tal como diseñado."
+        }
+      ]
+    },
+    "reference_standard": {
+      "domain_judgment": "unclear",
+      "signalling_questions": [
+        {
+          "id": "RS1",
+          "question": "Is the reference standard likely to correctly classify the target condition?",
+          "answer": "yes",
+          "supporting_citation": {
+            "verbatim_quote": "the reference methods (current routine analysis methods in our laboratory, PCR, or cultivation).",
+            "locator": "p.1",
+            "citation_verification": "verified"
+          },
+          "reasoning_note": "La referencia se apoya en PCR singleplex/rutina y cultivo, razonables para clasificar varios targets."
+        },
+        {
+          "id": "RS2",
+          "question": "Were the reference standard results interpreted without knowledge of the results of the index test?",
+          "answer": "unclear",
+          "supporting_citation": {
+            "verbatim_quote": "The performances of the QIA/ME and FA/ME tests were similar when positive results were compared to the results of the diagnostic reference methods",
+            "locator": "p.3",
+            "citation_verification": "verified"
+          },
+          "reasoning_note": "No se explicita independencia formal de la referencia respecto al index test en la fase analítica del estudio."
+        }
+      ]
+    },
+    "flow_and_timing": {
+      "domain_judgment": "high",
+      "signalling_questions": [
+        {
+          "id": "FT1",
+          "question": "Was there an appropriate interval between index test and reference standard?",
+          "answer": "unclear",
+          "supporting_citation": {
+            "verbatim_quote": "We analyzed the CSF samples in parallel using QIA/ME and FA/ME.",
+            "locator": "p.3",
+            "citation_verification": "verified"
+          },
+          "reasoning_note": "Para parte de las muestras parece paralelo, pero el estudio también incluye diluciones, reruns y controles; no queda del todo limpio el intervalo respecto al método de referencia original."
+        },
+        {
+          "id": "FT2",
+          "question": "Did all patients receive a reference standard?",
+          "answer": "yes",
+          "supporting_citation": {
+            "verbatim_quote": "the reference methods (current routine analysis methods in our laboratory, PCR, or cultivation).",
+            "locator": "p.1",
+            "citation_verification": "verified"
+          },
+          "reasoning_note": "Las muestras de paciente se comparan contra métodos de referencia de rutina."
+        },
+        {
+          "id": "FT3",
+          "question": "Did all patients receive the same reference standard?",
+          "answer": "no",
+          "supporting_citation": {
+            "verbatim_quote": "Reference method(s) ... Real-time PCR ... Cepheid Xpert EV ... Bacterial culturing ... Antigen testing, microscopy",
+            "locator": "p.2 Table 1",
+            "citation_verification": "verified"
+          },
+          "reasoning_note": "La referencia varía según patógeno, no es uniforme para toda la cohorte."
+        },
+        {
+          "id": "FT4",
+          "question": "Were all patients included in the analysis?",
+          "answer": "no",
+          "supporting_citation": {
+            "verbatim_quote": "The total error rate of QIA/ME in this study was 6.5% (3 errors and 4 failed results from 108 samples run, including dilutions and quality control [QC] samples).",
+            "locator": "p.5",
+            "citation_verification": "verified"
+          },
+          "reasoning_note": "Hubo errores y resultados fallidos; no todas las corridas contribuyeron limpiamente al análisis final."
+        }
+      ]
+    },
+    "overall_risk_of_bias": "high"
+  },
+  "applicability": {
+    "patient_selection": {
+      "domain_judgment": "high",
+      "signalling_questions": [
+        {
+          "id": "AP-PS1",
+          "question": "Do the included patients and sampling strategy match the review question for real-world diagnostic accuracy of QIAstat-Dx ME in suspected CNS infection?",
+          "answer": "no",
+          "supporting_citation": {
+            "verbatim_quote": "The study was further continued by focusing specifically on HSV-1, HSV-2, and VZV detection performance by comparing six different commercial assays using dilution series.",
+            "locator": "p.2",
+            "citation_verification": "verified"
+          },
+          "reasoning_note": "La mezcla de muestras clínicas con series de dilución y QC desplaza el estudio desde una cohorte clínica real hacia una evaluación analítica/enriquecida."
+        },
+        {
+          "id": "AP-PS2",
+          "question": "Was the case-mix clinically applicable to the review question?",
+          "answer": "no",
+          "supporting_citation": {
+            "verbatim_quote": "In total, 16 negative samples were run.",
+            "locator": "p.3",
+            "citation_verification": "verified"
+          },
+          "reasoning_note": "El case-mix está claramente enriquecido con positivos y no refleja una población consecutiva de sospecha clínica."
+        }
+      ]
+    },
+    "index_test": {
+      "domain_judgment": "low",
+      "signalling_questions": [
+        {
+          "id": "AP-IT1",
+          "question": "Is the index test, as described, applicable to the review question?",
+          "answer": "yes",
+          "supporting_citation": {
+            "verbatim_quote": "the novel QIAstat-Dx meningitis/encephalitis panel (QIA/ME).",
+            "locator": "p.2",
+            "citation_verification": "verified"
+          },
+          "reasoning_note": "El index test es exactamente el panel QIAstat-Dx ME de interés."
+        },
+        {
+          "id": "AP-IT2",
+          "question": "Was the index test used in a technically relevant way for the review question?",
+          "answer": "yes",
+          "supporting_citation": {
+            "verbatim_quote": "Clear advantages of QIA/ME are the reported Cq values and PCR amplification curves.",
+            "locator": "p.5",
+            "citation_verification": "verified"
+          },
+          "reasoning_note": "El ensayo se usa como plataforma diagnóstica real y su salida analítica es clínicamente interpretable."
+        }
+      ]
+    },
+    "reference_standard": {
+      "domain_judgment": "unclear",
+      "signalling_questions": [
+        {
+          "id": "AP-RS1",
+          "question": "Is the reference standard definition applicable to the review question?",
+          "answer": "yes",
+          "supporting_citation": {
+            "verbatim_quote": "the reference methods (current routine analysis methods in our laboratory, PCR, or cultivation).",
+            "locator": "p.1",
+            "citation_verification": "verified"
+          },
+          "reasoning_note": "La referencia de rutina es clínicamente relevante para los patógenos evaluados."
+        },
+        {
+          "id": "AP-RS2",
+          "question": "Does the reference standard allow clinically meaningful interpretation of QIAstat-Dx ME performance for the review question?",
+          "answer": "unclear",
+          "supporting_citation": {
+            "verbatim_quote": "Reference method(s) ... Real-time PCR ... Cepheid Xpert EV ... Bacterial culturing ... Antigen testing, microscopy",
+            "locator": "p.2 Table 1",
+            "citation_verification": "verified"
+          },
+          "reasoning_note": "La interpretación clínica es razonable, pero el estándar es heterogéneo por target y parte del trabajo se desplaza a comparación analítica entre plataformas."
+        }
+      ]
+    },
+    "overall_applicability": "high"
+  },
+  "global_judgment": {
+    "risk_of_bias": "high",
+    "applicability": "high",
+    "summary": "This study is useful mainly as an analytical and comparative performance evaluation of QIAstat-Dx ME, not as a clean real-world diagnostic-accuracy study, because the sample set is enriched and mixed with dilution/QC material and the reference framework is heterogeneous across targets."
+  },
+  "markdown_render_path": "workspace/subagents/appraiser/appraisals/qiastat-dx-me-csf/37042772/appraisal.md"
+}

@@ -1,0 +1,12 @@
+{
+  "appraiser_version": "0.1.0",
+  "pdf_hash_sha256": "c7c2cd7eff77ed722819585c646017aba699cc1b671293b5a1b712eea116db6a",
+  "char_count": 45746,
+  "page_count": 9,
+  "tool_info": {
+    "name": "QUADAS-2",
+    "tool_version": "2011",
+    "selection_basis": "retrospective cohort evaluating QIAstat-Dx ME concordance and exploratory Ct prognostic value in community-acquired meningoencephalitis"
+  },
+  "status": "ok"
+}

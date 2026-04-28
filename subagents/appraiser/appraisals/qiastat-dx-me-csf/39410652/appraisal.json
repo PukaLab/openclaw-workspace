@@ -1,0 +1,252 @@
+{
+  "status": "ok",
+  "appraiser_version": "0.1.0",
+  "pmid": "39410652",
+  "project_tag": "qiastat-dx-me-csf",
+  "appraisal_datetime": "2026-04-22T23:28:00+02:00",
+  "full_text_path": "workspace/subagents/scout/fulltext/39410652.pdf",
+  "full_text_verification": {
+    "text_extracted": true,
+    "char_count": 42271,
+    "pdf_hash_sha256": "22aab33538466c58ac1f0658f1d48dc11f95a0ca00532453c73d1fc935819189"
+  },
+  "tool": {
+    "name": "QUADAS-2",
+    "tool_version": "2011",
+    "selection_basis": "QIAstat-Dx ME used on CSF in a prospective clinical cohort relevant to diagnostic-performance review"
+  },
+  "risk_of_bias": {
+    "patient_selection": {
+      "domain_judgment": "high",
+      "signalling_questions": [
+        {
+          "id": "PS1",
+          "question": "Was a consecutive or random sample of patients enrolled?",
+          "answer": "yes",
+          "supporting_citation": {
+            "verbatim_quote": "All patients presenting with acute encephalitis syndrome (AES) and admitted to the Neuromedical Ward during the study period were recruited.",
+            "locator": "p.2",
+            "citation_verification": "verified"
+          },
+          "reasoning_note": "La redacción sugiere reclutamiento consecutivo de todos los AES admitidos durante el periodo."
+        },
+        {
+          "id": "PS2",
+          "question": "Was a case-control design avoided?",
+          "answer": "yes",
+          "supporting_citation": {
+            "verbatim_quote": "A prospective descriptive study was conducted at a tertiary care center, the Neuromedical Ward of Yangon General Hospital (YGH), from March to August 2023.",
+            "locator": "p.2",
+            "citation_verification": "verified"
+          },
+          "reasoning_note": "El diseño es prospectivo descriptivo, no caso-control."
+        },
+        {
+          "id": "PS3",
+          "question": "Did the study avoid inappropriate exclusions?",
+          "answer": "no",
+          "supporting_citation": {
+            "verbatim_quote": "Patients with previously diagnosed tuberculosis (any site) and malignancy, cirrhosis of liver, end-stage renal disease, stroke, or epilepsy cases were excluded from the study.",
+            "locator": "p.2",
+            "citation_verification": "verified"
+          },
+          "reasoning_note": "Las exclusiones son amplias y pueden distorsionar una población real de sospecha de encefalitis."
+        }
+      ]
+    },
+    "index_test": {
+      "domain_judgment": "unclear",
+      "signalling_questions": [
+        {
+          "id": "IT1",
+          "question": "Were the index test results interpreted without knowledge of the results of the reference standard?",
+          "answer": "unclear",
+          "supporting_citation": {
+            "verbatim_quote": "Cerebrospinal fluid (CSF) samples were analyzed for molecular tests, as well as biochemical and microscopic investigations. If the results were negative for infectious diseases, anti-NMDAR antibodies were tested.",
+            "locator": "p.3",
+            "citation_verification": "verified"
+          },
+          "reasoning_note": "No hay declaración explícita de cegamiento entre QIAstat y el proceso diagnóstico de referencia."
+        },
+        {
+          "id": "IT2",
+          "question": "If a threshold was used, was it pre-specified?",
+          "answer": "yes",
+          "supporting_citation": {
+            "verbatim_quote": "In total, eight bacterial pathogens (Neisseria meningitis, Haemophilus inflenzae, Streptococcus pneumoniae , Streptococcus agalactiae, Sterptococcu pyogens , Listeria moncytogenes , Escherichia coli, and Mycoplasma pneumoniae), six viral pathogens (Herpes simplex virus 1 (HSV-1), Herpes Simplex Virus (HSV-2), Human Herpes Virus 6 (HHV-6), Entero virus Human Parechovirus, and Varicella Zoster Virus (VZV)), and one fungal pathogen (Cryptococcus neoformans) were checked on CSF specimens by Real-time PCR-based QIAstat-Dx ME Panel (Qiagen, Hilden, Germany) using QIAstat-Dx Analyzer 1.0.",
+            "locator": "p.3",
+            "citation_verification": "verified"
+          },
+          "reasoning_note": "El panel comercial usa llamadas cualitativas predefinidas por la plataforma."
+        }
+      ]
+    },
+    "reference_standard": {
+      "domain_judgment": "high",
+      "signalling_questions": [
+        {
+          "id": "RS1",
+          "question": "Is the reference standard likely to correctly classify the target condition?",
+          "answer": "unclear",
+          "supporting_citation": {
+            "verbatim_quote": "The final diagnosis of the cause of encephalitis was made by two neurologists (one junior and one senior) from the study hospital.",
+            "locator": "p.3",
+            "citation_verification": "verified"
+          },
+          "reasoning_note": "El estándar es un juicio clínico compuesto apoyado en múltiples pruebas, no un gold standard uniforme por target."
+        },
+        {
+          "id": "RS2",
+          "question": "Were the reference standard results interpreted without knowledge of the results of the index test?",
+          "answer": "no",
+          "supporting_citation": {
+            "verbatim_quote": "Cerebrospinal fluid (CSF) samples were analyzed for molecular tests, as well as biochemical and microscopic investigations. If the results were negative for infectious diseases, anti-NMDAR antibodies were tested.",
+            "locator": "p.3",
+            "citation_verification": "verified"
+          },
+          "reasoning_note": "El proceso diagnóstico final parece incorporar los resultados moleculares, incluido QIAstat, con sesgo de incorporación explícito."
+        }
+      ]
+    },
+    "flow_and_timing": {
+      "domain_judgment": "high",
+      "signalling_questions": [
+        {
+          "id": "FT1",
+          "question": "Was there an appropriate interval between index test and reference standard?",
+          "answer": "yes",
+          "supporting_citation": {
+            "verbatim_quote": "A prospective descriptive study was conducted at a tertiary care center, the Neuromedical Ward of Yangon General Hospital (YGH), from March to August 2023.",
+            "locator": "p.2",
+            "citation_verification": "verified"
+          },
+          "reasoning_note": "El estudio fue prospectivo y las determinaciones parecen formar parte del mismo episodio clínico."
+        },
+        {
+          "id": "FT2",
+          "question": "Did all patients receive a reference standard?",
+          "answer": "yes",
+          "supporting_citation": {
+            "verbatim_quote": "The final diagnosis of the cause of encephalitis was made by two neurologists (one junior and one senior) from the study hospital.",
+            "locator": "p.3",
+            "citation_verification": "verified"
+          },
+          "reasoning_note": "Todos los pacientes reclutados pasaron por el proceso diagnóstico final clínico."
+        },
+        {
+          "id": "FT3",
+          "question": "Did all patients receive the same reference standard?",
+          "answer": "no",
+          "supporting_citation": {
+            "verbatim_quote": "If the results were negative for infectious diseases, anti-NMDAR antibodies were tested.",
+            "locator": "p.3",
+            "citation_verification": "verified"
+          },
+          "reasoning_note": "El estándar no fue uniforme, ya que pruebas adicionales dependían del resultado previo de infecciones."
+        },
+        {
+          "id": "FT4",
+          "question": "Were all patients included in the analysis?",
+          "answer": "yes",
+          "supporting_citation": {
+            "verbatim_quote": "In this study, a total of 81 AES cases were enrolled, with 40/81 (49.4%) being males and 41/81 (50.6%) being females. Among the 81 total patients, 17 cases were diagnosed as non-encephalitis with a definite alternative diagnosis",
+            "locator": "pp.3-4",
+            "citation_verification": "verified"
+          },
+          "reasoning_note": "El flujo de la cohorte está descrito y los pacientes parecen contabilizados en el análisis final."
+        }
+      ]
+    },
+    "overall_risk_of_bias": "high"
+  },
+  "applicability": {
+    "patient_selection": {
+      "domain_judgment": "high",
+      "signalling_questions": [
+        {
+          "id": "AP-PS1",
+          "question": "Do the included patients and setting match the review question for diagnostic accuracy of QIAstat-Dx ME in suspected CNS infection?",
+          "answer": "no",
+          "supporting_citation": {
+            "verbatim_quote": "All patients presenting with acute encephalitis syndrome (AES) and admitted to the Neuromedical Ward during the study period were recruited.",
+            "locator": "p.2",
+            "citation_verification": "verified"
+          },
+          "reasoning_note": "La población es una cohorte clínica de AES, no una cohorte específicamente diseñada para exactitud diagnóstica del panel según la review question del proyecto."
+        },
+        {
+          "id": "AP-PS2",
+          "question": "Were exclusions and case-mix compatible with the review question?",
+          "answer": "no",
+          "supporting_citation": {
+            "verbatim_quote": "Patients with previously diagnosed tuberculosis (any site) and malignancy, cirrhosis of liver, end-stage renal disease, stroke, or epilepsy cases were excluded from the study.",
+            "locator": "p.2",
+            "citation_verification": "verified"
+          },
+          "reasoning_note": "Las exclusiones son amplias y pueden alejar la muestra de una población real de uso clínico del panel."
+        }
+      ]
+    },
+    "index_test": {
+      "domain_judgment": "low",
+      "signalling_questions": [
+        {
+          "id": "AP-IT1",
+          "question": "Is the index test, as described, applicable to the review question?",
+          "answer": "yes",
+          "supporting_citation": {
+            "verbatim_quote": "In total, eight bacterial pathogens (Neisseria meningitis, Haemophilus inflenzae, Streptococcus pneumoniae , Streptococcus agalactiae, Sterptococcu pyogens , Listeria moncytogenes , Escherichia coli, and Mycoplasma pneumoniae), six viral pathogens (Herpes simplex virus 1 (HSV-1), Herpes Simplex Virus (HSV-2), Human Herpes Virus 6 (HHV-6), Entero virus Human Parechovirus, and Varicella Zoster Virus (VZV)), and one fungal pathogen (Cryptococcus neoformans) were checked on CSF specimens by Real-time PCR-based QIAstat-Dx ME Panel (Qiagen, Hilden, Germany) using QIAstat-Dx Analyzer 1.0.",
+            "locator": "p.3",
+            "citation_verification": "verified"
+          },
+          "reasoning_note": "El index test es exactamente QIAstat-Dx ME sobre LCR."
+        },
+        {
+          "id": "AP-IT2",
+          "question": "Was the index test used in a clinically relevant way for the review question?",
+          "answer": "yes",
+          "supporting_citation": {
+            "verbatim_quote": "The molecular tests were performed at the Pathology Research Division, Department of Medical Research, Yangon.",
+            "locator": "p.3",
+            "citation_verification": "verified"
+          },
+          "reasoning_note": "El panel se aplicó sobre muestras clínicas reales de LCR."
+        }
+      ]
+    },
+    "reference_standard": {
+      "domain_judgment": "high",
+      "signalling_questions": [
+        {
+          "id": "AP-RS1",
+          "question": "Is the reference standard definition applicable to the review question?",
+          "answer": "no",
+          "supporting_citation": {
+            "verbatim_quote": "The final diagnosis of the cause of encephalitis was made by two neurologists (one junior and one senior) from the study hospital.",
+            "locator": "p.3",
+            "citation_verification": "verified"
+          },
+          "reasoning_note": "El estándar es un diagnóstico clínico final sindrómico/etiológico, no un gold standard microbiológico uniforme."
+        },
+        {
+          "id": "AP-RS2",
+          "question": "Does the reference standard allow clinically meaningful interpretation of QIAstat-Dx ME performance for the review question?",
+          "answer": "no",
+          "supporting_citation": {
+            "verbatim_quote": "Cerebrospinal fluid (CSF) samples were analyzed for molecular tests, as well as biochemical and microscopic investigations. If the results were negative for infectious diseases, anti-NMDAR antibodies were tested.",
+            "locator": "p.3",
+            "citation_verification": "verified"
+          },
+          "reasoning_note": "El proceso diagnóstico final incorpora resultados moleculares, incluido el index test, lo que compromete la interpretabilidad independiente del rendimiento del panel."
+        }
+      ]
+    },
+    "overall_applicability": "high"
+  },
+  "global_judgment": {
+    "risk_of_bias": "high",
+    "applicability": "high",
+    "summary": "This study is limited primarily by explicit incorporation bias, because the index test forms part of the process that defines the reference standard. This limitation is different from 40284728, where the main issue was an enriched reference-positive cohort. Here, the design compromises independent estimation of diagnostic accuracy even though the cohort is prospective."
+  },
+  "markdown_render_path": "workspace/subagents/appraiser/appraisals/qiastat-dx-me-csf/39410652/appraisal.md"
+}

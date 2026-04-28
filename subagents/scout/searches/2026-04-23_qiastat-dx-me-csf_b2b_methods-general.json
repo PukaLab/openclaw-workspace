@@ -1,0 +1,29 @@
+{
+  "cluster": "b2b_methods-general",
+  "project_tag": "qiastat-dx-me-csf",
+  "search_datetime": "2026-04-23T00:33:37+02:00",
+  "query_executed": "(\n  (\n    \"Sensitivity and Specificity\"[Mesh]\n    OR \"Reference Standards\"[Mesh]\n    OR diagnostic accuracy[tiab]\n    OR diagnostic performance[tiab]\n    OR test accuracy[tiab]\n    OR DTA[tiab]\n  )\n  AND\n  (\n    \"Bayes Theorem\"[Mesh]\n    OR bayesian[tiab]\n    OR \"latent class analysis\"[tiab]\n    OR latent class[tiab]\n    OR \"composite reference standard\"[tiab]\n    OR \"composite reference\"[tiab]\n    OR \"imperfect reference standard\"[tiab]\n    OR \"no gold standard\"[tiab]\n    OR \"without gold standard\"[tiab]\n    OR \"absence of gold standard\"[tiab]\n    OR \"discrepancy analysis\"[tiab]\n    OR \"verification bias\"[tiab]\n    OR \"reference standard bias\"[tiab]\n  )\n  AND\n  (\n    microbiolog*[tiab]\n    OR infectious disease*[tiab]\n    OR molecular diagnostic*[tiab]\n    OR PCR[tiab]\n    OR \"Polymerase Chain Reaction\"[Mesh]\n    OR multiplex[tiab]\n    OR syndromic[tiab]\n  )\n)\nAND (\"2011/01/01\"[PDAT] : \"2026/04/23\"[PDAT])",
+  "count": 592,
+  "top5": [
+    {
+      "pmid": "28796882",
+      "title": "Cytology versus HPV testing for cervical cancer screening in the general population."
+    },
+    {
+      "pmid": "30992304",
+      "title": "Laboratory validation of a clinical metagenomic sequencing assay for pathogen detection in cerebrospinal fluid."
+    },
+    {
+      "pmid": "38097297",
+      "title": "Oral swabs with a rapid molecular diagnostic test for pulmonary tuberculosis in adults and children: a systematic review."
+    },
+    {
+      "pmid": "38466092",
+      "title": "Targeted sequencing from cerebrospinal fluid for rapid identification of drug-resistant tuberculous meningitis."
+    },
+    {
+      "pmid": "35501293",
+      "title": "Evaluating diagnostic performance of Truenat MTB Plus for gastrointestinal tuberculosis."
+    }
+  ]
+}

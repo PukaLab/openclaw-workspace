@@ -1,0 +1,252 @@
+{
+  "status": "ok",
+  "appraiser_version": "0.1.0",
+  "pmid": "36980418",
+  "project_tag": "qiastat-dx-me-csf",
+  "appraisal_datetime": "2026-04-22T23:53:00+02:00",
+  "full_text_path": "workspace/subagents/scout/fulltext/36980418.pdf",
+  "full_text_verification": {
+    "text_extracted": true,
+    "char_count": 37021,
+    "pdf_hash_sha256": "6a31ff59a11f693dcb705994e3dcbb93024ece1c386a07f59962378c437ee2c1"
+  },
+  "tool": {
+    "name": "QUADAS-2",
+    "tool_version": "2011",
+    "selection_basis": "analytical and limited clinical evaluation of QIAstat-Dx ME versus FilmArray and reference methods"
+  },
+  "risk_of_bias": {
+    "patient_selection": {
+      "domain_judgment": "high",
+      "signalling_questions": [
+        {
+          "id": "PS1",
+          "question": "Was a consecutive or random sample of patients enrolled?",
+          "answer": "no",
+          "supporting_citation": {
+            "verbatim_quote": "Viral (Enterovirus, Parechovirus, HSV-1, HSV-2, HHV-6, VZV) and bacterial (E. coli K1, H. influenzae, L. monocytogenes, encapsulated N. meningitidis, M. pneumoniae, S. agalactiae, S. pneumoniae, S. pyogenes) pathogens were suspended at low concentrations and tested with the POC SPCR systems.",
+            "locator": "p.1",
+            "citation_verification": "verified"
+          },
+          "reasoning_note": "No es una cohorte consecutiva, sino una evaluación analítica con muestras preparadas/spiked y muy pocas muestras clínicas."
+        },
+        {
+          "id": "PS2",
+          "question": "Was a case-control design avoided?",
+          "answer": "no",
+          "supporting_citation": {
+            "verbatim_quote": "We used a pool of CSF samples from 100 patients. Each of these CSF samples had the following features: less than 10 leukocytes and 10 red blood cells per µL and no bacterial growth. The pool was also tested to confirm the absence of HSV-1, HSV-2, VZV, HHV-6 and Mp DNA and EV and PeV RNA with specific real-time PCR assays. This negative CSF pool was then spiked with virus or bacteria to evaluate the different parameters of the study.",
+            "locator": "p.2",
+            "citation_verification": "verified"
+          },
+          "reasoning_note": "El diseño se basa en pool negativo artificialmente inoculado con patógenos, claramente no compatible con una cohorte diagnóstica natural."
+        },
+        {
+          "id": "PS3",
+          "question": "Did the study avoid inappropriate exclusions?",
+          "answer": "no",
+          "supporting_citation": {
+            "verbatim_quote": "We tested QS and FA retrospectively with 3 clinical CSF samples known to be positive for HSV-2 (Ct value at 37.2 with BioGX® Viral Meningitis HSV/VZV assay), VZV (Ct value at 33.7 with R-GENE® PCR assay) and PeV (Ct value at 34.3 with R-GENE® PCR assay) and 2 clinical CSF samples which had previously grown Nm or Sp.",
+            "locator": "p.4",
+            "citation_verification": "verified"
+          },
+          "reasoning_note": "La parte clínica es mínima y altamente seleccionada; el grueso del estudio depende de material analítico preparado."
+        }
+      ]
+    },
+    "index_test": {
+      "domain_judgment": "low",
+      "signalling_questions": [
+        {
+          "id": "IT1",
+          "question": "Were the index test results interpreted without knowledge of the results of the reference standard?",
+          "answer": "yes",
+          "supporting_citation": {
+            "verbatim_quote": "For the QS assay, we considered interference if the HSV-1 Ct value in the CSF pool with an interfering agent was more than 3 compared to the HSV-1 Ct value in the CSF pool without an interfering agent.",
+            "locator": "p.4",
+            "citation_verification": "verified"
+          },
+          "reasoning_note": "En esta evaluación analítica, la lectura del index test está definida por criterios preespecificados del experimento y por el propio sistema; no depende de un juicio clínico posterior."
+        },
+        {
+          "id": "IT2",
+          "question": "If a threshold was used, was it pre-specified?",
+          "answer": "yes",
+          "supporting_citation": {
+            "verbatim_quote": "The QS panel (Qiagen, Germany) has the capacity to detect 15 pathogens including 6 viral targets ... QS provides semi-quantitative results by providing access to amplification curves and cycle threshold (Ct) values for all pathogens and the internal control.",
+            "locator": "p.2",
+            "citation_verification": "verified"
+          },
+          "reasoning_note": "La interpretación del panel está gobernada por el sistema comercial, con criterios del ensayo definidos a priori."
+        }
+      ]
+    },
+    "reference_standard": {
+      "domain_judgment": "low",
+      "signalling_questions": [
+        {
+          "id": "RS1",
+          "question": "Is the reference standard likely to correctly classify the target condition?",
+          "answer": "yes",
+          "supporting_citation": {
+            "verbatim_quote": "Our reference method was a specific real-time PCR assay (R-GENE®, bioMérieux) for HSV-1, HSV-2, VZV, HHV-6, EV, PeV and Mp.",
+            "locator": "p.3",
+            "citation_verification": "verified"
+          },
+          "reasoning_note": "Para virus y Mycoplasma, la referencia usa PCR específica; para bacterias se usan suspensiones cuantificadas y criterios analíticos explícitos."
+        },
+        {
+          "id": "RS2",
+          "question": "Were the reference standard results interpreted without knowledge of the results of the index test?",
+          "answer": "yes",
+          "supporting_citation": {
+            "verbatim_quote": "Then, one aliquot of each dilution was thawed at room temperature, nucleic acids were extracted with the eMAG® (bioMérieux, France) and the eluate was tested 5 times with R-GENE® PCR assays. The lowest concentration of viral or Mp nucleic acids amplified with R-GENE® PCR assay in 5 cases out of the 5 replicates was chosen for testing once with QS and FA, using a new thawed aliquot.",
+            "locator": "p.3",
+            "citation_verification": "verified"
+          },
+          "reasoning_note": "La referencia se establece antes de probar QS/FA en ese material."
+        }
+      ]
+    },
+    "flow_and_timing": {
+      "domain_judgment": "high",
+      "signalling_questions": [
+        {
+          "id": "FT1",
+          "question": "Was there an appropriate interval between index test and reference standard?",
+          "answer": "unclear",
+          "supporting_citation": {
+            "verbatim_quote": "Spiked CSF aliquots were then kept at −80 ◦C until analysis.",
+            "locator": "p.2",
+            "citation_verification": "verified"
+          },
+          "reasoning_note": "El material fue congelado y luego analizado; en un estudio analítico esto no invalida necesariamente, pero aleja el flujo de una DTA clínica clásica."
+        },
+        {
+          "id": "FT2",
+          "question": "Did all patients receive a reference standard?",
+          "answer": "yes",
+          "supporting_citation": {
+            "verbatim_quote": "Our reference method was a specific real-time PCR assay (R-GENE®, bioMérieux) for HSV-1, HSV-2, VZV, HHV-6, EV, PeV and Mp.",
+            "locator": "p.3",
+            "citation_verification": "verified"
+          },
+          "reasoning_note": "El material de estudio se contrasta sistemáticamente con métodos de referencia definidos."
+        },
+        {
+          "id": "FT3",
+          "question": "Did all patients receive the same reference standard?",
+          "answer": "no",
+          "supporting_citation": {
+            "verbatim_quote": "Our reference method was a specific real-time PCR assay (R-GENE®, bioMérieux) for HSV-1, HSV-2, VZV, HHV-6, EV, PeV and Mp. Ten-fold serial dilutions were prepared in CSF pool for each virus and Mp ... We evaluated the detection of low bacterial concentrations with QS and FA by testing samples prepared by spiking the CSF pool with CFU/mL quantified suspensions of bacteria",
+            "locator": "pp.3-4",
+            "citation_verification": "verified"
+          },
+          "reasoning_note": "La referencia cambia según el tipo de patógeno y el subexperimento."
+        },
+        {
+          "id": "FT4",
+          "question": "Were all patients included in the analysis?",
+          "answer": "no",
+          "supporting_citation": {
+            "verbatim_quote": "This work has several limitations such as the small number of clinical samples included due to the limited number of cartridges available for this study.",
+            "locator": "p.8",
+            "citation_verification": "verified"
+          },
+          "reasoning_note": "La disponibilidad limitada de cartuchos restringió la inclusión clínica; además el estudio mezcla subexperimentos analíticos y no una serie clínica completa."
+        }
+      ]
+    },
+    "overall_risk_of_bias": "high"
+  },
+  "applicability": {
+    "patient_selection": {
+      "domain_judgment": "high",
+      "signalling_questions": [
+        {
+          "id": "AP-PS1",
+          "question": "Do the included patients and sampling strategy match the review question for real-world diagnostic accuracy of QIAstat-Dx ME in suspected CNS infection?",
+          "answer": "no",
+          "supporting_citation": {
+            "verbatim_quote": "We used a pool of CSF samples from 100 patients. Each of these CSF samples had the following features: less than 10 leukocytes and 10 red blood cells per µL and no bacterial growth. The pool was also tested to confirm the absence of HSV-1, HSV-2, VZV, HHV-6 and Mp DNA and EV and PeV RNA with specific real-time PCR assays. This negative CSF pool was then spiked with virus or bacteria to evaluate the different parameters of the study.",
+            "locator": "p.2",
+            "citation_verification": "verified"
+          },
+          "reasoning_note": "La mayor parte del estudio no usa una cohorte clínica de sospecha real, sino material preparado analíticamente."
+        },
+        {
+          "id": "AP-PS2",
+          "question": "Was the case-mix clinically applicable to the review question?",
+          "answer": "no",
+          "supporting_citation": {
+            "verbatim_quote": "We tested QS and FA retrospectively with 3 clinical CSF samples known to be positive for HSV-2 (Ct value at 37.2 with BioGX® Viral Meningitis HSV/VZV assay), VZV (Ct value at 33.7 with R-GENE® PCR assay) and PeV (Ct value at 34.3 with R-GENE® PCR assay) and 2 clinical CSF samples which had previously grown Nm or Sp.",
+            "locator": "p.4",
+            "citation_verification": "verified"
+          },
+          "reasoning_note": "La fracción clínica es mínima, seleccionada y claramente insuficiente para representar el case-mix de uso real."
+        }
+      ]
+    },
+    "index_test": {
+      "domain_judgment": "low",
+      "signalling_questions": [
+        {
+          "id": "AP-IT1",
+          "question": "Is the index test, as described, applicable to the review question?",
+          "answer": "yes",
+          "supporting_citation": {
+            "verbatim_quote": "In 2022, the new POC SPCR QIAstat-Dx® Meningitis/Encephalitis panel (QS) assay, run-on the QIAstat-Dx analyzer system, allows detection of 15 bacteria, virus and fungal that cause meningitis/encephalitis became available.",
+            "locator": "p.2",
+            "citation_verification": "verified"
+          },
+          "reasoning_note": "El index test es exactamente el panel QIAstat-Dx ME de interés."
+        },
+        {
+          "id": "AP-IT2",
+          "question": "Was the index test used in a technically relevant way for the review question?",
+          "answer": "yes",
+          "supporting_citation": {
+            "verbatim_quote": "QS provides semi-quantitative results by providing access to amplification curves and cycle threshold (Ct) values for all pathogens and the internal control.",
+            "locator": "p.2",
+            "citation_verification": "verified"
+          },
+          "reasoning_note": "El ensayo se usa en condiciones analíticas pertinentes y conserva relevancia técnica para el test evaluado."
+        }
+      ]
+    },
+    "reference_standard": {
+      "domain_judgment": "unclear",
+      "signalling_questions": [
+        {
+          "id": "AP-RS1",
+          "question": "Is the reference standard definition applicable to the review question?",
+          "answer": "yes",
+          "supporting_citation": {
+            "verbatim_quote": "Our reference method was a specific real-time PCR assay (R-GENE®, bioMérieux) for HSV-1, HSV-2, VZV, HHV-6, EV, PeV and Mp.",
+            "locator": "p.3",
+            "citation_verification": "verified"
+          },
+          "reasoning_note": "La referencia analítica es razonable y clínicamente relevante para varios targets."
+        },
+        {
+          "id": "AP-RS2",
+          "question": "Does the reference standard allow clinically meaningful interpretation of QIAstat-Dx ME performance for the review question?",
+          "answer": "unclear",
+          "supporting_citation": {
+            "verbatim_quote": "The main strength of this study is to provide a detailed analysis of the performance characteristics of QS for the detection of both viruses and bacteria, thus giving a global vision of QS performance from a point of view independent of that of the manufacturer.",
+            "locator": "p.8",
+            "citation_verification": "verified"
+          },
+          "reasoning_note": "Permite interpretar rendimiento analítico, pero no traduce limpiamente a exactitud diagnóstica clínica real por la naturaleza experimental del estudio."
+        }
+      ]
+    },
+    "overall_applicability": "high"
+  },
+  "global_judgment": {
+    "risk_of_bias": "high",
+    "applicability": "high",
+    "summary": "This study is best interpreted as an analytical performance evaluation with a minimal clinical component, not as a real-world diagnostic-accuracy study, because the evidence base relies mainly on spiked CSF pools and controlled laboratory experiments rather than an unselected clinical cohort."
+  },
+  "markdown_render_path": "workspace/subagents/appraiser/appraisals/qiastat-dx-me-csf/36980418/appraisal.md"
+}

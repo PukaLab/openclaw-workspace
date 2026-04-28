@@ -1,0 +1,821 @@
+
+
+===== PAGE 1 =====
+Evaluation of the Novel CE-IVD-Marked Multiplex PCR QIAstat-
+Dx Meningitis/Encephalitis Panel
+Anu Humisto,a Jenni Antikainen,a Tanja Holma,a Hanna Jarva,a Anne Toivonen,a Raisa Loginov,a Laura Mannonena
+aDepartment of Clinical Microbiology, Helsinki University Hospital and University of Helsinki, Helsinki, Finland
+ABSTRACT Central nervous system (CNS) infections such as meningitis and enceph-
+alitis are life-threatening conditions that demand hospital care and prompt identi ﬁ-
+cation of the causative agent. Since 2015, there has been only one CE-IVD-marked
+rapid multiplexed diagnostic assay in cassette format for bacterial and viral detection
+from cerebrospinal ﬂuid (CSF): the BioFire FilmArray meningitis/encephalitis (ME)
+panel. In the beginning of 2022, Qiagen introduced the QIAstat-Dx meningitis/en-
+cephalitis panel. It is a CE-IVD-marked multiplex PCR cassette test intended for the
+identiﬁcation of suspected infectious meningitis, encephalitis, or meningoencephalitis
+caused by bacterial, viral, or fungal pathogens. In this study, we evaluated patient and
+quality control samples using the QIAstat-Dx meningitis/encephalitis panel and com-
+pared the results to those of the BioFire FilmArray meningitis/encephalitis panel and
+reference methods (current routine analysis methods in our laboratory, PCR, or cultiva-
+tion). The combined positive percent agreement between the two panel assays was
+100%, and the negative percent agreement was 94%. We further compared speci ﬁcally
+herpes simplex virus 1 (HSV-1), HSV-2, and varicella-zoster virus (VZV) dilution series
+using six commercial herpesvirus assays, including the two cassette tests. The results
+suggested that real-time PCR methods (with separate extraction) were the most sensi-
+tive methods. When comparing the cassette tests, the BioFire FilmArray meningitis/
+encephalitis panel produced more positive results than the QIAstat-Dx meningitis/en-
+cephalitis panel in the herpesvirus analyses.
+IMPORTANCE The diagnosis of infectious meningitis and encephalitis relies mostly on
+speciﬁc PCR and culturing methods, but commercial syndromic panel assays are bring-
+ing a change in diagnostics. With multiplexed analysis, the identi ﬁcation of the patho-
+gen is potentially faster, and less sample material is needed. The novel QIAstat-Dx
+meningitis/encephalitis panel assay is intended for the rapid identi ﬁcation of patho-
+gens from cerebrospinal ﬂuid for suspected central nervous system (CNS) infection,
+which is a life-threatening condition and dif ﬁcult to diagnose. We studied the perform-
+ance of this panel assay using patient samples and dilution series of selected viruses.
+The evaluation data for this novel meningitis/encephalitis panel assay are useful for
+other clinical laboratories and organizations using or considering using this test.
+KEYWORDS FilmArray, HSV-1, HSV-2, QIAstat, central nervous system infections,
+cerebrospinal ﬂuid, CSF, encephalitis, meningitis, multiplex PCR
+C
+entral nervous system (CNS) infections are rather rare but are associated with high
+mortality and morbidity rates. Infectious meningitis, encephalitis, or meningoence-
+phalitis may be caused by bacteria, viruses, or fungi. The most frequent pathogens
+causing bacterial meningitis worldwide are Streptococcus pneumoniae , Haemophilus
+inﬂuenzae, and Neisseria meningitidis (1–3). Aseptic, or viral, meningitis is often caused
+by enteroviruses (4, 5). Other viral pathogens include herpesviruses and arboviruses,
+which also cover the most common viral encephalitis pathogens, including herpes sim-
+plex virus 1 (HSV-1), HSV-2, and varicella-zoster virus (VZV) (6). Furthermore, HSV-1 is
+Editor Vera Tesic, University of Chicago
+Copyright © 2023 Humisto et al. This is an
+open-access article distributed under the terms
+of the Creative Commons Attribution 4.0
+International license.
+Address correspondence to Anu Humisto,
+anu.humisto@hus.ﬁ.
+The authors declare no conﬂict of interest.
+Received 14 December 2022
+Accepted 23 March 2023
+Published 12 April 2023
+May/June 2023 Volume 11 Issue 3 10.1128/spectrum.05144-22 1
+RESEARCH ARTICLE
+
+
+===== PAGE 2 =====
+the most common cause of fatal sporadic encephalitis. HSV encephalitis is an emer-
+gency situation with a mortality rate of around 70% if left untreated, and even when
+treated, the mortality rate is high, and long-term effects may occur (7 –9).
+Distinguishing different central nervous system infections based only on symptoms
+is dif ﬁcult. Therefore, prompt laboratory analysis is needed to identify possible patho-
+gens and guide treatment. Microbiological laboratory analyses from cerebrospinal ﬂuid
+(CSF) samples traditionally include bacterial culturing, microscopy and antigen tests
+(10, 11). Viral pathogens are often identi ﬁed using singleplex real-time PCR methods,
+which have generally shown high sensitivity and speci ﬁcity (11, 12). Also, metagenomic
+sequencing methods have been developed for the identi ﬁcation of CNS infections (13).
+To further improve targeted molecular identi ﬁcation, rapid diagnostics have been
+developed. The aims are to reduce the time of PCR processes by abolishing manual
+steps, decrease the sample volume needed, and improve diagnostics by combining
+several PCR tests into one multiplex PCR panel test. There are now two CE-IVD-
+marked rapid diagnostic products available (in cassette format) for meningitis and/or
+encephalitis multiplex PCR testing from CSF samples: the BioFire FilmArray meningi-
+tis/encephalitis (ME) panel (FA/ME), which has been available since 2015, and the
+novel QIAstat-Dx meningitis/encephalitis panel (QIA/ME). FA/ME includes 14 viral,
+bacterial, and fungal pathogens, while QIA/ME includes 15 pathogens (see Table 1
+for more details on the panels).
+Multiplex tests have been welcomed with high hopes of reducing the time needed
+for speci ﬁc diagnosis, the amount of CSF needed, empirical antibiotic use, and overall
+costs, etc., and some positive outcomes have already been reported (14 –16). Multiplex
+panel assays have also raised concerns about their use and the interpretation of their
+results (17, 18), and thus, the evaluation of the new options is of great importance.
+Comparisons of the two panels will give valuable information on the performances of
+these assays and practical knowledge for clinical laboratories interpreting the results of
+panel assays. In this study, the performance of the newly released QIA/ME assay was
+evaluated by comparing it with the performances of FA/ME and the reference methods
+TABLE 1 Pathogens detected by the QIAstat-Dx meningitis/encephalitis panel and the BioFire FilmArray meningitis/encephalitis panel and
+information on the reference methodsa
+Pathogen
+Detection of pathogen
+by panel
+Reference method(s) (reference) Template vol ( mL)QIA/ME FA/ME
+Virusesb
+CMV NA X Real-time PCR (31 ) 10
+HSV-1 X X Real-time PCR using Qiagen artus HSV-1/2 5
+HSV-2 X X Real-time PCR using Qiagen artus HSV-1/2 5
+Human EV X X Real-time PCR (32 ) or Cepheid Xpert EV 7
+HHV-6 X X Real-time PCR (33 ) 10
+HPeV X X Real-time PCR (32 ) 7
+VZV X X Real-time PCR using Qiagen artus VZV 5
+Bacteria
+Escherichia coli K1 X X Pathogen not tested in this study
+Haemophilus inﬂuenzae X X Bacterial culturing
+Listeria monocytogenes X X Bacterial culturing
+Mycoplasma pneumoniae X NA Pathogen not tested in this study
+Neisseria meningitidis X X Bacterial culturing
+Streptococcus agalactiae X X Bacterial culturing
+Streptococcus pneumoniae X X Bacterial culturing
+Streptococcus pyogenes X NA Pathogen not tested in this study
+Fungi
+Cryptococcus gattii/C. neoformans X X Antigen testing, microscopy
+aSee references 31–33. QIA/ME, QIAstat-Dx meningitis/encephalatis panel; FA/ME, BioFire FilmArray meningitis/encephalitis panel; CMV, cytomegalovirus; HSV-1, h erpes
+simplex virus 1; EV, enterovirus; HHV-6, human herpesvirus 6; HPeV, human parechovirus; VZV, varicella-zoster virus; NA, not applicable.
+bFor viruses, PCR was performed using NucliSENS easyMAG with a sample volume of 200 mL and an elution volume of 25 mL.
+Evaluation of the QIAstat-Dx ME Assay Microbiology Spectrum
+May/June 2023 Volume 11 Issue 3 10.1128/spectrum.05144-22 2
+
+===== PAGE 3 =====
+used in our laboratory. The study was further continued by focusing speci ﬁcally on
+HSV-1, HSV-2, and VZV detection performance by comparing six different commercial
+assays using dilution series.
+RESULTS
+Results for patient samples. We analyzed the CSF samples in parallel using QIA/
+ME and FA/ME. FA/ME was considered a comparator method in this analysis. The posi-
+tive percent agreement (PPA) and negative percent agreement (NPA) of QIA/ME were
+100% for all included pathogens except S. pneumoniae (Table 2). The NPA for S. pneu-
+moniae was 98.7%, and this was due to one sample that was positive by our diagnostic
+reference method and QIA/ME but negative by FA/ME. Unfortunately, there was not
+enough sample material for further discrepancy analyses.
+The performances of the QIA/ME and FA/ME tests were similar when positive results
+were compared to the results of the diagnostic reference methods (see Tables 4 and
+5). The overall PPAs were 95.1% for QIA/ME and 93.8% for FA/ME. The lowest single
+PPA (50%) was seen for human herpesvirus 6 (HHV-6) (both QIA/ME and FA/ME versus
+the reference method); however, there were only two positive samples included in the
+evaluation. One sample was weakly positive by the reference method (quanti ﬁcation
+cycle [C
+q] value of 39.3), but both QIA/ME and FA/ME gave a negative test result, which
+was deemed a false-negative result. The other HHV-6-positive sample was a doubly
+positive sample with additional cytomegalovirus (CMV) positivity. This was correctly
+identiﬁed as doubly positive by FA/ME, but QIA/ME lacks CMV identi ﬁcation.
+The diluted samples (Table 3) performed well: all diluted bacterial samples gave the
+expected results according to the reference method. Two diluted samples, one positive
+for HSV-1 and another positive for HSV-2, were negative by both QIA/ME and FA/ME.
+We reanalyzed these samples using the reference method, which identi ﬁed HSV-1 ( C
+q
+value of 28.1) and HSV-2 ( Cq value of 33.2) respectively. The unidenti ﬁed HSV samples
+decreased the PPAs to 90% for HSV-1 and 91.7% for HSV-2 (Tables 4 and 5).
+Results of herpesvirus dilutions. To demonstrate the performance of the QIA/ME
+assay near the limit of detection, we prepared a dilution series of HSV-1, HSV-2, and VZV
+(Table 6). As expected, less-multiplexed real-time PCR methods with separate extraction
+(especially RealStar assays) detected much more dilute samples than the panel assays, and
+the viral target was detected even in the most dilute samples. Overall, FA/ME performed
+better than QIA/ME with herpesvirus dilutions. FA/ME seemed to perform even better than
+the Simplexa HSV 1&2 direct assay, especially with HSV-2 dilutions (Table 6). The Simplexa
+HSV 1&2 direct assay targets only HSV-1 and -2 and is also considered a rapid diagnostic
+TABLE 2 Performance of QIA/ME against FA/ME using patient samples a
+Target
+No. of samples with result
+PPA 95% CI for PPA (%) NPA 95% CI for NPA (%)TP FP FN TN b
+EV 6 0 0 73 100 55.7 to 100 100 94.0 to 100
+HHV-6 1 0 0 78 100 16.8 to 100 100 94.4 to 100
+HPeV 4 0 0 75 100 45.4 to 100 100 94.2 to 100
+HSV-1 9 0 0 70 100 65.5 to 100 100 93.8 to 100
+HSV-2 11 0 0 68 100 70.0 to 100 100 93.6 to 100
+VZV 6 0 0 73 100 55.7 to 100 100 94.0 to 100
+H. inﬂuenzae 2 0 0 77 100 29.0 to 100 100 94.3 to 100
+L. monocytogenes 5 0 0 74 100 51.1 to 100 100 94.1 to 100
+N. meningitidis 1 0 0 78 100 16.8 to 100 100 94.4 to 100
+S. agalactiae 6 0 0 73 100 55.7 to 100 100 94.0 to 100
+S. pneumoniae 5 1 0 73 100 51.1 to 100 98.7 92.0 to .99.9
+C. gattii/C. neoformans 1 0 0 78 100 16.8 to 100 100 94.4 to 100
+Total 57 1 0 16 100 92.5 to 100 94.1 71.1 to .99.9
+aTP, true positive; FP, false positive; FN, false negative; TN, true negative; PPA, positive percent agreement; CI, con ﬁdence interval; NPA, negative percent agreement.
+bIn total, 16 negative samples were run. The true-negative count is the sum of the 16 negative samples plus the number of all other samples run by FA/ME (63 in total) with
+different targets detected (for example, the true-negative count for enterovirus was calculated as 63 2 6 1 16 = 73).
+Evaluation of the QIAstat-Dx ME Assay Microbiology Spectrum
+May/June 2023 Volume 11 Issue 3 10.1128/spectrum.05144-22 3
+
+===== PAGE 4 =====
+TABLE 3 Results for positive patient samples using the reference method, QIA/ME, and FA/ME a
+Reference method
+interpretation(s)
+Reference method Cq
+value(s) or growth on
+plate
+Interpretation of
+QIA/ME result
+QIA/ME
+Cq value
+Interpretation(s)
+of FA/ME result
+Dilution factor
+if diluted
+CMV 24.1 Negative NA CMV
+EV 26.1 EV 31.9 EV 1:2
+EV 29.4 EV 32.3 EV
+EV 29.5 EV 35.3 EV
+EV 29.9 EV 34.9 EV 1:2
+EV 30.3 EV 34.6 EV
+EV 33.8 EV 28.8 EV 1:3
+HHV-6 39.3 (rerun, 37.7) Negative NA Negative
+HHV-6 and CMV HHV-6, 32.8; CMV, 38.9 HHV-6 29.7 CMV and HHV-6
+HPeV 31.9 HPeV 33.2 HPeV 1:4
+HPeV 32.1 HPeV 34.5 HPeV 1:3
+HPeV 34.2 HPeV 36.9 HPeV
+HPeV 36.6 HPeV 35.1 HPeV
+HSV-1 13.4 HSV-1 22.6 HSV-1
+HSV-1 20.1 HSV-1 31.1 HSV-1
+HSV-1 20.5 HSV-1 30.8 HSV-1
+HSV-1 21.0 Error (rerun, HSV-1) 31.1 HSV-1
+HSV-1 23.5 HSV-1 31.0 HSV-1
+HSV-1 23.8 Error (rerun, HSV-1) 31.0 HSV-1
+HSV-1 24.0 Failed (rerun, HSV-1) 33.3 HSV-1
+HSV-1 24.6 HSV-1 32.0 HSV-1
+HSV-1 26.5 Error (rerun, HSV-1) 33.9 HSV-1
+HSV-1 28.0 (rerun, 28.1) Negative NA Negative 1:3
+HSV-2 23.6 HSV-2 28.8 HSV-2
+HSV-2 24.0 HSV-2 32.3 HSV-2
+HSV-2 25.1 HSV-2 32.9 HSV-2
+HSV-2 25.4 HSV-2 33.4 HSV-2
+HSV-2 26.1 HSV-2 31.9 HSV-2
+HSV-2 26.8 HSV-2 34.0 HSV-2
+HSV-2 26.9 HSV-2 36.4 HSV-2
+HSV-2 27.5 HSV-2 35.6 HSV-2
+HSV-2 28.5 (rerun, 33.2) Negative NA Negative 1:3
+HSV-2 28.9 HSV-2 34.6 HSV-2
+HSV-2 29.4 HSV-2 34.9 HSV-2
+HSV-2 29.5 HSV-2 37.1 HSV-2
+VZV 20.6 VZV 26.7 VZV
+VZV 24.0 VZV 31.1 VZV
+VZV 26.35 VZV 30.1 VZV
+VZV 26.8 VZV 33.3 VZV
+VZV 27.9 VZV 32.5 VZV
+VZV 32.2 VZV 35.5 VZV
+H. inﬂuenzae 111
+b H. inﬂuenzae 22.1 H. inﬂuenzae 1:2.5
+H. inﬂuenzae 111 H. inﬂuenzae 26.9 H. inﬂuenzae
+H. inﬂuenzae 1 Failed NA H. inﬂuenzae 1:4
+L. monocytogenes 111 L. monocytogenes 23.6 L. monocytogenes
+L. monocytogenes 11 L. monocytogenes 34.4 L. monocytogenes 1:3
+L. monocytogenes 11 L. monocytogenes 35.2 L. monocytogenes 1:10
+L. monocytogenes 11 L. monocytogenes 35.5 L. monocytogenes
+L. monocytogenes 11 L. monocytogenes 32.4 L. monocytogenes 1:1.75
+N. meningitidis (type B) 11 N. meningitidis 17.7 N. meningitidis 1:1.25
+S. agalactiae 111 S. agalactiae 23.2 S. agalactiae 1:2
+S. agalactiae 11 S. agalactiae 23.6 S. agalactiae 1:1.25
+S. agalactiae 11 S. agalactiae 28.4 S. agalactiae 1:1.4
+S. agalactiae 11 S. agalactiae 24.2 S. agalactiae 1:10
+S. agalactiae 1 S. agalactiae 29.4 S. agalactiae
+S. agalactiae 1 S. agalactiae 33.3 S. agalactiae 1:10
+S. pneumoniae 1 S. pneumoniae 29.0 S. pneumoniae 1:5
+S. pneumoniae 111 S. pneumoniae 16.6 S. pneumoniae 1:2
+S. pneumoniae 111 S. pneumoniae 15.4 S. pneumoniae
+(Continued on next page)
+Evaluation of the QIAstat-Dx ME Assay Microbiology Spectrum
+May/June 2023 Volume 11 Issue 3 10.1128/spectrum.05144-22 4
+
+===== PAGE 5 =====
+assay. Allplex Meningitis-V1 is a multiplex assay but with a separate extraction step, such
+as in the other two real-time PCR methods. This assay also performed well, detecting only
+slightly fewer positives than artus HSV-1/2 and RealStar HSV with HSV-1 and -2.
+Cq values are shown in Table 6. However, Cq values cannot be used for quantitation
+for samples in qualitative assays, but the values are a tool to estimate if the sample is
+near the limit of detection or strongly positive.
+Results for external quality control samples. QCMD (Quality Control for Molecular
+Diagnostics) 2021 central nervous system I (viral meningitis and encephalitis) external
+quality assessment (EQA) pro ﬁciency samples were used to evaluate the performances
+of the QIA/ME and FA/ME tests for viral targets (HSV, VZV, enterovirus, and parechovirus).
+Both tests performed well (Table 7) and had 100% consistency with the expected results.
+User experience and device functionality of QIA/ME. Rapid diagnostics have
+deliberately been designed to be user-friendly, and QIA/ME is not an exception: the
+handling of the assay cassette is even faster and easier than with FA/ME as the user
+pipettes the sample directly into the cassette, which is then loaded into the QIAstat-Dx
+analyzer. Using the QIAstat-Dx analyzer was as easy as using the FilmArray analyzer.
+The user does not need any extra programs or computers as the results can be read
+directly from the analyzer ’s touch screen, or the results can be sent to the laboratory
+information management system (LIS) (not tested in this study). Clear advantages of
+QIA/ME are the reported C
+q values and PCR ampli ﬁcation curves.
+The total error rate of QIA/ME in this study was 6.5% (3 errors and 4 failed results
+from 108 samples run, including dilutions and quality control [QC] samples). The FA/
+ME error rate was 0% (total of 115 samples run). There were three errors with QIA/ME
+during the study; two of them were due to QIAstat-Dx analyzer problems. One error
+TABLE 3 (Continued)
+Reference method
+interpretation(s)
+Reference method Cq
+value(s) or growth on
+plate
+Interpretation of
+QIA/ME result
+QIA/ME
+Cq value
+Interpretation(s)
+of FA/ME result
+Dilution factor
+if diluted
+S. pneumoniae 111 S. pneumoniae 16.9 Negative
+S. pneumoniae 111 S. pneumoniae 22.1 S. pneumoniae 1:2.5
+S. pneumoniae NA S. pneumoniae 22.8 S. pneumoniae 1:10
+C. neoformans NA C. gattii/C. neoformans 29.9 C. gattii/C. neoformans 1:10
+aThe Cq results from the discrepancy analysis or rerun interpretations after errors or failed results are shown in parentheses (reruns). The dilution facto r is presented if
+applicable. NA, not applicable.
+bGrowth on plate: 1, single colonies; 11, multiple segments; 111, conﬂuent growth.
+TABLE 4 Performance of QIA/ME against the reference method using positive patient
+samplesa
+Target
+No. of samples
+with result by
+QIA/ME
+PPA 95% CI (%)TP FN
+EV 6 0 100 55.7 to 100
+HHV-6 1 1 50 9.5 to 90.5
+HPeV 4 0 100 45.4 to 100
+HSV-1 9 1 90 57.4 to .99.9
+HSV-2 11 1 91.7 62.5 to .99.9
+VZV 6 0 100 55.7 to 100
+H. inﬂuenzae 2 0 100 29.0 to 100
+L. monocytogenes 5 0 100 51.1 to 100
+N. meningitidis 1 0 100 16.8 to 100
+S. agalactiae 6 0 100 55.7 to 100
+S. pneumoniae 6 0 100 55.7 to 100
+C. gattii/C. neoformans 1 0 100 16.8 to 100
+Total 58 3 95.1 86.0 to 98.9
+aTP, true positive; FN, false negative; PPA, positive percent agreement; CI, con ﬁdence interval.
+Evaluation of the QIAstat-Dx ME Assay Microbiology Spectrum
+May/June 2023 Volume 11 Issue 3 10.1128/spectrum.05144-22 5
+
+===== PAGE 6 =====
+was due to a test cassette problem. These three samples were rerun in another ana-
+lyzer and other test cassettes, and they received the expected results in the second run
+(all three were positive for HSV-1). In addition, four patient samples gave failed results
+with QIA/ME. Three of these samples were rerun and received the same results as those
+of the FA/ME and reference methods (two negative samples and one HSV-1-positive
+sample). The fourth failed sample was H. in ﬂuenzae positive by the reference method
+and FA/ME. Unfortunately, there was not enough CSF left to rerun this sample with
+QIA/ME.
+DISCUSSION
+Infectious meningitis, encephalitis, or meningoencephalitis is always a severe and
+life-threating condition. There are many possible causes, including bacterial, viral, or
+fungal agents. The rapid identi ﬁcation of the infectious agent is essential for the selec-
+tion of the appropriate treatment, and multiplex panel assays aim to answer this need.
+In this study, we evaluated the recently released CE-IVD-marked QIAstat-Dx meningi-
+tis/encephalitis panel (QIA/ME). The results of the patient sample analyses indicated
+that the new QIA/ME assay and the BioFire FilmArray meningitis/encephalitis (FA/ME)
+assay are comparable and perform quite similarly.
+In this study, with a relatively small sample size, the positive and negative percent
+agreements of QIA/ME and FA/ME (Tables 3 to 5) were slightly better than the speci ﬁc-
+ity and sensitivity values seen in previous studies evaluating FA/ME (17 –24). The PPA
+for QIA/ME (compared to the reference methods) was 95% in our study, and for exam-
+ple, Tansarli and Chapin (18) estimated a 90% mean sensitivity (and a 97% mean speci-
+ﬁcity) for FA/ME in their meta-analysis.
+Since CNS infection is a severe condition with considerable mortality and morbidity,
+there should not be false-positive or -negative results by the assays. However, previous
+studies have drawn attention to false-positive and -negative results using FA/ME (17,
+18). In our study, no false-positive results were observed, but a few false-negative
+results were detected. Previous reports have found false-negative results mostly for
+HSV-1, HSV-2, enteroviruses, and Cryptococcus gattii /C. neoformans using FA/ME (17,
+18, 22). In this study, QIA/ME was unable to identify HSV-1-, HSV-2-, and HHV-6-positive
+samples (one each). These same samples were also negative by FA/ME, which may sug-
+gest similar problems with the identi ﬁcation of herpesviruses. In addition, we noted
+one false-negative result for S. pneumoniae using FA/ME. However, S. pneumoniae has
+previously been linked mainly to false-positive results (18, 19, 23).
+TABLE 5 Performance of FA/ME against reference method using positive patient samples a
+Target
+No. of samples
+with result by
+FA/ME
+PPA 95% CI (%)TP FN
+CMV 2 0 100 29.0 to 100
+EV 6 0 100 55.7 to 100
+HHV-6 1 1 50.0 9.5 to 90.5
+HPeV 4 0 100 45.4 to 100
+HSV-1 9 1 90.0 57.4 to .99.9
+HSV-2 11 1 91.7 62.5 to .99.9
+VZV 6 0 100 55.7 to 100
+H. inﬂuenzae 3 0 100 38.3 to 100
+L. monocytogenes 5 0 100 51.1 to 100
+N. meningitidis 1 0 100 16.8 to 100
+S. agalactiae 6 0 100 55.7 to 100
+S. pneumoniae 5 1 83.3 41.8 to 98.9
+C. gattii/C. neoformans 1 0 100 16.8 to 100
+Total 60 4 93.8 84.6 to 98.0
+aTP, true positive; FN, false negative; PPA, positive percent agreement; CI, con ﬁdence interval.
+Evaluation of the QIAstat-Dx ME Assay Microbiology Spectrum
+May/June 2023 Volume 11 Issue 3 10.1128/spectrum.05144-22 6
+
+===== PAGE 7 =====
+TABLE 6 Results for the HSV-1, HSV-2, and VZV dilution series analyzed using six different assays a
+Dilution and parameter
+Value for assay
+QIA/ME FA/ME
+Simplexa HSV
+1&2 direct
+Allplex
+Meningitis-V1
+artus
+HSV-1/2
+RealStar
+HSV
+HSV-1
+1:100,000
+Result Positive Positive Positive Positive Positive Positive
+C
+q or qualitative value 36.0 1 35.7 33.9 21.9 34.3
+1:200,000
+Result Positive Positive Positive Positive Positive Positive
+Cq for replicate 1/replicate 2 or qualitative value 36.2/36.4 1/1 37/38.5 35.4/34.5 22.9/24.5 35.5/35.0
+1:1,000,000
+Result Negative Borderline Borderline Positive Positive Positive
+Cq for replicate 1/replicate 2/replicate 3 or
+qualitative value
+0/0 1/2 0/37.9/0 37.7/37.6/37.5 24.5/27.5/26.3 37.7/36.8/36.3
+1:2,000,000
+Result NA Positive Borderline Positive Positive Positive
+C
+q for replicate 1/replicate 2/replicate 3 or
+qualitative value
+1/1 0/39.1/0 38.8/0/27.9 0/27.4/27.7 36.8/36.9/37.5
+1:10,000,000
+Result NA Borderline Negative Negative Borderline Borderline
+Cq for replicate 1/replicate 2/replicate 3 or
+qualitative value
+1/2 0/0/0 0/0/0 0/27.8/0 0/38.6/0
+HSV-2
+1:100,000
+Result Positive Positive Positive Positive Positive Positive
+Cq or qualitative value 35.6 1 35.3 33.7 24.7 34.7
+1:200,000
+Result Positive Positive Positive Positive Positive Positive
+Cq for replicate 1/replicate 2 or qualitative value 36.0/35.9 1/1 35.7/38.2 37.3/34.8 24.9/26.5 35.5/35.1
+1:1,000,000
+Result Borderline Positive Borderline Borderline Positive Positive
+Cq for replicate 1/replicate 2/replicate 3 or
+qualitative value
+38.0/0 1/1 0/38.4/0 0/36.7/0 0/29.0/27.7 37.1/38.0/37.0
+1:2,000,000
+Result Negative Positive Negative Positive Borderline Positive
+Cq for replicate 1/replicate 2/replicate 3 or
+qualitative value
+0/0 1/1 0/0/0 0/36.1/37.3 0/30.5/0 40.20/43.2/38.3
+1:10,000,000
+Result NA Borderline Negative Negative Negative Positive
+C
+q for replicate 1/replicate 2/replicate 3 or
+qualitative value
+1/2 0/0/0 0/0/0 0/0/0 0/41.7/39.9
+VZV
+1:100,000
+Result Positive Positive Failed b Positive Positive Positive
+Cq or qualitative value 33.7 1 NA 31.4 27.3 28.9
+1:200,000
+Result Positive Positive Positive Positive Positive Positive
+Cq for replicate 1/replicate 2 qualitative value 36.9 1 38.2/37.3 32.6/33.8 28.3/31.6 29.9/30.5
+1:1,000,000
+Result Positive Positive Positive Positive Positive Positive
+Cq for replicate 1/replicate 2/replicate 3 or
+qualitative value
+37.3/37.1 1/1 38.9/37.9/39.9 34.6/38.6/35.8 30.3/34.9/32.3 31.9/32.9/32.3
+1:2,000,000
+Result Borderline Positive Positive Positive Positive Positive
+C
+q for replicate 1/replicate 2/replicate 3 or
+qualitative value
+38.7/0 1/1 38.9/40.1/0 0/37.1/37.5 33.1/38.4/33.7 33.2/33.9/33.7
+(Continued on next page)
+Evaluation of the QIAstat-Dx ME Assay Microbiology Spectrum
+May/June 2023 Volume 11 Issue 3 10.1128/spectrum.05144-22 7
+
+===== PAGE 8 =====
+Further studies using dilution series suggested that FA/ME might be more sensitive
+than QIA/ME for the detection of herpes simplex viruses. There was a clear difference in
+the results of HSV-1 and HSV-2 dilution series by QIA/ME and FA/ME (Table 6). Yet this
+experiment was prepared with only one representative strain, and the abilities of the
+assays to detect different strains may vary. The dilution series experiment was prompted
+by previous reports on the lack of sensitivity of the FA/ME assay for the detection of her-
+pesviruses (12, 13, 17; L. Mannonen, R. Loginov, T. Holma, J. Antikainen, unpublished data).
+In the dilution series experiment, we tested other commercial assays in addition to
+QIA/ME and FA/ME. For instance, we used the multiplexed Allplex Meningitis-V1 assay
+from Seegene. To our knowledge, there are no such previous reports on the Allplex
+Meningitis-V1 panel assay. Overall, one or two target PCR methods are still probably
+the most common methods used to detect herpesviruses (12). artus from Qiagen and
+RealStar from Altona were included in the evaluation of the dilution series of HSV-1,
+HSV-2, and VZV, and they performed better than the multiple-target PCR panel assays,
+as expected. The fewest differences between the assays were seen for VZV detection.
+Published data are accumulating for FA/ME, making it clear that it cannot be used as a
+stand-alone test. Also, both FA/ME and QIA/ME have several limitations listed in their
+instructions for use (BioFire FilmArray ME panel CE-IVD instruction booklet [BioFire Diagnostics,
+bioMérieux LLC] and QIAstat-Dx ME panel instructions for use [handbook], January
+2022 [Qiagen GmbH]). One of the limitations is the inability to identify all viral or bacte-
+rial strains with suf ﬁcient sensitivity. For instance, neither of the tests identi ﬁes all HSV-
+1 strains, and the sensitivity for HSV-1, which is one of the most important pathogens,
+is compromised. Furthermore, it should be noted that the analytical veri ﬁcation of
+QIA/ME has shown a potential risk of false-negative results for HSV-1 when S. pneumo-
+niae is also present in the sample. Previous studies have suggested that precautions
+should be taken when diagnosing a patient based solely on FA/ME results and that
+additional con ﬁrmatory testing is still needed (17, 23, 24). These studies suggest the
+need for con ﬁrmatory testing, especially for HSV-1, HSV-2, and enteroviruses. The
+results of our study also support the need for further con ﬁrmatory testing for at least
+TABLE 7 Results for quality control samples run using QIA/ME and FA/ME (QCMD 2021
+central nervous system I [viral meningitis and encephalitis] EQA program)
+QC sample code QC sample content Results of QIA/ME Results of FA/ME
+CNSI21S-01 EV (echovirus 30) EV EV
+CNSI21S-02 HSV-2 HSV-2 HSV-2
+CNSI21S-03 HPeV (type 1) HPeV HPeV
+CNSI21S-04 VZV (9/84) VZV VZV
+CNSI21S-05 Negative Negative Negative
+CNSI21S-06 HSV-1 HSV-1 HSV-1
+CNSI21S-07 EV (A71) EV EV
+CNSI21S-08 HPeV (type 3) HPeV HPeV
+CNSI21S-09 HSV-1 HSV-1 HSV-1
+CNSI21S-10 VZV (Ellen) VZV VZV
+Concordance (%) 100 100
+TABLE 6 (Continued)
+Dilution and parameter
+Value for assay
+QIA/ME FA/ME
+Simplexa HSV
+1&2 direct
+Allplex
+Meningitis-V1
+artus
+HSV-1/2
+RealStar
+HSV
+1:10,000,000
+Result Negative Borderline Negative Borderline Negative Positive
+Cq for replicate 1/replicate 2/replicate 3 or
+qualitative value
+0 1/2 0/0/0 0/37.7/0 0/0/0 35.8/36.7/37.7
+aResults are interpreted as positive, negative, or borderline. The numbers below the results are Cq values obtained from replicate analyses (1 to 3 replicates were run for each
+dilution). The BioFire FilmArray ME (FA/ME) assay does not give Cq values. Dark shading indicates a positive result. Light shading indicates results that are in the detection
+limit area and where the result was positive in only one replicate. QIA/ME, QIAstat-Dx ME panel.
+bInvalid internal control result. The assay does not make the interpretation. The sample was not rerun.
+Evaluation of the QIAstat-Dx ME Assay Microbiology Spectrum
+May/June 2023 Volume 11 Issue 3 10.1128/spectrum.05144-22 8
+
+===== PAGE 9 =====
+HSV-1 and HSV-2 when using QIA/ME. This ﬁnding naturally needs further studies of
+QIA/ME with a wider range of samples.
+However, rapid methods have great potential in the diagnostics of meningitis and/
+or encephalitis, and these assays are likely most useful in emergency departments.
+There are reports of clearly positive impacts of the use of panel assays for meningitis
+and/or encephalitis diagnostics, for instance, in reducing the time to diagnosis and
+shortening empirical antibiotic use (14, 15). QIA/ME is also a rapid assay with a run
+time of 1 h and with the availability of an LIS for fast and reliable reporting to the clinic.
+Both QIA/ME and FA/ME need only 200
+mL of a CSF sample, which is important with
+the usually low sample volume. However, in cases of an error or a failed result, the lab-
+oratory must rerun the sample, and more sample is then needed. This makes the reli-
+ability of the assays and analyzers critical. In this study, FA/ME was more reliable than
+QIA/ME, with 0% and 6.5% error rates, respectively.
+Interestingly, some laboratories have also reported an increase in the prevalence of
+ﬁndings when using the FA/ME test (25). As a fair number of meningitis or encephalitis
+patients are left without a ﬁnal diagnosis of the causative agent, it might be beneﬁcial to
+test more patients with rapid molecular assays, but it may also add some false-positive
+results. For instance, the instructions for use for QIA/ME warn that Cutibacterium acnesor
+Mycoplasma genitaliummay give a false-positiveMycoplasma pneumoniaeresult, and simi-
+larly, Haemophilus haemolyticusmay be falsely identiﬁed as Haemophilus inﬂuenzae.A l s o ,
+not all ﬁndings may be equally signiﬁcant in the panel assays, and it is of the utmost im-
+portance to consider all aspects of the patient’s situation when making clinical decisions.
+Although HHV-6 can cause severe CNS disease, especially in immunocompromised hosts,
+a positive HHV-6 ﬁnding may also result from subclinical reactivation of the latent virus or
+chromosomal integration and may not be relevant for the CNS infection (26–29). Furthermore,
+one can detect only those pathogens that are involved in the panel and not potential new or
+rare causes, which could be found, for example, by bacterial culture. Thus, rapid diagnostics
+cannot replace all of the current methods since they may have insufﬁcient sensitivity, and the
+panels lack many pathogens that potentially cause meningitis or encephalitis. Moreover, bac-
+terial antibiotic sensitivity cannot be fully determined by rapid diagnostic methods.
+Ideally, rapid testing for the most common microbes causing CNS infections simul-
+taneously improves patient care and outcomes and reduces the overall costs of patient
+treatment. However, the most important thing is the quality of the test. Here, we have
+shown that there is still room for improvement in CSF diagnostics using rapid cassette
+tests. Highly multiplexed assays are usually more dif ﬁcult to design so that the sensitiv-
+ity for all targets would be optimal. Therefore, more targeted, less multiplexed panels
+in a rapid cassette format for the diagnosis of CNS infections might make sense.
+Study limitations. This is a retrospective single-center study in which frozen residual
+CSF samples from clinical diagnostics were used. Testing of CNS infection assays are usually
+limited by the small sample size, and the samples are often prechosen based on availabil-
+ity, which was also true for this study. We aimed to evaluate the performance of QIA/ME
+with as wide of a range of positive CSF samples as possible, and this study does not repre-
+sent the real-life situation in a clinical laboratory, where the majority of CSF samples are
+negative. Based on the availability of residual samples, this study lacked some bacterial
+pathogen targets completely, and some pathogen targets had only a few representatives.
+With the preselected samples and with the priority of having enough sample material, this
+study had a rather narrow-range C
+q v a l u es a m p l eg r o u p ,w h i c hd o e sn o tr eﬂect the real
+clinical situation (Table 3). Thus, the material lacked more challenging samples with low vi-
+ral loads.
+Conclusions. The recently established QIA/ME assay is a rapid diagnostic multiplex
+PCR assay that signiﬁcantly reduces the time to a result and the amount of a CSF sample
+needed when meningitis or encephalitis is suspected. QIA/ME performed very similarly to
+FA/ME, and further studies are expected to conﬁrm and widen these ﬁrst observations of
+the performance of this assay. Panel assays such as QIA/ME and FA/ME provide an option
+for the rapid diagnostics of central nervous system infections in clinical laboratories, but
+users should interpret the results carefully in the context of individual patients.
+Evaluation of the QIAstat-Dx ME Assay Microbiology Spectrum
+May/June 2023 Volume 11 Issue 3 10.1128/spectrum.05144-22 9
+
+===== PAGE 10 =====
+MATERIALS AND METHODS
+Panel assays and reference methods. The QIAstat-Dx meningitis/encephalitis (ME) panel (QIA/ME;
+Qiagen GmbH, Hilden, Germany) was used according to the manufacturer ’s instructions with QIAstat-Dx
+analyzer 1.0 (Qiagen GmbH) and QIAstat-Dx Application software 1.4.0.
+The BioFire FilmArray meningitis/encephalitis (ME) panel (FA/ME; BioFire Diagnostics, bioMérieux LLC,
+Salt Lake City, UT, USA) was used according to the manufacturer ’s instructions with the BioFire FilmArray
+Torch instrument and software (BioFire Diagnostics, bioMérieux LLC). All of the pathogens included in QIA/
+ME and FA/ME and the reference methods used (PCR methods) are listed in Table 1. For culturing, the clinical
+samples were cultured at the Helsinki University Hospital Laboratory using standard methods (30).
+Samples and patients. Patient samples used in this study were residual frozen CSF samples sent to
+the Helsinki University Hospital Laboratory from 2017 to 2022. The samples were sent for meningitis and/
+or encephalitis diagnostics. The main selection criterion was that there was enough residual CSF to carry out
+both the QIA/ME and FA/ME tests (200
+mL is required for each analysis). Second, we aimed to have represen-
+tative samples for most of the pathogens included in the two panels (see Table 1 for the list of pathogens).
+We did not have samples for Escherichia coli K1, Streptococcus pyogenes(only for QIA/ME), and Mycoplasma
+pneumoniae(only for QIA/ME). The number of samples in each pathogen category was limited by the sample
+volume. Thus, the number of positive samples was increased by diluting positive patient samples in residual
+negative CSF. Altogether, 23 samples were diluted, most of which were bacterial samples (dilution factors are
+shown in Table 3). The residual negative CSF samples were deﬁned negative using the FA/ME assay; in addi-
+tion, the diluted samples were reanalyzed using the appropriate reference method.
+In total, 63 positive CSF samples were analyzed (positive by the reference method). The median age of
+the patients was 47 years, with a range from a few weeks to 91 years. A total of 57% ( n = 36) of the positive
+samples were from male patients, and 43% (n = 27) were from female patients. In addition, 16 clinical sam-
+ples that were negative by FA/ME were analyzed. These negative samples were used for the calculation of
+the negative percent agreement of QIA/ME versus FA/ME. Besides these negative samples, samples with a
+positive result for one target (or two targets in the case of a doubly positive result) in the panel were consid-
+ered negative for all other targets in the statistical calculations.
+Dilution series. Dilution series of HSV-1, HSV-2, and VZV were tested in parallel with six different PCR
+methods. The dilution series were prepared from leftover cutaneous samples by diluting these into residual
+negative CSF (deﬁned as negative by FA/ME). A dilution series of 1:102 to 1:107 was constructed for each vi-
+rus. The dilution series were analyzed using QIA/ME and FA/ME. In addition, we used Simplexa HSV 1&2 direct
+(DiaSorin Molecular LLC, Cypress, CA, USA) and Simplexa VZV direct (DiaSorin Molecular LLC) assays with the
+Liaison MDX instrument according to the manufacturer ’s instructions. Dilution series were also analyzed
+using the Allplex Meningitis-V1 assay (Seegene Inc., Seoul, Republic of Korea), the artus HSV-1/2 LC PCR and
+VZV LC PCR kits (Qiagen GmbH), and RealStar HSV PCR kit 1.0 and VZV PCR kit 1.0 (Altona Diagnostics GmbH,
+Hamburg, Germany). For these tests, DNA extraction was performed by using the automated NucliSENS
+easyMAG system (bioMérieux, Boxtel, Netherlands) with a 200-mL starting sample volume, using a generic
+protocol, and eluting the sample into 25mL. The Allplex Meningitis-V1 assay was used with the CFX96 Dx sys-
+tem (Bio-Rad Laboratories, Hercules, CA, USA) and Seegene Viewer (V3.24.00) analysis software. The results of
+the artus assays were analyzed using the LightCycler 2.0 system (Roche, Basel, Switzerland), and the results of
+the RealStar assays were analyzed using the Applied Biosystems 7500 real-time PCR system (ABI7500;
+Thermo Fisher Scientiﬁc, Waltham, MA, USA).
+External quality control samples. The QCMD (Quality Control for Molecular Diagnostics) 2021 cen-
+tral nervous system I (viral meningitis and encephalitis) EQA program was purchased from QCMD
+(Glasgow, Scotland, UK).
+Statistical calculations. Positive percent agreement (PPA) was calculated using the equation 100% /C2
+TP/(TP 1 FN), where TP is a true-positive sample and FN is a false-negative sample. Negative percent agree-
+ment (NPA)was calculated using the equation 100% /C2TN/(TN 1 FP), where TN is a true-negative sample
+and FP is a false-positive sample.
+Conﬁdence intervals were calculated using an online version of GraphPad software (Dotmatics [https://
+www.graphpad.com/quickcalcs/confInterval1/{accessed 28 July 2022}]). The modi ﬁed Wald method was
+used for all conﬁdence interval calculations.
+Ethics statement. No ethics evaluation was needed. The study was approved by the Independent
+Institutional Review Board of the Hospital District of Helsinki and Uusimaa (15 March 2022; HUSLAB 15§/
+2022, 151/2022).
+ACKNOWLEDGMENTS
+We declare no conﬂict of interest.
+This study was supported by internal funding from the Helsinki University Hospital
+Laboratory.
+We greatly appreciate the skillful technical assistance of Paula Väre and Leila Shakari.
+REFERENCES
+1. World Health Organization. 2021. WHO fact sheet: meningitis. World Health Or-
+ganization, Geneva, Switzerland.https://www.who.int/news-room/fact-sheets/
+detail/meningitis.
+2. Brouwer MC, Tunkel AR, Van De Beek D. 2010. Epidemiology, diagnosis,
+and antimicrobial treatment of acute bacterial meningitis. Clin Microbiol
+Rev 23:467–492. https://doi.org/10.1128/CMR.00070-09.
+Evaluation of the QIAstat-Dx ME Assay Microbiology Spectrum
+May/June 2023 Volume 11 Issue 3 10.1128/spectrum.05144-22 10
+
+===== PAGE 11 =====
+3. van Ettekoven CN, van de Beek D, Brouwer MC. 2017. Update on com-
+munity-acquired bacterial meningitis: guidance and challenges. Clin
+Microbiol Infect 23:601 –606. https://doi.org/10.1016/j.cmi.2017.04.019 .
+4. Kohil A, Jemmieh S, Smatti MK, Yassine HM. 2021. Viral meningitis: an over-
+view. Arch Virol 166:335–345. https://doi.org/10.1007/s00705-020-04891-1.
+5. McGill F, Grif ﬁths MJ, Solomon T. 2017. Viral meningitis: current issues in
+diagnosis and treatment. Curr Opin Infect Dis 30:248 –256. https://doi.org/
+10.1097/QCO.0000000000000355.
+6. Tyler KL. 2018. Acute viral encephalitis. N Engl J Med 379:557 –566. https://
+doi.org/10.1056/NEJMra1708714.
+7. Whitley RJ, Soong SJ, Dolin R, Galasso GJ, Ch’ien LT, Alford CA. 1977. Adenine
+arabinoside therapy of biopsy-proved herpes simplex encephalitis. National
+Institute of Allergy and Infectious Diseases collaborative antiviral study. N
+Engl J Med 297:289–294. https://doi.org/10.1056/NEJM197708112970601.
+8. Koskiniemi M, Rantalaiho T, Piiparinen H, Von Bonsdorff CH, Färkkilä M,
+Järvinen A, Kinnunen E, Koskiniemi S, Mannonen L, Muttilainen M, Linnavuori
+K, Porras J, Puolakkainen M, Räihä K, Salonen EM, Ukkonen P, Vaheri A,
+Valtonen V. 2001. Infections of the central nervous system of suspected viral
+origin: a collaborative study from Finland. J Neurovirol 7:400–408. https://doi
+.org/10.1080/135502801753170255
+.
+9. Kennedy PGE, Steiner I. 2013. Recent issues in herpes simplex encephali-
+tis. J Neurovirol 19:346–350. https://doi.org/10.1007/s13365-013-0178-6.
+10. van de Beek D, Cabellos C, Dzupova O, Esposito S, Klein M, Kloek AT, Leib SL,
+Mourvillier B, Ostergaard C, Pagliano P, P ﬁster HW, Read RC, Sipahi OR,
+Brouwer MC, ESCMID Study Group for Infections of the Brain (ESGIB). 2016.
+ESCMID guideline: diagnosis and treatment of acute bacterial meningitis. Clin
+Microbiol Infect 22:S37–S62. https://doi.org/10.1016/j.cmi.2016.01.007.
+11. Poplin V, Boulware DR, Bahr NC. 2020. Methods for rapid diagnosis of menin-
+gitis etiology in adults. Biomark Med 14:459 –479. https://doi.org/10.2217/
+bmm-2019-0333.
+12. DeBiasi RL, Kleinschmidt-DeMasters BK, Weinberg A, Tyler KL. 2002. Use of
+PCR for the diagnosis of herpesvirus infections of the central nervous system.
+J Clin Virol 25:5–11. https://doi.org/10.1016/S1386-6532(02)00028-8.
+13. Kanaujia R, Biswal M, Angrup A, Ray P. 2022. Diagnostic accuracy of the
+metagenomic next-generation sequencing (mNGS) for detection of bac-
+terial meningoencephalitis: a systematic review and meta-analysis. Eur J
+Clin Microbiol Infect Dis 41:881 –891. https://doi.org/10.1007/s10096-022
+-04445-0
+.
+14. Messacar K, Palmer C, Gregoire L, Elliott A, Ackley E, Perraillon MC, Tyler KL,
+Dominguez SR. 2022. Clinical and ﬁnancial impact of a diagnostic steward-
+ship program for children with suspected central nervous system infection. J
+Pediatr 244:161–168.e1.https://doi.org/10.1016/j.jpeds.2022.02.002.
+15. Choi JJ, Westblade LF, Gottesdiener LS, Liang K, Li HA, Wehmeyer GT,
+Glesby MJ, Simon MS. 2021. Impact of a multiplex polymerase chain reac-
+tion panel on duration of empiric antibiotic therapy in suspected bacte-
+rial meningitis. Open Forum Infect Dis 8:ofab467. https://doi.org/10.1093/
+oﬁd/ofab467.
+16. Cailleaux M, Pilmis B, Mizrahi A, Lourtet-Hascoet J, Nguyen Van J-C, Alix L,
+Couzigou C, Vidal B, Tattevin P, Le Monnier A. 2020. Impact of a multiplex
+PCR assay (FilmArray) on the management of patients with suspected cen-
+tral nervous system infections. Eur J Clin Microbiol Infect Dis 39:293 –297.
+https://doi.org/10.1007/s10096-019-03724-7.
+17. Vetter P, Schibler M, Herrmann JL, Boutolleau D. 2020. Diagnostic challenges
+of central nervous system infection: extensive multiplex panels versus step-
+wise guided approach. Clin Microbiol Infect 26:706 –712. https://doi.org/10
+.1016/j.cmi.2019.12.013.
+18. Tansarli GS, Chapin KC. 2020. Diagnostic test accuracy of the BioFire Fil-
+mArray meningitis/encephalitis panel: a systematic review and meta-
+analysis. Clin Microbiol Infect 26:281 –290. https://doi.org/10.1016/j.cmi
+.2019.11.016.
+19. Leber AL, Everhart K, Balada-Llasat J-M, Cullison J, Daly J, Holt S, Lephart
+P, Salimnia H, Schreckenberger PC, DesJarlais S, Reed SL, Chapin KC,
+LeBlanc L, Johnson JK, Soliven NL, Carroll KC, Miller J-A, Dien Bard J,
+Mestas J, Bankowski M, Enomoto T, Hemmert AC, Bourzac KM. 2016. Mul-
+ticenter evaluation of BioFire FilmArray meningitis/encephalitis panel for
+detection of bacteria, viruses, and yeast in cerebrospinal ﬂuid specimens.
+J Clin Microbiol 54:2251–2261. https://doi.org/10.1128/JCM.00730-16.
+20. Trujillo-Gómez J, Tsokani S, Arango-Ferreira C, Atehortúa-Muñoz S, Jimenez-
+Villegas MJ, Serrano-Tabares C, Veroniki A-A, Florez ID. 2022. Bioﬁre FilmArray
+meningitis/encephalitis panel for the aetiological diagnosis of central nerv-
+ous system infections: a systematic review and diagnostic test accuracy
+meta-analysis. eClinicalMedicine 44:101275.https://doi.org/10.1016/j.eclinm
+.2022.101275
+.
+21. Fleischer E, Aronson PL. 2020. Rapid diagnostic tests for meningitis and
+encephalitis—BioFire. Pediatr Emerg Care 36:397 –401. https://doi.org/10
+.1097/PEC.0000000000002180.
+22. Liesman RM, Strasburg AP, Heitman AK, Theel ES, Patel R, Binnicker MJ.
+2018. Evaluation of a commercial multiplex molecular panel for diagnosis
+of infectious meningitis and encephalitis. J Clin Microbiol 56:e01927-17.
+https://doi.org/10.1128/JCM.01927-17
+.
+23. Lindström J, Elfving K, Lindh M, Westin J, Studahl M. 2022. Assessment of
+the FilmArray ME panel in 4199 consecutively tested cerebrospinal ﬂuid
+samples. Clin Microbiol Infect 28:79 –84. https://doi.org/10.1016/j.cmi.2021
+.05.017.
+24. Pfefferle S, Christner M, Aepfelbacher M, Lütgehetmann M, Rohde H.
+2020. Implementation of the FilmArray ME panel in laboratory routine
+using a simple sample selection strategy for diagnosis of meningitis and
+encephalitis. BMC Infect Dis 20:170. https://doi.org/10.1186/s12879-020
+-4904-4
+.
+25. Maelegheer K, Reynders M, Floré K, Vanacker J, Vanlaere E, Cartuyvels R,
+Raymaekers M. 2021. Multicenter evaluation of the FilmArray meningitis/
+encephalitis assay in a routine setting. J Med Microbiol 70:1438. https://
+doi.org/10.1099/jmm.0.001438
+.
+26. Mannonen L, Herrgård E, Valmari P, Rautiainen P, Uotila K, Aine M-R,
+Karttunen-Lewandowski P, Sankala J, Wallden T, Koskiniemi M. 2007. Pri-
+mary human herpesvirus-6 infection in the central nervous system can
+cause severe disease. Pediatr Neurol 37:186 –191. https://doi.org/10.1016/
+j.pediatrneurol.2007.05.011
+.
+27. Studahl M, Lindquist L, Eriksson BM, Günther G, Bengner M, Franzen-Röhl
+E, Fohlman J, Bergström T, Aurelius E. 2013. Acute viral infections of the
+central nervous system in immunocompetent adults: diagnosis and man-
+agement. Drugs 73:131–158. https://doi.org/10.1007/s40265-013-0007-5
+.
+28. Green DA, Pereira M, Miko B, Radmard S, Whittier S, Thakur K. 2018. Clini-
+cal signiﬁcance of human herpesvirus 6 positivity on the FilmArray men-
+ingitis/encephalitis panel. Clin Infect Dis 67:1125 –1128. https://doi.org/10
+.1093/cid/ciy288.
+29. Krett JD, Beckham JD, Tyler KL, Piquet AL, Chauhan L, Wallace CJ, Pastula
+DM, Kapadia RK. 2022. Neurology of acute viral infections. Neurohospital-
+ist 12:632–646. https://doi.org/10.1177/19418744221104778
+.
+30. Versalovic J, Caroll KC, Funke G, Jorgensen JH, Landry ML, Warnock DW
+(ed). 2011. Manual of clinical microbiology, 10th ed. ASM Press, Washing-
+ton, DC.
+31. Mannonen L, Vainionpää R, Kauppinen J, Lienhard R, Tritten ML, Cannon G,
+Hall WW, Moilanen K, Häkkinen M, Jääskeläinen AJ, Piiparinen H, Mäki M,
+Järvinen AK, Lappalainen M. 2012. Evaluation of multiplex polymerase chain
+reaction and microarray-based assay for rapid herpesvirus diagnostics. Diagn
+Microbiol Infect Dis 73:74–79. https://doi.org/10.1016/j.diagmicrobio.2012.02
+.015
+.
+32. Smura T, Blomqvist S, Kolehmainen P, Schuffenecker I, Lina B, Böttcher S,
+Diedrich S, Löve A, Brytting M, Hauzenberger E, Dudman S, Ivanova O,
+Lukasev A, Fischer TK, Midgley S, Susi P, Savolainen-Kopra C, Lappalainen
+M, Jääskeläinen AJ. 2020. Aseptic meningitis outbreak associated with
+echovirus 4 in northern Europe in 2013-2014. J Clin Virol 129:104535.
+https://doi.org/10.1016/j.jcv.2020.104535
+.
+33. Karlsson T, Mannonen L, Loginov R, Lappalainen M, Höckerstedt K,
+Lautenschlager I. 2012. Development of a new quantitative real-time HHV-
+6-PCR and monitoring of HHV-6 DNAaemia after liver transplantation. J
+Virol Methods 181:25–36. https://doi.org/10.1016/j.jviromet.2012.01.007
+.
+Evaluation of the QIAstat-Dx ME Assay Microbiology Spectrum
+May/June 2023 Volume 11 Issue 3 10.1128/spectrum.05144-22 11

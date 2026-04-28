@@ -1,0 +1,241 @@
+{
+  "status": "ok",
+  "appraiser_version": "0.1.0",
+  "pmid": "40284728",
+  "project_tag": "qiastat-dx-me-csf",
+  "appraisal_datetime": "2026-04-22T23:14:00+02:00",
+  "full_text_path": "workspace/subagents/scout/fulltext/40284728.pdf",
+  "full_text_verification": {
+    "text_extracted": true,
+    "char_count": 35842,
+    "pdf_hash_sha256": "726e3d41d7e84caab61a210414a6e298f30e1ef27f5f9654b4e8434e415a8d98"
+  },
+  "tool": {
+    "name": "QUADAS-2",
+    "tool_version": "2011",
+    "selection_basis": "publication_types=Journal Article + design_hint diagnostic_accuracy_study + performance/comparator study context"
+  },
+  "risk_of_bias": {
+    "patient_selection": {
+      "domain_judgment": "high",
+      "signalling_questions": [
+        {
+          "id": "PS1",
+          "question": "Was a consecutive or random sample of patients enrolled?",
+          "answer": "unclear",
+          "supporting_citation": {
+            "verbatim_quote": "The CSF specimens included in this study met the following criteria: they were collected from patients with clinical signs of meningitis and/or encephalitis and were residual samples from the routine diagnostic workflow that yielded positive results for one or more of the QIA/ME targets.",
+            "locator": "p.2",
+            "citation_verification": "verified"
+          },
+          "reasoning_note": "Se describen criterios de inclusión, pero no se afirma que la muestra fuera consecutiva ni aleatoria."
+        },
+        {
+          "id": "PS2",
+          "question": "Was a case-control design avoided?",
+          "answer": "no",
+          "supporting_citation": {
+            "verbatim_quote": "The CSF specimens included in this study met the following criteria: they were collected from patients with clinical signs of meningitis and/or encephalitis and were residual samples from the routine diagnostic workflow that yielded positive results for one or more of the QIA/ME targets.",
+            "locator": "p.2",
+            "citation_verification": "verified"
+          },
+          "reasoning_note": "La inclusión se restringió a muestras ya positivas por el método de referencia para uno o más targets del panel, lo que introduce selección enriquecida."
+        },
+        {
+          "id": "PS3",
+          "question": "Did the study avoid inappropriate exclusions?",
+          "answer": "no",
+          "supporting_citation": {
+            "verbatim_quote": "A total of 170 CSF samples, all positive by the reference method, were analyzed.",
+            "locator": "p.2",
+            "citation_verification": "verified"
+          },
+          "reasoning_note": "La restricción a muestras positivas por referencia es inapropiada para una evaluación ortodoxa de exactitud diagnóstica."
+        }
+      ]
+    },
+    "index_test": {
+      "domain_judgment": "unclear",
+      "signalling_questions": [
+        {
+          "id": "IT1",
+          "question": "Were the index test results interpreted without knowledge of the results of the reference standard?",
+          "answer": "unclear",
+          "supporting_citation": {
+            "verbatim_quote": "CSF specimens from patients with suspected CNS infections, confirmed by routine diagnostic workflows, were analyzed using the QIA/ME panel from August to October 2024",
+            "locator": "p.2",
+            "citation_verification": "verified"
+          },
+          "reasoning_note": "Las muestras ya estaban caracterizadas por el workflow rutinario antes del index test, pero no se declara cegamiento explícito."
+        },
+        {
+          "id": "IT2",
+          "question": "If a threshold was used, was it pre-specified?",
+          "answer": "yes",
+          "supporting_citation": {
+            "verbatim_quote": "The test was conducted following the manufacturer’s instructions.",
+            "locator": "p.3",
+            "citation_verification": "verified"
+          },
+          "reasoning_note": "El umbral operativo del panel comercial es predefinido por el fabricante."
+        }
+      ]
+    },
+    "reference_standard": {
+      "domain_judgment": "low",
+      "signalling_questions": [
+        {
+          "id": "RS1",
+          "question": "Is the reference standard likely to correctly classify the target condition?",
+          "answer": "yes",
+          "supporting_citation": {
+            "verbatim_quote": "The routine diagnostic workflow includes biochemical evaluation, GS, culture testing, and real-time PCR for viral detection [2].",
+            "locator": "p.3",
+            "citation_verification": "verified"
+          },
+          "reasoning_note": "El estándar de referencia combina cultivo y PCR singleplex/target-specific, razonablemente adecuados para clasificar los targets evaluados."
+        },
+        {
+          "id": "RS2",
+          "question": "Were the reference standard results interpreted without knowledge of the results of the index test?",
+          "answer": "yes",
+          "supporting_citation": {
+            "verbatim_quote": "CSF specimens from patients with suspected CNS infections, confirmed by routine diagnostic workflows, were analyzed using the QIA/ME panel from August to October 2024",
+            "locator": "p.2",
+            "citation_verification": "verified"
+          },
+          "reasoning_note": "El workflow rutinario que define la referencia precede temporalmente al análisis con QIA/ME."
+        }
+      ]
+    },
+    "flow_and_timing": {
+      "domain_judgment": "high",
+      "signalling_questions": [
+        {
+          "id": "FT1",
+          "question": "Was there an appropriate interval between index test and reference standard?",
+          "answer": "no",
+          "supporting_citation": {
+            "verbatim_quote": "The specimens had a total volume of up to 800 µL and were stored at −80 ◦C for no more than 5 years, without undergoing any freeze–thaw cycles.",
+            "locator": "p.2",
+            "citation_verification": "verified"
+          },
+          "reasoning_note": "El index test se aplicó retrospectivamente a muestras almacenadas hasta 5 años después del workflow de referencia."
+        },
+        {
+          "id": "FT2",
+          "question": "Did all patients receive a reference standard?",
+          "answer": "yes",
+          "supporting_citation": {
+            "verbatim_quote": "A total of 170 CSF samples, all positive by the reference method, were analyzed.",
+            "locator": "p.2",
+            "citation_verification": "verified"
+          },
+          "reasoning_note": "Todas las muestras incluidas habían sido clasificadas previamente por el método de referencia."
+        },
+        {
+          "id": "FT3",
+          "question": "Did all patients receive the same reference standard?",
+          "answer": "no",
+          "supporting_citation": {
+            "verbatim_quote": "The routine diagnostic workflow includes biochemical evaluation, GS, culture testing, and real-time PCR for viral detection [2].",
+            "locator": "p.3",
+            "citation_verification": "verified"
+          },
+          "reasoning_note": "No hubo un único estándar uniforme para todos los participantes; se usaron distintos métodos según el tipo de patógeno."
+        },
+        {
+          "id": "FT4",
+          "question": "Were all patients included in the analysis?",
+          "answer": "yes",
+          "supporting_citation": {
+            "verbatim_quote": "A total of 170 CSF samples, all positive by the reference method, were analyzed.",
+            "locator": "p.2",
+            "citation_verification": "verified"
+          },
+          "reasoning_note": "El paper presenta como analizadas las 170 muestras definidas por sus criterios de inclusión."
+        }
+      ]
+    },
+    "overall_risk_of_bias": "high"
+  },
+  "applicability": {
+    "patient_selection": {
+      "domain_judgment": "high",
+      "signalling_questions": [
+        {
+          "id": "AP-PS1",
+          "question": "Do the included patients and sampling strategy match the review question for real-world diagnostic accuracy in suspected CNS infection?",
+          "answer": "no",
+          "supporting_citation": {
+            "verbatim_quote": "they were collected from patients with clinical signs of meningitis and/or encephalitis and were residual samples from the routine diagnostic workflow that yielded positive results for one or more of the QIA/ME targets.",
+            "locator": "p.2",
+            "citation_verification": "verified"
+          },
+          "reasoning_note": "La población no representa una cohorte diagnóstica consecutiva de sospecha clínica general, sino una selección enriquecida de muestras ya positivas."
+        }
+      ]
+    },
+    "index_test": {
+      "domain_judgment": "low",
+      "signalling_questions": [
+        {
+          "id": "AP-IT1",
+          "question": "Is the index test, as performed and interpreted, applicable to the review question?",
+          "answer": "yes",
+          "supporting_citation": {
+            "verbatim_quote": "the QIAstat-Dx® Meningitis/Encephalitis panel (QIA/ME; QIAGEN, Hilden, Germany)",
+            "locator": "p.2",
+            "citation_verification": "verified"
+          },
+          "reasoning_note": "El index test es exactamente el panel QIAstat-Dx ME de interés para el proyecto."
+        },
+        {
+          "id": "AP-IT2",
+          "question": "Was the index test used in a way that remains clinically relevant to the review question?",
+          "answer": "yes",
+          "supporting_citation": {
+            "verbatim_quote": "The test was conducted following the manufacturer’s instructions.",
+            "locator": "p.3",
+            "citation_verification": "verified"
+          },
+          "reasoning_note": "La ejecución del panel siguió el uso previsto por fabricante."
+        }
+      ]
+    },
+    "reference_standard": {
+      "domain_judgment": "unclear",
+      "signalling_questions": [
+        {
+          "id": "AP-RS1",
+          "question": "Is the target condition defined by a reference standard applicable to the review question?",
+          "answer": "unclear",
+          "supporting_citation": {
+            "verbatim_quote": "The routine diagnostic workflow includes biochemical evaluation, GS, culture testing, and real-time PCR for viral detection [2].",
+            "locator": "p.3",
+            "citation_verification": "verified"
+          },
+          "reasoning_note": "El estándar de referencia es compuesto y pragmático, razonable para laboratorio clínico, pero no uniforme entre patógenos."
+        },
+        {
+          "id": "AP-RS2",
+          "question": "Does the reference standard permit a clinically relevant interpretation of index-test performance for the review question?",
+          "answer": "unclear",
+          "supporting_citation": {
+            "verbatim_quote": "In the current study, the QIA/ME was used to evaluate 170 CSF samples that had previously tested positive for one or more of the QIA/ME targets using reference methods, in a Northern Italian University Hospital laboratory.",
+            "locator": "p.2",
+            "citation_verification": "verified"
+          },
+          "reasoning_note": "La comparación queda muy orientada a concordancia en muestras previamente positivas más que a exactitud diagnóstica completa."
+        }
+      ]
+    },
+    "overall_applicability": "high"
+  },
+  "global_judgment": {
+    "risk_of_bias": "high",
+    "applicability": "high",
+    "summary": "This study is most informative for concordance and conditioned performance in a reference-positive enriched sample set, not for real diagnostic accuracy in an unselected clinical cohort."
+  },
+  "markdown_render_path": "workspace/subagents/appraiser/appraisals/qiastat-dx-me-csf/40284728/appraisal.md"
+}

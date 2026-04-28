@@ -1,0 +1,29 @@
+{
+  "cluster": "b1_state-of-art-syndromic-diagnosis",
+  "project_tag": "qiastat-dx-me-csf",
+  "search_datetime": "2026-04-23T00:31:32+02:00",
+  "query_executed": "(\n  (\n    \"Meningitis/diagnosis\"[Mesh]\n    OR \"Encephalitis/diagnosis\"[Mesh]\n    OR meningitis[tiab]\n    OR encephalitis[tiab]\n    OR meningoencephalitis[tiab]\n    OR \"central nervous system infection\"[tiab]\n    OR \"central nervous system infections\"[tiab]\n    OR \"community-acquired meningitis\"[tiab]\n    OR \"community-acquired encephalitis\"[tiab]\n  )\n  AND\n  (\n    \"Practice Guidelines as Topic\"[Mesh]\n    OR guideline[Publication Type]\n    OR practice guideline[Publication Type]\n    OR guideline*[tiab]\n    OR consensus[tiab]\n    OR recommendation*[tiab]\n    OR algorithm*[tiab]\n    OR \"epidemiology\"[Subheading]\n    OR epidemiology[tiab]\n    OR incidence[tiab]\n    OR prevalence[tiab]\n    OR burden[tiab]\n  )\n  AND\n  (\n    \"Cerebrospinal Fluid/microbiology\"[Mesh]\n    OR \"Cerebrospinal Fluid\"[Mesh]\n    OR cerebrospinal fluid[tiab]\n    OR CSF[tiab]\n    OR LCR[tiab]\n  )\n  AND\n  (\n    \"Microbiological Techniques\"[Mesh]\n    OR \"Gram Stain\"[Mesh]\n    OR \"Culture Techniques\"[Mesh]\n    OR \"Polymerase Chain Reaction\"[Mesh]\n    OR \"Serologic Tests\"[Mesh]\n    OR \"Antigens\"[Mesh]\n    OR gram stain[tiab]\n    OR gram staining[tiab]\n    OR culture[tiab]\n    OR bacterial culture[tiab]\n    OR singleplex PCR[tiab]\n    OR PCR[tiab]\n    OR antigen test*[tiab]\n    OR antigen detection[tiab]\n    OR serolog*[tiab]\n    OR diagnostic yield[tiab]\n    OR sensitivity[tiab]\n    OR specificity[tiab]\n  )\n  AND\n  (\n    \"Meningitis\"[Majr]\n    OR \"Encephalitis\"[Majr]\n    OR \"Meningoencephalitis\"[Majr]\n    OR \"Cerebrospinal Fluid/microbiology\"[Mesh]\n    OR \"Cerebrospinal Fluid/cytology\"[Mesh]\n  )\n)\nAND (\"2016/01/01\"[PDAT] : \"2026/04/23\"[PDAT])",
+  "count": 721,
+  "top5": [
+    {
+      "pmid": "34303412",
+      "title": "Community-acquired bacterial meningitis."
+    },
+    {
+      "pmid": "36472590",
+      "title": "Progress and Challenges in Bacterial Meningitis: A Review."
+    },
+    {
+      "pmid": "33767093",
+      "title": "Acute bacterial meningitis."
+    },
+    {
+      "pmid": "30273239",
+      "title": "Acute Bacterial Meningitis."
+    },
+    {
+      "pmid": "40152185",
+      "title": "Aseptic meningitis: a foundation review."
+    }
+  ]
+}

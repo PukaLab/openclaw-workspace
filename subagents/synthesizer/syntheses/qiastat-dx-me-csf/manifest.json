@@ -1,0 +1,33 @@
+{
+  "project_tag": "qiastat-dx-me-csf",
+  "synthesis_question": "En pacientes adultos con sospecha de meningitis/encefalitis, ¿qué exactitud diagnóstica (sensibilidad, especificidad, LR+, LR−) ofrece el panel QIAstat-Dx ME en LCR comparado con estándar de referencia compuesto?",
+  "outcomes": [
+    "sensitivity",
+    "specificity",
+    "LR+",
+    "LR-"
+  ],
+  "prisma_mode": true,
+  "pico_criteria": {
+    "population": "Adult patients with suspected meningitis/encephalitis",
+    "index_test": "QIAstat-Dx ME panel on CSF",
+    "reference_standard": "Composite reference standard (culture, PCR, serology, clinical)",
+    "outcomes": [
+      "sensitivity",
+      "specificity",
+      "LR+",
+      "LR-"
+    ],
+    "design_filter": "Diagnostic accuracy studies (prospective or retrospective cohort, case-control)",
+    "exclusions": "Reviews without primary data, animal studies, non-CSF specimens"
+  },
+  "scout_searches": [
+    "subagents/scout/searches/2026-04-19_qiastat-dx-me-csf.json",
+    "subagents/scout/searches/2026-04-23_qiastat-dx-me-csf_b1_state-of-art-syndromic-diagnosis.json",
+    "subagents/scout/searches/2026-04-23_qiastat-dx-me-csf_b2b_methods-general.json",
+    "subagents/scout/searches/2026-04-23_qiastat-dx-me-csf_b3_comparator-panels.json"
+  ],
+  "appraisal_dir": "/data/.openclaw/workspace/subagents/appraiser/appraisals/qiastat-dx-me-csf",
+  "synthesis_level": null,
+  "synthesis_level_rationale": null
+}

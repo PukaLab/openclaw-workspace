@@ -1,0 +1,252 @@
+{
+  "status": "ok",
+  "appraiser_version": "0.1.0",
+  "pmid": "38667448",
+  "project_tag": "qiastat-dx-me-csf",
+  "appraisal_datetime": "2026-04-22T23:33:00+02:00",
+  "full_text_path": "workspace/subagents/scout/fulltext/38667448.pdf",
+  "full_text_verification": {
+    "text_extracted": true,
+    "char_count": 40871,
+    "pdf_hash_sha256": "20584c749db61e063c0594a6d2162455abb9f05b38766ee4fd7b26c0234088bc"
+  },
+  "tool": {
+    "name": "QUADAS-2",
+    "tool_version": "2011",
+    "selection_basis": "diagnostic accuracy study of QIAstat-Dx ME on CSF against conventional methods/clinical diagnosis"
+  },
+  "risk_of_bias": {
+    "patient_selection": {
+      "domain_judgment": "low",
+      "signalling_questions": [
+        {
+          "id": "PS1",
+          "question": "Was a consecutive or random sample of patients enrolled?",
+          "answer": "yes",
+          "supporting_citation": {
+            "verbatim_quote": "This study was conducted using 50 consecutive CSF samples from patients with a clinically suspected central nervous system infection",
+            "locator": "p.2",
+            "citation_verification": "verified"
+          },
+          "reasoning_note": "La muestra se describe explícitamente como consecutiva."
+        },
+        {
+          "id": "PS2",
+          "question": "Was a case-control design avoided?",
+          "answer": "yes",
+          "supporting_citation": {
+            "verbatim_quote": "This study was conducted using 50 consecutive CSF samples from patients with a clinically suspected central nervous system infection",
+            "locator": "p.2",
+            "citation_verification": "verified"
+          },
+          "reasoning_note": "Es una serie consecutiva de sospecha clínica, no un caso-control clásico."
+        },
+        {
+          "id": "PS3",
+          "question": "Did the study avoid inappropriate exclusions?",
+          "answer": "unclear",
+          "supporting_citation": {
+            "verbatim_quote": "This study was conducted using 50 consecutive CSF samples from patients with a clinically suspected central nervous system infection",
+            "locator": "p.2",
+            "citation_verification": "verified"
+          },
+          "reasoning_note": "No se describen exclusiones explícitas, pero tampoco queda claro si hubo selección por volumen remanente suficiente."
+        }
+      ]
+    },
+    "index_test": {
+      "domain_judgment": "high",
+      "signalling_questions": [
+        {
+          "id": "IT1",
+          "question": "Were the index test results interpreted without knowledge of the results of the reference standard?",
+          "answer": "no",
+          "supporting_citation": {
+            "verbatim_quote": "The remaining volume of each sample was frozen at −20 ◦C to be thawed and analyzed later using the QIAstat-Dx ME panel",
+            "locator": "p.2",
+            "citation_verification": "verified"
+          },
+          "reasoning_note": "El QIAstat se realizó después de los métodos convencionales y FilmArray, por lo que los resultados de referencia ya existían antes de interpretar el index test."
+        },
+        {
+          "id": "IT2",
+          "question": "If a threshold was used, was it pre-specified?",
+          "answer": "yes",
+          "supporting_citation": {
+            "verbatim_quote": "Both techniques were performed according to the manufacturer’s instructions.",
+            "locator": "p.3",
+            "citation_verification": "verified"
+          },
+          "reasoning_note": "El umbral/call del panel comercial viene predefinido por fabricante."
+        }
+      ]
+    },
+    "reference_standard": {
+      "domain_judgment": "high",
+      "signalling_questions": [
+        {
+          "id": "RS1",
+          "question": "Is the reference standard likely to correctly classify the target condition?",
+          "answer": "unclear",
+          "supporting_citation": {
+            "verbatim_quote": "The final diagnosis of an episode was made by the investigators (G.C., P .P-A., and J.V .) after a thorough evaluation of the microbiological and radiological results, clinical evolution, response to treatment, and the presence or absence of an alternative diagnosis.",
+            "locator": "p.3",
+            "citation_verification": "verified"
+          },
+          "reasoning_note": "El estándar es compuesto, mezcla microbiología y juicio clínico, y no constituye un gold standard uniforme por target."
+        },
+        {
+          "id": "RS2",
+          "question": "Were the reference standard results interpreted without knowledge of the results of the index test?",
+          "answer": "no",
+          "supporting_citation": {
+            "verbatim_quote": "The main purpose of this study was to assess the new QIAstat-Dx ME panel using comparisons with data obtained using a FilmArray ME panel, using conventional laboratory diagnostic methods and clinical diagnosis as a gold standard.",
+            "locator": "p.2",
+            "citation_verification": "verified"
+          },
+          "reasoning_note": "No queda garantizada la independencia del estándar respecto al index test dentro del diagnóstico final compuesto."
+        }
+      ]
+    },
+    "flow_and_timing": {
+      "domain_judgment": "high",
+      "signalling_questions": [
+        {
+          "id": "FT1",
+          "question": "Was there an appropriate interval between index test and reference standard?",
+          "answer": "no",
+          "supporting_citation": {
+            "verbatim_quote": "The remaining volume of each sample was frozen at −20 ◦C to be thawed and analyzed later using the QIAstat-Dx ME panel (QIAGEN, Hilden, Germany). Positive samples were frozen at −20 ◦C for a period lasting between 1 and 6 months",
+            "locator": "p.2",
+            "citation_verification": "verified"
+          },
+          "reasoning_note": "El index test se aplicó de forma diferida sobre muestras congeladas hasta 1 a 6 meses."
+        },
+        {
+          "id": "FT2",
+          "question": "Did all patients receive a reference standard?",
+          "answer": "yes",
+          "supporting_citation": {
+            "verbatim_quote": "The final diagnosis of an episode was made by the investigators (G.C., P .P-A., and J.V .) after a thorough evaluation of the microbiological and radiological results, clinical evolution, response to treatment, and the presence or absence of an alternative diagnosis.",
+            "locator": "p.3",
+            "citation_verification": "verified"
+          },
+          "reasoning_note": "Todos los episodios tuvieron asignación diagnóstica final."
+        },
+        {
+          "id": "FT3",
+          "question": "Did all patients receive the same reference standard?",
+          "answer": "no",
+          "supporting_citation": {
+            "verbatim_quote": "The final diagnosis of an episode was made by the investigators (G.C., P .P-A., and J.V .) after a thorough evaluation of the microbiological and radiological results, clinical evolution, response to treatment, and the presence or absence of an alternative diagnosis.",
+            "locator": "p.3",
+            "citation_verification": "verified"
+          },
+          "reasoning_note": "La referencia fue compuesta y flexible, no uniforme para todos."
+        },
+        {
+          "id": "FT4",
+          "question": "Were all patients included in the analysis?",
+          "answer": "yes",
+          "supporting_citation": {
+            "verbatim_quote": "Fifty CSF samples were analyzed.",
+            "locator": "p.4",
+            "citation_verification": "verified"
+          },
+          "reasoning_note": "El análisis final reporta las 50 muestras incluidas."
+        }
+      ]
+    },
+    "overall_risk_of_bias": "high"
+  },
+  "applicability": {
+    "patient_selection": {
+      "domain_judgment": "low",
+      "signalling_questions": [
+        {
+          "id": "AP-PS1",
+          "question": "Do the included patients and setting match the review question for diagnostic accuracy of QIAstat-Dx ME in suspected CNS infection?",
+          "answer": "yes",
+          "supporting_citation": {
+            "verbatim_quote": "This study was conducted using 50 consecutive CSF samples from patients with a clinically suspected central nervous system infection",
+            "locator": "p.2",
+            "citation_verification": "verified"
+          },
+          "reasoning_note": "La población corresponde de forma razonable a pacientes con sospecha clínica de infección del SNC."
+        },
+        {
+          "id": "AP-PS2",
+          "question": "Was the case-mix clinically relevant to the review question?",
+          "answer": "yes",
+          "supporting_citation": {
+            "verbatim_quote": "We aimed to assess a new multiplex PCR panel (the QIAstat-Dx ME panel), which we compared to conventional diagnostic tools and the Biofire FilmArray ME Panel.",
+            "locator": "p.1",
+            "citation_verification": "verified"
+          },
+          "reasoning_note": "El estudio evalúa el panel en un contexto clínico de meningoencefalitis sospechada."
+        }
+      ]
+    },
+    "index_test": {
+      "domain_judgment": "low",
+      "signalling_questions": [
+        {
+          "id": "AP-IT1",
+          "question": "Is the index test, as described, applicable to the review question?",
+          "answer": "yes",
+          "supporting_citation": {
+            "verbatim_quote": "We aimed to assess a new multiplex PCR panel (the QIAstat-Dx ME panel)",
+            "locator": "p.1",
+            "citation_verification": "verified"
+          },
+          "reasoning_note": "El index test es exactamente QIAstat-Dx ME."
+        },
+        {
+          "id": "AP-IT2",
+          "question": "Was the index test used in a way that remains clinically interpretable for the review question?",
+          "answer": "yes",
+          "supporting_citation": {
+            "verbatim_quote": "The QIAstat-Dx ME test, particularly its capability to perform amplification curve analyses and assess the cycle threshold (Ct) value upon obtaining a positive result.",
+            "locator": "p.2",
+            "citation_verification": "verified"
+          },
+          "reasoning_note": "Aunque se ejecutó sobre alícuotas congeladas, el test sigue siendo clínicamente pertinente."
+        }
+      ]
+    },
+    "reference_standard": {
+      "domain_judgment": "high",
+      "signalling_questions": [
+        {
+          "id": "AP-RS1",
+          "question": "Is the reference standard definition applicable to the review question?",
+          "answer": "no",
+          "supporting_citation": {
+            "verbatim_quote": "The final diagnosis of an episode was made by the investigators (G.C., P .P-A., and J.V .) after a thorough evaluation of the microbiological and radiological results, clinical evolution, response to treatment, and the presence or absence of an alternative diagnosis.",
+            "locator": "p.3",
+            "citation_verification": "verified"
+          },
+          "reasoning_note": "El estándar es un diagnóstico final clínico compuesto, no un gold standard microbiológico uniforme por target."
+        },
+        {
+          "id": "AP-RS2",
+          "question": "Does the reference standard allow clinically meaningful interpretation of QIAstat-Dx ME performance for the review question?",
+          "answer": "no",
+          "supporting_citation": {
+            "verbatim_quote": "The sensitivity, specificity, positive predictive value (PPV), negative predictive value (NPV), and kappa correlation index were calculated, considering the conventional methods as the gold standard.",
+            "locator": "p.3",
+            "citation_verification": "verified"
+          },
+          "reasoning_note": "Hay tensión metodológica entre el gold standard convencional y el uso adicional de diagnóstico clínico final."
+        }
+      ]
+    },
+    "overall_applicability": "high"
+  },
+  "global_judgment": {
+    "risk_of_bias": "high",
+    "applicability": "high",
+    "summary": "This study has a clinically relevant consecutive cohort and directly evaluates QIAstat-Dx ME, but independent diagnostic-accuracy estimation is weakened by delayed testing on frozen residual samples and by a heterogeneous composite reference standard that blends conventional microbiology with clinical diagnosis."
+  },
+  "markdown_render_path": "workspace/subagents/appraiser/appraisals/qiastat-dx-me-csf/38667448/appraisal.md"
+}

@@ -1,0 +1,252 @@
+{
+  "status": "ok",
+  "appraiser_version": "0.1.0",
+  "pmid": "37702495",
+  "project_tag": "qiastat-dx-me-csf",
+  "appraisal_datetime": "2026-04-22T23:42:00+02:00",
+  "full_text_path": "workspace/subagents/scout/fulltext/37702495.pdf",
+  "full_text_verification": {
+    "text_extracted": true,
+    "char_count": 40913,
+    "pdf_hash_sha256": "e8ef7701907848894a0c451d83f23a4f2acefa29e63a85ae961528171ce03c70"
+  },
+  "tool": {
+    "name": "QUADAS-2",
+    "tool_version": "2011",
+    "selection_basis": "multicenter comparator study of QIAstat-Dx ME versus BioFire FilmArray ME using retrospective residual and contrived samples"
+  },
+  "risk_of_bias": {
+    "patient_selection": {
+      "domain_judgment": "high",
+      "signalling_questions": [
+        {
+          "id": "PS1",
+          "question": "Was a consecutive or random sample of patients enrolled?",
+          "answer": "no",
+          "supporting_citation": {
+            "verbatim_quote": "This multicenter study analyzed 585 retrospective residual cerebrospinal fluid specimens and 367 contrived specimens.",
+            "locator": "p.1",
+            "citation_verification": "verified"
+          },
+          "reasoning_note": "La muestra clínica fue retrospectiva y además se complementó con muestras contrived, no consecutiva ni aleatoria."
+        },
+        {
+          "id": "PS2",
+          "question": "Was a case-control design avoided?",
+          "answer": "no",
+          "supporting_citation": {
+            "verbatim_quote": "When this minimum number was not obtained via clinical specimens, samples were prepared through a contriving process using negative clinical CSF and commercial strains in order to mimic clinical samples, with the goal of obtaining sufficient performance data.",
+            "locator": "p.3",
+            "citation_verification": "verified"
+          },
+          "reasoning_note": "La incorporación de muestras contrived introduce una selección artificial incompatible con una cohorte diagnóstica natural."
+        },
+        {
+          "id": "PS3",
+          "question": "Did the study avoid inappropriate exclusions?",
+          "answer": "no",
+          "supporting_citation": {
+            "verbatim_quote": "A total of 600 residual retrospective specimens were enrolled in the study. However, a total of 15 samples were excluded from the final analysis due to not fulfilling inclusion criteria or technical issues such as insufficient volume for testing",
+            "locator": "p.4",
+            "citation_verification": "verified"
+          },
+          "reasoning_note": "Hubo exclusiones por criterios preanalíticos y por volumen, además de selección previa sobre muestras residuales."
+        }
+      ]
+    },
+    "index_test": {
+      "domain_judgment": "low",
+      "signalling_questions": [
+        {
+          "id": "IT1",
+          "question": "Were the index test results interpreted without knowledge of the results of the reference standard?",
+          "answer": "yes",
+          "supporting_citation": {
+            "verbatim_quote": "Operators who tested clinical specimens were blinded to SoC results of the specimens.",
+            "locator": "p.3",
+            "citation_verification": "verified"
+          },
+          "reasoning_note": "El paper declara cegamiento explícito de los operadores frente al SoC."
+        },
+        {
+          "id": "IT2",
+          "question": "If a threshold was used, was it pre-specified?",
+          "answer": "yes",
+          "supporting_citation": {
+            "verbatim_quote": "Testing of CSF specimens and analysis of results were carried out according to the manufacturer’s instructions.",
+            "locator": "p.3",
+            "citation_verification": "verified"
+          },
+          "reasoning_note": "El ensayo se ejecutó conforme a IFU, con llamadas preespecificadas."
+        }
+      ]
+    },
+    "reference_standard": {
+      "domain_judgment": "unclear",
+      "signalling_questions": [
+        {
+          "id": "RS1",
+          "question": "Is the reference standard likely to correctly classify the target condition?",
+          "answer": "unclear",
+          "supporting_citation": {
+            "verbatim_quote": "Positive percent agreement (PPA) and negative percent agreement (NPA) of the system are analyzed using the BioFire FilmArray results as the reference.",
+            "locator": "p.3",
+            "citation_verification": "verified"
+          },
+          "reasoning_note": "El comparador principal es otro panel multiplex, no un gold standard microbiológico independiente uniforme."
+        },
+        {
+          "id": "RS2",
+          "question": "Were the reference standard results interpreted without knowledge of the results of the index test?",
+          "answer": "unclear",
+          "supporting_citation": {
+            "verbatim_quote": "When discordant results arose between QIAstat-Dx ME Panel and the BioFire FilmArray ME Panel—i.e., leading to a false-positive (FP) or false-negative (FN) result—discordant analysis was performed.",
+            "locator": "p.3",
+            "citation_verification": "verified"
+          },
+          "reasoning_note": "El comparador inicial existe de forma independiente, pero la resolución de discordancias depende del conocimiento del desacuerdo y añade complejidad post hoc."
+        }
+      ]
+    },
+    "flow_and_timing": {
+      "domain_judgment": "high",
+      "signalling_questions": [
+        {
+          "id": "FT1",
+          "question": "Was there an appropriate interval between index test and reference standard?",
+          "answer": "no",
+          "supporting_citation": {
+            "verbatim_quote": "In this study, retrospective frozen samples stored at − 80°C for up to 11 years were examined.",
+            "locator": "p.2",
+            "citation_verification": "verified"
+          },
+          "reasoning_note": "El index test se aplicó a muestras congeladas almacenadas hasta 11 años."
+        },
+        {
+          "id": "FT2",
+          "question": "Did all patients receive a reference standard?",
+          "answer": "yes",
+          "supporting_citation": {
+            "verbatim_quote": "These were residual specimens that had undergone standard of care (SoC) testing, including at least one of the following assays: bacterial culture, PCR, antigen screen, and/or BioFire FilmArray ME Panel.",
+            "locator": "p.2",
+            "citation_verification": "verified"
+          },
+          "reasoning_note": "Todas las muestras clínicas incluidas habían recibido al menos una evaluación SoC/comparador."
+        },
+        {
+          "id": "FT3",
+          "question": "Did all patients receive the same reference standard?",
+          "answer": "no",
+          "supporting_citation": {
+            "verbatim_quote": "These were residual specimens that had undergone standard of care (SoC) testing, including at least one of the following assays: bacterial culture, PCR, antigen screen, and/or BioFire FilmArray ME Panel.",
+            "locator": "p.2",
+            "citation_verification": "verified"
+          },
+          "reasoning_note": "No hubo un único estándar uniforme, sino combinaciones variables de SoC y comparator."
+        },
+        {
+          "id": "FT4",
+          "question": "Were all patients included in the analysis?",
+          "answer": "no",
+          "supporting_citation": {
+            "verbatim_quote": "A total of 600 residual retrospective specimens were enrolled in the study. However, a total of 15 samples were excluded from the final analysis",
+            "locator": "p.4",
+            "citation_verification": "verified"
+          },
+          "reasoning_note": "No todas las muestras enroladas entraron en el análisis final."
+        }
+      ]
+    },
+    "overall_risk_of_bias": "high"
+  },
+  "applicability": {
+    "patient_selection": {
+      "domain_judgment": "high",
+      "signalling_questions": [
+        {
+          "id": "AP-PS1",
+          "question": "Do the included patients and sampling strategy match the review question for real-world diagnostic accuracy of QIAstat-Dx ME in suspected CNS infection?",
+          "answer": "no",
+          "supporting_citation": {
+            "verbatim_quote": "This multicenter study analyzed 585 retrospective residual cerebrospinal fluid specimens and 367 contrived specimens.",
+            "locator": "p.1",
+            "citation_verification": "verified"
+          },
+          "reasoning_note": "La mezcla de muestras retrospectivas residuales y muestras contrived no representa una cohorte clínica consecutiva de práctica real."
+        },
+        {
+          "id": "AP-PS2",
+          "question": "Was the case-mix clinically applicable to the review question?",
+          "answer": "no",
+          "supporting_citation": {
+            "verbatim_quote": "When this minimum number was not obtained via clinical specimens, samples were prepared through a contriving process using negative clinical CSF and commercial strains in order to mimic clinical samples, with the goal of obtaining sufficient performance data.",
+            "locator": "p.3",
+            "citation_verification": "verified"
+          },
+          "reasoning_note": "El case-mix fue artificialmente completado para targets infrecuentes, lo que limita la aplicabilidad clínica directa."
+        }
+      ]
+    },
+    "index_test": {
+      "domain_judgment": "low",
+      "signalling_questions": [
+        {
+          "id": "AP-IT1",
+          "question": "Is the index test, as described, applicable to the review question?",
+          "answer": "yes",
+          "supporting_citation": {
+            "verbatim_quote": "The QIAstat-Dx Meningitis/Encephalitis (ME) Panel (QIAGEN, Germany), a Conformité Européenne - In-Vitro Diagnostic Devices Directive (CE-IVDD) marked device, is the second panel that is a large multiplex PCR cassette-based panel for diagnosing ME.",
+            "locator": "p.2",
+            "citation_verification": "verified"
+          },
+          "reasoning_note": "El index test es exactamente QIAstat-Dx ME."
+        },
+        {
+          "id": "AP-IT2",
+          "question": "Was the index test used in a technically relevant way for the review question?",
+          "answer": "yes",
+          "supporting_citation": {
+            "verbatim_quote": "Testing of CSF specimens and analysis of results were carried out according to the manufacturer’s instructions.",
+            "locator": "p.3",
+            "citation_verification": "verified"
+          },
+          "reasoning_note": "El panel se aplicó conforme a IFU y en centros clínicos reales."
+        }
+      ]
+    },
+    "reference_standard": {
+      "domain_judgment": "high",
+      "signalling_questions": [
+        {
+          "id": "AP-RS1",
+          "question": "Is the reference standard definition applicable to the review question?",
+          "answer": "no",
+          "supporting_citation": {
+            "verbatim_quote": "In this study, we evaluated the performance of the QIAstat-Dx ME Panel using the BioFire FilmArray ME Panel as a comparator assay.",
+            "locator": "p.2",
+            "citation_verification": "verified"
+          },
+          "reasoning_note": "El comparador principal es otro panel multiplex y no un gold standard microbiológico independiente por target."
+        },
+        {
+          "id": "AP-RS2",
+          "question": "Does the reference standard allow clinically meaningful interpretation of QIAstat-Dx ME performance for the review question?",
+          "answer": "no",
+          "supporting_citation": {
+            "verbatim_quote": "Positive percent agreement (PPA) and negative percent agreement (NPA) of the system are analyzed using the BioFire FilmArray results as the reference.",
+            "locator": "p.3",
+            "citation_verification": "verified"
+          },
+          "reasoning_note": "El estudio informa concordancia frente a FilmArray más que exactitud diagnóstica frente a un estándar clínico-microbiológico independiente."
+        }
+      ]
+    },
+    "overall_applicability": "high"
+  },
+  "global_judgment": {
+    "risk_of_bias": "high",
+    "applicability": "high",
+    "summary": "This study is best interpreted as a multicenter platform-comparison study rather than a real-world diagnostic-accuracy study, because retrospective residual specimens were supplemented with contrived samples and performance was anchored primarily to FilmArray agreement instead of an independent reference standard."
+  },
+  "markdown_render_path": "workspace/subagents/appraiser/appraisals/qiastat-dx-me-csf/37702495/appraisal.md"
+}

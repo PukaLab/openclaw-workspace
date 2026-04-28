@@ -1,0 +1,12 @@
+{
+  "appraiser_version": "0.1.0",
+  "pdf_hash_sha256": "e8ef7701907848894a0c451d83f23a4f2acefa29e63a85ae961528171ce03c70",
+  "char_count": 40913,
+  "page_count": 10,
+  "tool_info": {
+    "name": "QUADAS-2",
+    "tool_version": "2011",
+    "selection_basis": "multicenter comparator study of QIAstat-Dx ME versus BioFire FilmArray ME using retrospective residual and contrived samples"
+  },
+  "status": "ok"
+}

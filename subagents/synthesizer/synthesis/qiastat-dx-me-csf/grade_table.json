@@ -1,0 +1,169 @@
+{
+  "review_id": "qiastat-dx-me-csf",
+  "framework": "GRADE-DTA (Hsu 2011)",
+  "corpus": {
+    "core_n": 8,
+    "dta_evaluable_n": 1,
+    "dta_evaluable_pmids": [
+      "38667448"
+    ]
+  },
+  "outcomes": [
+    {
+      "outcome": "sensitivity",
+      "point_estimate": "96.5%",
+      "ci95": "79.8–99.8",
+      "source_pmid": "38667448",
+      "domains": {
+        "risk_of_bias": {
+          "rating": "serious",
+          "downgrade": -2,
+          "rationale": "The consolidated QUADAS-2 corpus classifies PMID 38667448 as globally high risk of bias. The key limitation is a consecutive cohort weakened by delayed retesting on frozen samples and a heterogeneous composite reference standard, matching the corpus-wide pattern of high patient-selection/flow limitations and non-orthodox reference standards."
+        },
+        "indirectness": {
+          "rating": "serious",
+          "downgrade": -2,
+          "rationale": "The corpus summary explicitly states that PMID 38667448 is limited by composite reference standard plus late QIAstat testing on frozen samples, and the global corpus conclusion is that evidence is weak for real clinical diagnostic accuracy in unselected cohorts with uniform independent reference standards. That creates serious indirectness relative to the review question."
+        },
+        "inconsistency": {
+          "rating": "not_evaluable",
+          "downgrade": 0,
+          "rationale": "n=1, no replication"
+        },
+        "imprecision": {
+          "rating": "serious",
+          "downgrade": -1,
+          "rationale": "Only one DTA-evaluable study contributes, with a wide sensitivity interval (79.8–99.8) and a specificity interval that still spans materially different clinical interpretations (75.2–99.7). The effective evidence base is therefore imprecise."
+        },
+        "publication_bias": {
+          "rating": "undetected",
+          "downgrade": 0,
+          "rationale": "n=1, not assessable"
+        }
+      },
+      "certainty": "very_low",
+      "certainty_score": 0
+    },
+    {
+      "outcome": "specificity",
+      "point_estimate": "95.2%",
+      "ci95": "75.2–99.7",
+      "source_pmid": "38667448",
+      "domains": {
+        "risk_of_bias": {
+          "rating": "serious",
+          "downgrade": -2,
+          "rationale": "The same QUADAS-2 signal applies to specificity: the only DTA-evaluable study, PMID 38667448, sits in a corpus where overall risk of bias is high, with delayed testing on frozen residual samples and a composite, heterogeneous reference pathway."
+        },
+        "indirectness": {
+          "rating": "serious",
+          "downgrade": -2,
+          "rationale": "Specificity is derived from a study whose design departs from the target clinical question because the reference standard is composite and the index test was not embedded in a clean prospective real-time diagnostic pathway. The corpus-wide conclusion is that this literature mainly supports concordance/performance, not orthodox clinical DTA."
+        },
+        "inconsistency": {
+          "rating": "not_evaluable",
+          "downgrade": 0,
+          "rationale": "n=1, no replication"
+        },
+        "imprecision": {
+          "rating": "serious",
+          "downgrade": -1,
+          "rationale": "The specificity interval is broad (75.2–99.7), and with a single contributing study there is no stabilizing replication across settings or reference standards."
+        },
+        "publication_bias": {
+          "rating": "undetected",
+          "downgrade": 0,
+          "rationale": "n=1, not assessable"
+        }
+      },
+      "certainty": "very_low",
+      "certainty_score": 0
+    },
+    {
+      "outcome": "positive_likelihood_ratio",
+      "derived_from": "sens+spec",
+      "estimate": "~20.1",
+      "source_pmid": "38667448",
+      "domains": {
+        "risk_of_bias": {
+          "rating": "serious",
+          "downgrade": -2,
+          "rationale": "Inherited from the only underlying DTA study, PMID 38667448, which is globally high risk of bias in the consolidated QUADAS-2 corpus."
+        },
+        "indirectness": {
+          "rating": "serious",
+          "downgrade": -2,
+          "rationale": "Inherited from sensitivity/specificity because LR+ is mathematically derived from those estimates obtained in a study with composite reference standard and delayed frozen-sample testing."
+        },
+        "inconsistency": {
+          "rating": "not_evaluable",
+          "downgrade": 0,
+          "rationale": "n=1, no replication"
+        },
+        "imprecision": {
+          "rating": "serious",
+          "downgrade": -1,
+          "rationale": "Not reported directly with confidence intervals in the source; uncertainty is inherited from wide sensitivity/specificity intervals from a single study."
+        },
+        "publication_bias": {
+          "rating": "undetected",
+          "downgrade": 0,
+          "rationale": "n=1, not assessable"
+        }
+      },
+      "certainty": "very_low",
+      "certainty_score": 0,
+      "note": "Inherits from sens/spec; not reported with CI in source"
+    },
+    {
+      "outcome": "negative_likelihood_ratio",
+      "derived_from": "sens+spec",
+      "estimate": "~0.04",
+      "source_pmid": "38667448",
+      "domains": {
+        "risk_of_bias": {
+          "rating": "serious",
+          "downgrade": -2,
+          "rationale": "Inherited from the only underlying DTA study, PMID 38667448, which is globally high risk of bias in the consolidated QUADAS-2 corpus."
+        },
+        "indirectness": {
+          "rating": "serious",
+          "downgrade": -2,
+          "rationale": "Inherited from sensitivity/specificity because LR− is mathematically derived from those estimates obtained in a study with composite reference standard and delayed frozen-sample testing."
+        },
+        "inconsistency": {
+          "rating": "not_evaluable",
+          "downgrade": 0,
+          "rationale": "n=1, no replication"
+        },
+        "imprecision": {
+          "rating": "serious",
+          "downgrade": -1,
+          "rationale": "Not reported directly with confidence intervals in the source; uncertainty is inherited from wide sensitivity/specificity intervals from a single study."
+        },
+        "publication_bias": {
+          "rating": "undetected",
+          "downgrade": 0,
+          "rationale": "n=1, not assessable"
+        }
+      },
+      "certainty": "very_low",
+      "certainty_score": 0,
+      "note": "Inherits from sens/spec; not reported with CI in source"
+    }
+  ],
+  "supplementary_evidence": {
+    "type": "method_comparison",
+    "framework": "Not GRADE-DTA applicable",
+    "pmids": [
+      "37702495",
+      "37042772",
+      "40284728",
+      "38206519",
+      "39892371",
+      "36980418",
+      "39410652"
+    ],
+    "summary": "PPA/NPA vs non-reference comparators; concordance; case counts"
+  }
+}

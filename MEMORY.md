@@ -103,19 +103,8 @@ entidades cuando sean recurrentemente relevantes para el trabajo.
 ## Arquitectura interna
 
 ### Sistema de eventos y alertas
-- Productor: `skills/weekly-report/scripts/emit_event.py`
-- Canal: `workspace/puka-state/events.jsonl` (JSON lines,
-  rotación mensual)
-- Consumidor: `skills/weekly-report/scripts/scan_alerts.py`
-- Estado: `workspace/puka-state/alerts-state.json` (evita
-  duplicados)
-- Orquestador: cron `puka-alert-monitor` (cada minuto)
-- Canal de salida: Telegram a `96701256`
-- Tipos de evento alertables actualmente:
-  - `prompt-injection` (aplicación de `SOUL.md` rule 7)
-  - `command-failure-threshold` (aplicación de `SOUL.md` rule 4)
-- Extensible: añadir nuevos tipos solo requiere modificar
-  `scan_alerts.py`
+Productor: skills/weekly-report/scripts/emit_event.py. Canal: workspace/puka-state/events.jsonl. Consumidor: scan_alerts.py. Estado: alerts-state.json. Cron puka-alert-monitor desactivado (consumía cuota).
+Tipos alertables: prompt-injection (SOUL rule 7), command-failure-threshold (SOUL rule 4). Salida: Telegram a 96701256.
 
 ### Gestión de secretos
 - Corrección: existen dos archivos `.env` distintos con propósitos
@@ -131,37 +120,15 @@ entidades cuando sean recurrentemente relevantes para el trabajo.
 - La referencia `${VAR}` en `openclaw.json` se resuelve contra el
   segundo, no el primero.
 
-## Patrones de contenido
-- Qué tipo de respuestas valora más el usuario: concretas,
-trazables, con fuentes verificables cuando hay afirmación factual.
-- Qué conviene incluir por defecto: fuentes, niveles de evidencia
-en material MBE, alternativas cuando se propone una metodología.
-- Qué conviene evitar por defecto: adulación, halagos, relleno
-transicional, invención de citas o cifras.
-- Regla resumen vs profundidad: sintetizar en preguntas
-operativas, profundizar en análisis científicos y metodológicos
-complejos.
+
 
 ## Lecciones operativas duraderas
 
 ### 2026-04-18: Routing multi-modelo diferido
-Mantener heartbeat interno cada 30 minutos con chequeos ligeros,
-sin trabajo pesado ni exploraciones largas. Aplicar heurística de
-intensidad: reservar prompts largos y contexto pesado para tareas
-de análisis profundo, no para confirmaciones ni tareas rutinarias.
-No introducir tiers/routing A-B-C mientras solo exista un modelo
-disponible vía OAuth. Cuando aparezcan modelos adicionales,
-retomar el diseño de routing con datos reales.
+No introducir tiers/routing A-B-C mientras solo exista un modelo via OAuth. Heartbeat interno cada 30 min. Retomar diseño cuando aparezcan modelos adicionales con datos reales.
 
 ### 2026-04-18: Memory search semántica diferida
-OAuth Codex no expone embedding models. Mantener búsqueda
-léxica/FTS mientras MEMORY.md sea pequeño. Revisitar cuando
-MEMORY.md supere 20 KB o cuando aparezcan quejas concretas
-sobre queries que FTS falla en resolver. Opciones
-contempladas en orden de preferencia futura: (a) embedding
-model local vía Ollama con nomic-embed-text o similar,
-(b) text-embedding-3-small con API key separada. No activar
-sin disparador claro.
+OAuth Codex no expone embeddings. Mantener FTS hasta MEMORY.md > 20 KB o quejas concretas de queries que FTS no resuelve. Opciones diferidas: (a) Ollama nomic-embed-text local, (b) text-embedding-3-small con API key separada.
 
 ### 2026-04-18: Principio de especialización por función
 Los subagentes especializan por función cognitiva, no por dominio
@@ -188,31 +155,11 @@ introducir features adicionales al sistema base hasta que scout
 esté validado en uso real.
 
 ### 2026-04-19: Excepción consciente para voz local y stack STT
-JC autorizó una excepción explícita a la regla práctica de no
-introducir features nuevas antes de validar scout, solo para
-habilitar transcripción local de notas de voz por Telegram. La
-stack aprobada queda restringida a local CLI, sin proveedores de
-pago ni STT remotos. Implementación inicial: `whisper-cli` de
-`ggml-org/whisper.cpp` compilado localmente, commit de config
-`0d08367`, modelo `ggml-base-q5_1.bin` (SHA-256
-`422f1ae452ade6f30a004d7e5c6a43195e4433bc370bf23fac9cc591f01a8898`),
-ruta `/data/.openclaw/models/whisper/ggml-base-q5_1.bin`.
-Parámetros base duraderos: español, 2 hilos, `-nt`, prompt
-biomédico en prosa. Criterio de upgrade ya acordado: si en las
-primeras 10 notas reales aparecen 2 o más errores clínicamente
-relevantes, subir automáticamente a `small-q5_1`. Revertir la
-configuración quitando `tools.media.audio` de `openclaw.json` y
-retirando el binario/modelo local.
+Excepción autorizada para STT local vía whisper-cli (whisper.cpp). Stack restringida a CLI local, sin proveedores de pago. Detalles operativos (modelo, SHA-256, ruta, parámetros, prompt biomédico) en openclaw.json sección tools.media.audio.
+Criterio upgrade: si en las primeras 10 notas reales aparecen 2+ errores clínicamente relevantes, subir a small-q5_1. Rollback: quitar tools.media.audio de openclaw.json.
 
 ### 2026-04-19: ffmpeg estático local para Telegram voice notes
-Para decodificar `.ogg`/Opus de Telegram sin depender de apt ni
-Homebrew, usar binario estático oficial de johnvansickle.com.
-Versión validada: `ffmpeg version 7.0.2-static`, instalada el
-2026-04-19 en `/data/linuxbrew/.linuxbrew/bin/ffmpeg` y
-`/data/linuxbrew/.linuxbrew/bin/ffprobe`, con verificación MD5 del
-tarball antes de extraer. Esta capa permite conversión local a WAV
-16 kHz mono previa a `whisper-cli` y mantiene todo el pipeline STT
-local y reproducible.
+Binario estático en /data/linuxbrew/.linuxbrew/bin/ffmpeg + ffprobe. Sirve la conversión local .ogg/Opus → WAV 16 kHz mono previa a whisper-cli. Pipeline STT enteramente local y reproducible.
 
 ### 2026-04-19: puka-alert-monitor desactivado
 `puka-alert-monitor` quedó desactivado el 2026-04-19. Ejecutaba
@@ -251,3 +198,15 @@ Revisar este archivo periódicamente para:
 ## Principio final
 Un buen MEMORY.md no intenta recordarlo todo. Recuerda lo que
 importa seguir sabiendo.
+
+## 2026-04-29 — OpenClaw update mechanism
+`openclaw update` runs git fetch+rebase+npm install+build inside container.
+Does NOT docker pull or recreate container. Image is bootstrap-only; runtime
+code lives in /data bind-mount. After update, process restart required for
+new binary to load. Verify with `openclaw --version` POST-restart.
+Image age ≠ binary version. Confirmed: image 2026-04-13, binary 2026.4.24.
+
+## 2026-04-29/30 — Bonjour entry: NO eliminar, es protectora
+Entry "bonjour": { "enabled": false } en openclaw.json L116-118 protege contra crash del gateway. El 29-abr se eliminó pensando que era cosmético ("no-op decision"); el 30-abr 07:26 el gateway crasheó con CIAO ANNOUNCEMENT CANCELLED → exited with code 1. Restore desde .bak.20260429-2340 resolvió.
+
+Lección: en OpenClaw v2026.4.12, las entries con enabled:false no son ornamentales — desactivan plugins cargados por default. Verificar antes de "limpiar" cualquier entry similar.

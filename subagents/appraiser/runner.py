@@ -44,7 +44,7 @@ def detect_scanned_pdf(extracted_text: str) -> bool:
 
 
 def validate_input(payload: dict[str, Any]) -> None:
-    required = ["full_text_path", "appraisal_datetime"]
+    required = ["full_text_path", "appraisal_datetime", "pmid", "project_tag"]
     missing = [key for key in required if not payload.get(key)]
     if missing:
         raise ValueError(f"Missing required fields: {', '.join(missing)}")
@@ -182,13 +182,25 @@ def main(input_path: str) -> int:
         raise FileNotFoundError(str(pdf_path))
 
     extracted_text, page_map = extract_pdf_text(pdf_path)
+    project_tag = payload.get("project_tag") or "unscoped"
+    pmid = payload.get("pmid") or "no-pmid"
+    out_dir = Path(__file__).parent / "appraisals" / project_tag / pmid
+
     if detect_scanned_pdf(extracted_text):
+        skip_appraisal = {"status": "skipped", "reason": "scanned_pdf_no_text_layer"}
+        skip_trace = {"input_path": str(input_path), "skip_reason": skip_appraisal["reason"]}
+        persist_outputs(out_dir, payload, skip_appraisal, "# Skipped: scanned PDF\n", skip_trace)
         return 0
     if len(extracted_text.strip()) < MIN_TEXT_CHARS:
+        skip_appraisal = {"status": "skipped", "reason": f"text_below_min_chars ({len(extracted_text.strip())} < {MIN_TEXT_CHARS})"}
+        skip_trace = {"input_path": str(input_path), "skip_reason": skip_appraisal["reason"]}
+        persist_outputs(out_dir, payload, skip_appraisal, "# Skipped: text below minimum\n", skip_trace)
         return 0
-
     tool_info = select_tool(payload)
     if tool_info["status"] != "ok":
+        skip_appraisal = {"status": "skipped", "reason": f"tool_selection_failed: {tool_info.get('reason', 'unknown')}"}
+        skip_trace = {"input_path": str(input_path), "skip_reason": skip_appraisal["reason"], "tool_info": tool_info}
+        persist_outputs(out_dir, payload, skip_appraisal, "# Skipped: tool selection uncertain\n", skip_trace)
         return 0
 
     if tool_info["tool"] in STUB_TOOLS:
@@ -207,9 +219,6 @@ def main(input_path: str) -> int:
         "tool_info": tool_info,
     }
 
-    project_tag = payload.get("project_tag") or "unscoped"
-    pmid = payload.get("pmid") or "no-pmid"
-    out_dir = Path(__file__).parent / "appraisals" / project_tag / pmid
     persist_outputs(out_dir, payload, appraisal, markdown, trace)
     return 0
 

@@ -246,3 +246,44 @@ Puka usa `$HOME=/data` pero ssh lee config desde `/etc/passwd` que dice
 
 No usar PATs en chat. PAT classic `puka-vps-seguro` (1Password) queda como
 fallback hasta confirmar que SSH cubre todos los casos.
+
+## Session lessons — 2026-05-02
+
+### git reset --hard requires pre-flight inventory
+Before any `git reset --hard` to a different branch, list deleted files
+explicitly: `git diff --name-only --diff-filter=D origin/master master`.
+Critical runtime files that exist tracked in source branch but not in
+target branch will be deleted. On 2026-05-02, openclaw.json was tracked
+in master local (Toxo-line) but not in origin/master (Puka-line); the
+reset deleted it. Recovery via openclaw.json.last-good was successful
+because OpenClaw runtime supports auto-restore from last-known-good
+config files (verified in container logs at 11:18:24).
+
+### OpenClaw bootstrap loop on container restart (open issue)
+After container restart, Puka entered a bootstrap-pending loop and
+requested manual identity confirmation, despite IDENTITY.md and USER.md
+being present and complete in the repo root. Hypothesis: internal
+agent state references files at workspace/ paths (now removed) or a
+seed/cache mechanism overrides on-disk identity. Workspace/ directory
+also self-recreated post-restart, suggesting active seed-state.
+Not blocking science output but blocks reliable L0 task execution
+across restarts. Sesión dedicada de debugging requerida; no resuelta
+en 2026-05-02.
+
+### Puka L0 git operations require explicit cwd
+Puka attempted `git fetch` from a directory without .git on
+2026-05-02, failed with "'origin' does not appear to be a git
+repository". Future L0 prompts to Puka involving git must include
+explicit `cd /data/.openclaw` as first step, not assume Puka resolves
+cwd correctly.
+
+### Two-history reconciliation rule (codified)
+Parallel histories without merge-base (Puka-line vs Toxo-line on
+2026-05-02) were resolved by selecting one as authoritative
+(Puka-line: structural fit with runtime, more recent commits, agent
+operative signatures) and archiving the other intact (archive/
+local-toxo-line-frozen-2026-05-02). The discarded line's unique
+artifacts can be cherry-picked individually in future sessions.
+Default policy for future divergences: origin/master is canonical;
+local divergence is technical debt to resolve immediately, not
+"mirar después".

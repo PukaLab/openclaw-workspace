@@ -1,0 +1,72 @@
+{
+  "model": "openai-codex/gpt-5.4",
+  "run_datetime": "2026-05-02T13:39:52.576651+00:00",
+  "inputs_sha256_list": [
+    {
+      "path": "/data/.openclaw/subagents/appraiser/appraisals/qiastat-dx-me-csf/_consolidated.md",
+      "sha256": "ffbf4d6bbd510d9f20a33aaab24bb2895dc7e3e649508cb8942569c9383ede7b"
+    },
+    {
+      "path": "/data/.openclaw/subagents/appraiser/appraisals/qiastat-dx-me-csf/36980418/appraisal.json",
+      "sha256": "0cf8816880fc791f1ebb464f47b38b798c661257d18a506631836447c9f55d1d"
+    },
+    {
+      "path": "/data/.openclaw/subagents/appraiser/appraisals/qiastat-dx-me-csf/37042772/appraisal.json",
+      "sha256": "c1b8328933ba482d08233c8d3402a43b47a755726c39f92e4f284821c1fd32d0"
+    },
+    {
+      "path": "/data/.openclaw/subagents/appraiser/appraisals/qiastat-dx-me-csf/37702495/appraisal.json",
+      "sha256": "ad854536f1c4abfebdf54221cf70f3b6d76b3527d77b7641e1670b1b6997e98a"
+    },
+    {
+      "path": "/data/.openclaw/subagents/appraiser/appraisals/qiastat-dx-me-csf/38206519/appraisal.json",
+      "sha256": "66d9a47e6a1c9123c76f7cca69c222841418bc28a418cf2155af884eb0a6898a"
+    },
+    {
+      "path": "/data/.openclaw/subagents/appraiser/appraisals/qiastat-dx-me-csf/38667448/appraisal.json",
+      "sha256": "8dab189d888121d4f87b40ea39ebc941d32df127ddbcedf56e55fad62914f40f"
+    },
+    {
+      "path": "/data/.openclaw/subagents/appraiser/appraisals/qiastat-dx-me-csf/39410652/appraisal.json",
+      "sha256": "d4f418b1a29264b875d7a58733229234bb5eeb127b59d9a9bf41bad29d5154d5"
+    },
+    {
+      "path": "/data/.openclaw/subagents/appraiser/appraisals/qiastat-dx-me-csf/39892371/appraisal.json",
+      "sha256": "62ebfdaed253698cac417ef1d4754080ae776dba1a2da22ad721dbd553c5ddd5"
+    },
+    {
+      "path": "/data/.openclaw/subagents/appraiser/appraisals/qiastat-dx-me-csf/40284728/appraisal.json",
+      "sha256": "3765e454c2cd52473212cea387062cbd6136d56dbe06005d262ad92867e3dc57"
+    }
+  ],
+  "prompt_signature": "rob_paragraph_qiastat_dx_me_csf_v1",
+  "atomic_judgments_aggregated": {
+    "overall_risk_of_bias_high": "8/8",
+    "overall_applicability_high": "8/8",
+    "patient_selection_high": "7/8",
+    "index_test_high": "1/8",
+    "index_test_unclear": "5/8",
+    "reference_standard_high": "2/8",
+    "reference_standard_unclear": "3/8",
+    "reference_standard_low": "3/8",
+    "flow_and_timing_high": "8/8",
+    "design_categories": {
+      "dta_formal_consecutive": [
+        "38667448",
+        "39410652"
+      ],
+      "method_comparison_enriched": [
+        "38206519",
+        "39892371",
+        "40284728"
+      ],
+      "pure_analytical": [
+        "36980418",
+        "37042772"
+      ],
+      "platform_comparison": [
+        "37702495"
+      ]
+    }
+  }
+}

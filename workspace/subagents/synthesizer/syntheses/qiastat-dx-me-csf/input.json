@@ -1,0 +1,15 @@
+{
+ "project_tag": "qiastat-dx-me-csf",
+ "scout_searches": [
+ "subagents/scout/searches/2026-04-19_qiastat-dx-me-csf.json",
+ "subagents/scout/searches/2026-04-23_qiastat-dx-me-csf_b1_state-of-art-syndromic-diagnosis.json",
+ "subagents/scout/searches/2026-04-23_qiastat-dx-me-csf_b2b_methods-general.json",
+ "subagents/scout/searches/2026-04-23_qiastat-dx-me-csf_b3_comparator-panels.json"
+ ],
+ "appraisal_dir": "subagents/appraiser/appraisals/qiastat-dx-me-csf/",
+ "synthesis_question": "En pacientes adultos con sospecha de meningitis/encefalitis, ¿qué exactitud diagnóstica (sensibilidad, especificidad, LR+, LR−) ofrece el panel QIAstat-Dx ME en LCR comparado con estándar de referencia compuesto?",
+ "outcomes": ["sensitivity", "specificity", "LR+", "LR-"],
+ "synthesis_level_override": null,
+ "prisma_mode": true,
+ "target_journal": "Journal of Clinical Microbiology"
+}

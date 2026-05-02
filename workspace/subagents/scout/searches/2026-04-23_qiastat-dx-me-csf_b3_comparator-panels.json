@@ -1,0 +1,29 @@
+{
+  "cluster": "b3_comparator-panels",
+  "project_tag": "qiastat-dx-me-csf",
+  "search_datetime": "2026-04-23T00:34:00+02:00",
+  "query_executed": "(\n  (\n    \"Multiplex Polymerase Chain Reaction\"[Mesh]\n    OR multiplex PCR[tiab]\n    OR syndromic panel[tiab]\n    OR syndromic PCR[tiab]\n    OR \"metagenomic sequencing\"[tiab]\n    OR mNGS[tiab]\n    OR \"next-generation sequencing\"[tiab]\n    OR \"shotgun metagenomic\"[tiab]\n  )\n  AND\n  (\n    FilmArray[tiab]\n    OR BioFire[tiab]\n    OR \"BioFire FilmArray\"[tiab]\n    OR QIAstat[tiab]\n    OR \"QIAstat-Dx\"[tiab]\n    OR \"meningitis/encephalitis panel\"[tiab]\n    OR \"ME panel\"[tiab]\n    OR in-house[tiab]\n    OR laboratory-developed[tiab]\n    OR \"laboratory developed test\"[tiab]\n    OR LDT[tiab]\n  )\n  AND\n  (\n    meningitis[tiab]\n    OR encephalitis[tiab]\n    OR meningoencephalitis[tiab]\n    OR \"central nervous system infection\"[tiab]\n    OR \"central nervous system infections\"[tiab]\n  )\n  AND\n  (\n    cerebrospinal fluid[tiab]\n    OR CSF[tiab]\n    OR LCR[tiab]\n    OR \"Cerebrospinal Fluid\"[Mesh]\n  )\n  AND\n  (\n    diagnostic accuracy[tiab]\n    OR diagnostic performance[tiab]\n    OR sensitivity[tiab]\n    OR specificity[tiab]\n    OR concordance[tiab]\n    OR agreement[tiab]\n    OR comparison[tiab]\n    OR evaluation[tiab]\n    OR validation[tiab]\n    OR clinical utility[tiab]\n  )\n)\nAND (\"2019/01/01\"[PDAT] : \"2026/04/23\"[PDAT])",
+  "count": 57,
+  "top5": [
+    {
+      "pmid": "38667448",
+      "title": "An Assessment of a New Rapid Multiplex PCR Assay for the Diagnosis of Meningoencephalitis."
+    },
+    {
+      "pmid": "35198914",
+      "title": "Biofire FilmArray Meningitis/Encephalitis panel for the aetiological diagnosis of central nervous system infections: A systematic review and diagnostic test accuracy meta-analysis."
+    },
+    {
+      "pmid": "32270693",
+      "title": "Methods for rapid diagnosis of meningitis etiology in adults."
+    },
+    {
+      "pmid": "37042772",
+      "title": "Evaluation of the Novel CE-IVD-Marked Multiplex PCR QIAstat-Dx Meningitis/Encephalitis Panel."
+    },
+    {
+      "pmid": "37702495",
+      "title": "Evaluation of the QIAstat-Dx Meningitis/Encephalitis Panel, a multiplex PCR platform for the detection of community-acquired meningoencephalitis."
+    }
+  ]
+}

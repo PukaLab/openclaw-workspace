@@ -1,0 +1,94 @@
+{
+  "run_date": "2026-04-24",
+  "n_total": 10,
+  "n_core": 8,
+  "n_context": 2,
+  "n_discard": 0,
+  "triage": [
+    {
+      "pmid": "41716049",
+      "role": "context",
+      "reason": "No appraisal available; background only",
+      "searches": [
+        "subagents/scout/searches/2026-04-19_qiastat-dx-me-csf.json"
+      ]
+    },
+    {
+      "pmid": "40990729",
+      "role": "context",
+      "reason": "No appraisal available; background only",
+      "searches": [
+        "subagents/scout/searches/2026-04-19_qiastat-dx-me-csf.json"
+      ]
+    },
+    {
+      "pmid": "40284728",
+      "role": "core",
+      "reason": "Appraisal present; PICO match assumed — verify at checkpoint",
+      "searches": [
+        "subagents/scout/searches/2026-04-19_qiastat-dx-me-csf.json"
+      ]
+    },
+    {
+      "pmid": "39892371",
+      "role": "core",
+      "reason": "Appraisal present; PICO match assumed — verify at checkpoint",
+      "searches": [
+        "subagents/scout/searches/2026-04-19_qiastat-dx-me-csf.json"
+      ]
+    },
+    {
+      "pmid": "39410652",
+      "role": "core",
+      "reason": "Appraisal present; PICO match assumed — verify at checkpoint",
+      "searches": [
+        "subagents/scout/searches/2026-04-19_qiastat-dx-me-csf.json"
+      ]
+    },
+    {
+      "pmid": "38667448",
+      "role": "core",
+      "reason": "Appraisal present; PICO match assumed — verify at checkpoint",
+      "searches": [
+        "subagents/scout/searches/2026-04-19_qiastat-dx-me-csf.json"
+      ]
+    },
+    {
+      "pmid": "38206519",
+      "role": "core",
+      "reason": "Appraisal present; PICO match assumed — verify at checkpoint",
+      "searches": [
+        "subagents/scout/searches/2026-04-19_qiastat-dx-me-csf.json"
+      ]
+    },
+    {
+      "pmid": "37702495",
+      "role": "core",
+      "reason": "Appraisal present; PICO match assumed — verify at checkpoint",
+      "searches": [
+        "subagents/scout/searches/2026-04-19_qiastat-dx-me-csf.json"
+      ]
+    },
+    {
+      "pmid": "37042772",
+      "role": "core",
+      "reason": "Appraisal present; PICO match assumed — verify at checkpoint",
+      "searches": [
+        "subagents/scout/searches/2026-04-19_qiastat-dx-me-csf.json"
+      ]
+    },
+    {
+      "pmid": "36980418",
+      "role": "core",
+      "reason": "Appraisal present; PICO match assumed — verify at checkpoint",
+      "searches": [
+        "subagents/scout/searches/2026-04-19_qiastat-dx-me-csf.json"
+      ]
+    }
+  ],
+  "gap_list": [
+    "41716049",
+    "40990729"
+  ],
+  "search_gap_list": []
+}

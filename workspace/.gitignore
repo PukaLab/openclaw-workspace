@@ -1,0 +1,28 @@
+# Temporary files
+tmp/
+tmp_*.py
+
+# Email artifacts
+*.eml
+
+# Operational state (Puka runtime)
+puka-state/
+
+# Items pending classification (TODO: review in next session)
+.openclaw/
+memory/
+HEARTBEAT.md
+check_himalaya*.sh
+run_alert*.py
+run_scan_alerts*.py
+run_weekly_report.sh
+send_weekly_report.sh
+
+# Python bytecode (regenerable)
+subagents/*/__pycache__/
+subagents/*/scripts/__pycache__/
+subagents/*/.bootstrap/
+
+# Backup files
+*.bak
+*.bak.*

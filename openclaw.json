@@ -59,12 +59,22 @@
     "defaults": {
       "workspace": "/data/.openclaw/workspace",
       "model": {
-        "primary": "openai-codex/gpt-5.4"
+        "primary": "deepseek/deepseek-chat",
+        "fallbacks": [
+          "openai/gpt-5.4-mini",
+          "openai/gpt-5.4"
+        ]
       },
       "models": {
-        "openai-codex/gpt-5.4": {}
+        "openai-codex/gpt-5.4": {},
+        "deepseek/deepseek-chat": {
+          "alias": "DeepSeek"
+        },
+        "openai/gpt-5.4": {
+          "alias": "GPT"
+        }
       },
-      "thinkingDefault": "low",
+      "thinkingDefault": "off",
       "compaction": {
         "mode": "safeguard",
         "identifierPolicy": "strict",
@@ -106,6 +116,12 @@
       },
       "openai": {
         "enabled": true
+      },
+      "deepseek": {
+        "enabled": true
+      },
+      "bonjour": {
+        "enabled": false
       }
     }
   },
@@ -122,13 +138,61 @@
     }
   },
   "models": {
-    "mode": "merge"
+    "mode": "merge",
+    "providers": {
+      "deepseek": {
+        "baseUrl": "https://api.deepseek.com",
+        "api": "openai-completions",
+        "models": [
+          {
+            "id": "deepseek-chat",
+            "name": "DeepSeek Chat",
+            "reasoning": false,
+            "input": [
+              "text"
+            ],
+            "contextWindow": 131072,
+            "maxTokens": 8192,
+            "cost": {
+              "input": 0.28,
+              "output": 0.42,
+              "cacheRead": 0.028,
+              "cacheWrite": 0
+            },
+            "compat": {
+              "supportsUsageInStreaming": true
+            },
+            "api": "openai-completions"
+          },
+          {
+            "id": "deepseek-reasoner",
+            "name": "DeepSeek Reasoner",
+            "reasoning": true,
+            "input": [
+              "text"
+            ],
+            "contextWindow": 131072,
+            "maxTokens": 65536,
+            "cost": {
+              "input": 0.28,
+              "output": 0.42,
+              "cacheRead": 0.028,
+              "cacheWrite": 0
+            },
+            "compat": {
+              "supportsUsageInStreaming": true
+            },
+            "api": "openai-completions"
+          }
+        ]
+      }
+    }
   },
   "hooks": {
     "token": "${OPENCLAW_HOOKS_TOKEN}"
   },
   "meta": {
-    "lastTouchedAt": "2026-04-18T18:23:37.356Z",
+    "lastTouchedAt": "2026-05-02T01:23:01.850Z",
     "lastTouchedVersion": "2026.4.12"
   },
   "auth": {
@@ -136,6 +200,14 @@
       "openai-codex:jcarloshurtado@gmail.com": {
         "provider": "openai-codex",
         "mode": "oauth"
+      },
+      "openai:default": {
+        "provider": "openai",
+        "mode": "api_key"
+      },
+      "deepseek:default": {
+        "provider": "deepseek",
+        "mode": "api_key"
       }
     }
   },

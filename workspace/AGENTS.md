@@ -134,6 +134,76 @@ capabilities.
 trading, banking, and personal finance workflows. Kept separate
 because it needs distinct credentials, safety rules, and voice.
 
+## Model routing policy
+
+Three models available, routed per task type:
+
+**Default per role:**
+- Scout (search, dedup, triage, screening): deepseek/deepseek-v4-flash
+- Appraiser (QUADAS-2 judgments, RoB analysis): openai-codex/gpt-5.4
+- Synthesizer (GRADE-DTA judgments, scope mismatch detection): openai-codex/gpt-5.4
+- Writer (manuscript drafting, limitations): openai-codex/gpt-5.4
+
+**Fallback:**
+- When openai-codex/gpt-5.4 quota is exhausted, use openai/gpt-5.4 (API) automatically.
+
+**Override:**
+- When the user explicitly specifies a model in the task, use that model.
+- When in doubt about a task's role, ask the user before defaulting.
+
+**DeepSeek-V4-Flash use cases (cost-optimized batch):**
+- Batch screening of >10 items
+- Title/abstract triage
+- Deduplication
+- Coarse classification or labeling
+- Bulk extraction of simple structured fields for later review
+
+**openai-codex/gpt-5.4 (or openai/gpt-5.4 fallback) reserved for:**
+- Critical reasoning
+- Methodological appraisal
+- Evidence synthesis
+- Final scientific judgments
+- Forensic conclusions
+- Clinically sensitive interpretation
+- Educational content with nuanced framing
+
 ## Final principle
 Multi-agent architecture modularizes work. Specialization is by
 cognitive function, never by topic.
+
+
+## Task labeling rule (routing v1.0)
+
+# Regla de etiquetado L0/L1/L2 para tareas y subagentes (routing v1.0)
+
+Al crear una tarea o subagente nuevo, asignar nivel según este árbol de decisión:
+
+L0 — Juicio metodológico permanente
+ Criterio: ¿La tarea implica un juicio que un experto humano debe firmar?
+ Ejemplos: RoB judgment, certeza de evidencia (GRADE), criterios PICO,
+ scope mismatch detection, decisiones de inclusión/exclusión.
+ Modelo primario: openai-codex/gpt-5.4 (OAuth)
+ Fallback: STOP + alerta a JC. Sin degradación automática.
+
+L1 — Checkpoint humano requerido (no juicio metodológico permanente)
+ Criterio: ¿Requiere supervisión o aprobación explícita antes de proceder?
+ Ejemplos: tool selection, triage review, evidence body construction,
+ narrative drafting, query checkpoint pre-ejecución.
+ Modelo primario: openai-codex/gpt-5.4-mini (OAuth)
+ Fallback: deepseek/deepseek-v4-pro (hasta 31 mayo 2026 promo) →
+ deepseek/deepseek-v4-flash (post-promo).
+
+L2 — Mecánico, determinístico o derivado
+ Criterio: ¿Es ejecutable sin juicio interpretativo? Parsing, serialización,
+ deduplicación, conteos, hashes, git ops, citation exact-match verification.
+ Modelo primario: openai-codex/gpt-5.4-mini (OAuth)
+ Fallback: deepseek/deepseek-v4-flash.
+
+Regla por defecto en duda: SUBIR un nivel.
+ Mejor pedir checkpoint innecesario que degradar un juicio L0.
+
+Application:
+- Cualquier nueva tarea añadida a un AGENT.md existente debe declarar
+ explícitamente su level antes de ser ejecutable.
+- Cualquier subagente nuevo debe nacer con todas sus tareas etiquetadas.
+- Esta regla es invariante hasta routing v2.0.

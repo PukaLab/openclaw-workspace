@@ -45,3 +45,15 @@ vendor/
 *.ogg
 *.wav
 *.bin
+
+# Runtime directories not previously covered (added 2026-05-02)
+/browser/
+/completions/
+/cron/
+/debug-proxy/
+/plugin-runtime-deps/
+/subagents/
+
+# OpenClaw runtime artifacts
+openclaw.json.last-good
+openclaw.json.clobbered.*

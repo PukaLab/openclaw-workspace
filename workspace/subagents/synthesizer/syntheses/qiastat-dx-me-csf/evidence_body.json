@@ -1,0 +1,1374 @@
+{
+  "outcomes": {
+    "sensitivity": [
+      {
+        "pmid": "40284728",
+        "overall_rob": "high",
+        "overall_applicability": "high",
+        "summary": "This study is most informative for concordance and conditioned performance in a reference-positive enriched sample set, not for real diagnostic accuracy in an unselected clinical cohort.",
+        "quadas2_domains": {
+          "patient_selection": "high",
+          "index_test": "unclear",
+          "reference_standard": "low",
+          "flow_and_timing": "high"
+        },
+        "quantitative_data": {
+          "sensitivity": {
+            "estimate": null,
+            "ci95": null,
+            "n": null
+          },
+          "specificity": {
+            "estimate": null,
+            "ci95": null,
+            "n": null
+          },
+          "LR+": {
+            "estimate": null,
+            "ci95": null,
+            "n": null
+          },
+          "LR-": {
+            "estimate": null,
+            "ci95": null,
+            "n": null
+          }
+        }
+      },
+      {
+        "pmid": "39892371",
+        "overall_rob": "high",
+        "overall_applicability": "high",
+        "summary": "This study is clinically more relevant than several earlier analytical evaluations because it uses a retrospective cohort of suspected community-acquired meningoencephalitis, but inference for full syndromic diagnostic accuracy remains limited by remnant-sample selection, exclusion of viral cases, retrospective frozen-sample testing, and heterogeneous comparators.",
+        "quadas2_domains": {
+          "patient_selection": "high",
+          "index_test": "unclear",
+          "reference_standard": "unclear",
+          "flow_and_timing": "high"
+        },
+        "quantitative_data": {
+          "sensitivity": {
+            "estimate": null,
+            "ci95": null,
+            "n": null
+          },
+          "specificity": {
+            "estimate": null,
+            "ci95": null,
+            "n": null
+          },
+          "LR+": {
+            "estimate": null,
+            "ci95": null,
+            "n": null
+          },
+          "LR-": {
+            "estimate": null,
+            "ci95": null,
+            "n": null
+          }
+        }
+      },
+      {
+        "pmid": "39410652",
+        "overall_rob": "high",
+        "overall_applicability": "high",
+        "summary": "This study is limited primarily by explicit incorporation bias, because the index test forms part of the process that defines the reference standard. This limitation is different from 40284728, where the main issue was an enriched reference-positive cohort. Here, the design compromises independent estimation of diagnostic accuracy even though the cohort is prospective.",
+        "quadas2_domains": {
+          "patient_selection": "high",
+          "index_test": "unclear",
+          "reference_standard": "high",
+          "flow_and_timing": "high"
+        },
+        "quantitative_data": {
+          "sensitivity": {
+            "estimate": null,
+            "ci95": null,
+            "n": null
+          },
+          "specificity": {
+            "estimate": null,
+            "ci95": null,
+            "n": null
+          },
+          "LR+": {
+            "estimate": null,
+            "ci95": null,
+            "n": null
+          },
+          "LR-": {
+            "estimate": null,
+            "ci95": null,
+            "n": null
+          }
+        }
+      },
+      {
+        "pmid": "38667448",
+        "overall_rob": "high",
+        "overall_applicability": "high",
+        "summary": "This study has a clinically relevant consecutive cohort and directly evaluates QIAstat-Dx ME, but independent diagnostic-accuracy estimation is weakened by delayed testing on frozen residual samples and by a heterogeneous composite reference standard that blends conventional microbiology with clinical diagnosis.",
+        "quadas2_domains": {
+          "patient_selection": "low",
+          "index_test": "high",
+          "reference_standard": "high",
+          "flow_and_timing": "high"
+        },
+        "quantitative_data": {
+          "sensitivity": {
+            "estimate": null,
+            "ci95": null,
+            "n": null
+          },
+          "specificity": {
+            "estimate": null,
+            "ci95": null,
+            "n": null
+          },
+          "LR+": {
+            "estimate": null,
+            "ci95": null,
+            "n": null
+          },
+          "LR-": {
+            "estimate": null,
+            "ci95": null,
+            "n": null
+          }
+        }
+      },
+      {
+        "pmid": "38206519",
+        "overall_rob": "high",
+        "overall_applicability": "high",
+        "summary": "This multicenter study is relatively robust in microbiological reference methods and multicenter execution, but it remains limited for real-world diagnostic-accuracy inference because it uses a retrospective, reference-positive enriched sample set with remnant-volume selection and delayed testing on stored specimens.",
+        "quadas2_domains": {
+          "patient_selection": "high",
+          "index_test": "unclear",
+          "reference_standard": "low",
+          "flow_and_timing": "high"
+        },
+        "quantitative_data": {
+          "sensitivity": {
+            "estimate": null,
+            "ci95": null,
+            "n": null
+          },
+          "specificity": {
+            "estimate": null,
+            "ci95": null,
+            "n": null
+          },
+          "LR+": {
+            "estimate": null,
+            "ci95": null,
+            "n": null
+          },
+          "LR-": {
+            "estimate": null,
+            "ci95": null,
+            "n": null
+          }
+        }
+      },
+      {
+        "pmid": "37702495",
+        "overall_rob": "high",
+        "overall_applicability": "high",
+        "summary": "This study is best interpreted as a multicenter platform-comparison study rather than a real-world diagnostic-accuracy study, because retrospective residual specimens were supplemented with contrived samples and performance was anchored primarily to FilmArray agreement instead of an independent reference standard.",
+        "quadas2_domains": {
+          "patient_selection": "high",
+          "index_test": "low",
+          "reference_standard": "unclear",
+          "flow_and_timing": "high"
+        },
+        "quantitative_data": {
+          "sensitivity": {
+            "estimate": null,
+            "ci95": null,
+            "n": null
+          },
+          "specificity": {
+            "estimate": null,
+            "ci95": null,
+            "n": null
+          },
+          "LR+": {
+            "estimate": null,
+            "ci95": null,
+            "n": null
+          },
+          "LR-": {
+            "estimate": null,
+            "ci95": null,
+            "n": null
+          }
+        }
+      },
+      {
+        "pmid": "37042772",
+        "overall_rob": "high",
+        "overall_applicability": "high",
+        "summary": "This study is useful mainly as an analytical and comparative performance evaluation of QIAstat-Dx ME, not as a clean real-world diagnostic-accuracy study, because the sample set is enriched and mixed with dilution/QC material and the reference framework is heterogeneous across targets.",
+        "quadas2_domains": {
+          "patient_selection": "high",
+          "index_test": "unclear",
+          "reference_standard": "unclear",
+          "flow_and_timing": "high"
+        },
+        "quantitative_data": {
+          "sensitivity": {
+            "estimate": null,
+            "ci95": null,
+            "n": null
+          },
+          "specificity": {
+            "estimate": null,
+            "ci95": null,
+            "n": null
+          },
+          "LR+": {
+            "estimate": null,
+            "ci95": null,
+            "n": null
+          },
+          "LR-": {
+            "estimate": null,
+            "ci95": null,
+            "n": null
+          }
+        }
+      },
+      {
+        "pmid": "36980418",
+        "overall_rob": "high",
+        "overall_applicability": "high",
+        "summary": "This study is best interpreted as an analytical performance evaluation with a minimal clinical component, not as a real-world diagnostic-accuracy study, because the evidence base relies mainly on spiked CSF pools and controlled laboratory experiments rather than an unselected clinical cohort.",
+        "quadas2_domains": {
+          "patient_selection": "high",
+          "index_test": "low",
+          "reference_standard": "low",
+          "flow_and_timing": "high"
+        },
+        "quantitative_data": {
+          "sensitivity": {
+            "estimate": null,
+            "ci95": null,
+            "n": null
+          },
+          "specificity": {
+            "estimate": null,
+            "ci95": null,
+            "n": null
+          },
+          "LR+": {
+            "estimate": null,
+            "ci95": null,
+            "n": null
+          },
+          "LR-": {
+            "estimate": null,
+            "ci95": null,
+            "n": null
+          }
+        }
+      }
+    ],
+    "specificity": [
+      {
+        "pmid": "40284728",
+        "overall_rob": "high",
+        "overall_applicability": "high",
+        "summary": "This study is most informative for concordance and conditioned performance in a reference-positive enriched sample set, not for real diagnostic accuracy in an unselected clinical cohort.",
+        "quadas2_domains": {
+          "patient_selection": "high",
+          "index_test": "unclear",
+          "reference_standard": "low",
+          "flow_and_timing": "high"
+        },
+        "quantitative_data": {
+          "sensitivity": {
+            "estimate": null,
+            "ci95": null,
+            "n": null
+          },
+          "specificity": {
+            "estimate": null,
+            "ci95": null,
+            "n": null
+          },
+          "LR+": {
+            "estimate": null,
+            "ci95": null,
+            "n": null
+          },
+          "LR-": {
+            "estimate": null,
+            "ci95": null,
+            "n": null
+          }
+        }
+      },
+      {
+        "pmid": "39892371",
+        "overall_rob": "high",
+        "overall_applicability": "high",
+        "summary": "This study is clinically more relevant than several earlier analytical evaluations because it uses a retrospective cohort of suspected community-acquired meningoencephalitis, but inference for full syndromic diagnostic accuracy remains limited by remnant-sample selection, exclusion of viral cases, retrospective frozen-sample testing, and heterogeneous comparators.",
+        "quadas2_domains": {
+          "patient_selection": "high",
+          "index_test": "unclear",
+          "reference_standard": "unclear",
+          "flow_and_timing": "high"
+        },
+        "quantitative_data": {
+          "sensitivity": {
+            "estimate": null,
+            "ci95": null,
+            "n": null
+          },
+          "specificity": {
+            "estimate": null,
+            "ci95": null,
+            "n": null
+          },
+          "LR+": {
+            "estimate": null,
+            "ci95": null,
+            "n": null
+          },
+          "LR-": {
+            "estimate": null,
+            "ci95": null,
+            "n": null
+          }
+        }
+      },
+      {
+        "pmid": "39410652",
+        "overall_rob": "high",
+        "overall_applicability": "high",
+        "summary": "This study is limited primarily by explicit incorporation bias, because the index test forms part of the process that defines the reference standard. This limitation is different from 40284728, where the main issue was an enriched reference-positive cohort. Here, the design compromises independent estimation of diagnostic accuracy even though the cohort is prospective.",
+        "quadas2_domains": {
+          "patient_selection": "high",
+          "index_test": "unclear",
+          "reference_standard": "high",
+          "flow_and_timing": "high"
+        },
+        "quantitative_data": {
+          "sensitivity": {
+            "estimate": null,
+            "ci95": null,
+            "n": null
+          },
+          "specificity": {
+            "estimate": null,
+            "ci95": null,
+            "n": null
+          },
+          "LR+": {
+            "estimate": null,
+            "ci95": null,
+            "n": null
+          },
+          "LR-": {
+            "estimate": null,
+            "ci95": null,
+            "n": null
+          }
+        }
+      },
+      {
+        "pmid": "38667448",
+        "overall_rob": "high",
+        "overall_applicability": "high",
+        "summary": "This study has a clinically relevant consecutive cohort and directly evaluates QIAstat-Dx ME, but independent diagnostic-accuracy estimation is weakened by delayed testing on frozen residual samples and by a heterogeneous composite reference standard that blends conventional microbiology with clinical diagnosis.",
+        "quadas2_domains": {
+          "patient_selection": "low",
+          "index_test": "high",
+          "reference_standard": "high",
+          "flow_and_timing": "high"
+        },
+        "quantitative_data": {
+          "sensitivity": {
+            "estimate": null,
+            "ci95": null,
+            "n": null
+          },
+          "specificity": {
+            "estimate": null,
+            "ci95": null,
+            "n": null
+          },
+          "LR+": {
+            "estimate": null,
+            "ci95": null,
+            "n": null
+          },
+          "LR-": {
+            "estimate": null,
+            "ci95": null,
+            "n": null
+          }
+        }
+      },
+      {
+        "pmid": "38206519",
+        "overall_rob": "high",
+        "overall_applicability": "high",
+        "summary": "This multicenter study is relatively robust in microbiological reference methods and multicenter execution, but it remains limited for real-world diagnostic-accuracy inference because it uses a retrospective, reference-positive enriched sample set with remnant-volume selection and delayed testing on stored specimens.",
+        "quadas2_domains": {
+          "patient_selection": "high",
+          "index_test": "unclear",
+          "reference_standard": "low",
+          "flow_and_timing": "high"
+        },
+        "quantitative_data": {
+          "sensitivity": {
+            "estimate": null,
+            "ci95": null,
+            "n": null
+          },
+          "specificity": {
+            "estimate": null,
+            "ci95": null,
+            "n": null
+          },
+          "LR+": {
+            "estimate": null,
+            "ci95": null,
+            "n": null
+          },
+          "LR-": {
+            "estimate": null,
+            "ci95": null,
+            "n": null
+          }
+        }
+      },
+      {
+        "pmid": "37702495",
+        "overall_rob": "high",
+        "overall_applicability": "high",
+        "summary": "This study is best interpreted as a multicenter platform-comparison study rather than a real-world diagnostic-accuracy study, because retrospective residual specimens were supplemented with contrived samples and performance was anchored primarily to FilmArray agreement instead of an independent reference standard.",
+        "quadas2_domains": {
+          "patient_selection": "high",
+          "index_test": "low",
+          "reference_standard": "unclear",
+          "flow_and_timing": "high"
+        },
+        "quantitative_data": {
+          "sensitivity": {
+            "estimate": null,
+            "ci95": null,
+            "n": null
+          },
+          "specificity": {
+            "estimate": null,
+            "ci95": null,
+            "n": null
+          },
+          "LR+": {
+            "estimate": null,
+            "ci95": null,
+            "n": null
+          },
+          "LR-": {
+            "estimate": null,
+            "ci95": null,
+            "n": null
+          }
+        }
+      },
+      {
+        "pmid": "37042772",
+        "overall_rob": "high",
+        "overall_applicability": "high",
+        "summary": "This study is useful mainly as an analytical and comparative performance evaluation of QIAstat-Dx ME, not as a clean real-world diagnostic-accuracy study, because the sample set is enriched and mixed with dilution/QC material and the reference framework is heterogeneous across targets.",
+        "quadas2_domains": {
+          "patient_selection": "high",
+          "index_test": "unclear",
+          "reference_standard": "unclear",
+          "flow_and_timing": "high"
+        },
+        "quantitative_data": {
+          "sensitivity": {
+            "estimate": null,
+            "ci95": null,
+            "n": null
+          },
+          "specificity": {
+            "estimate": null,
+            "ci95": null,
+            "n": null
+          },
+          "LR+": {
+            "estimate": null,
+            "ci95": null,
+            "n": null
+          },
+          "LR-": {
+            "estimate": null,
+            "ci95": null,
+            "n": null
+          }
+        }
+      },
+      {
+        "pmid": "36980418",
+        "overall_rob": "high",
+        "overall_applicability": "high",
+        "summary": "This study is best interpreted as an analytical performance evaluation with a minimal clinical component, not as a real-world diagnostic-accuracy study, because the evidence base relies mainly on spiked CSF pools and controlled laboratory experiments rather than an unselected clinical cohort.",
+        "quadas2_domains": {
+          "patient_selection": "high",
+          "index_test": "low",
+          "reference_standard": "low",
+          "flow_and_timing": "high"
+        },
+        "quantitative_data": {
+          "sensitivity": {
+            "estimate": null,
+            "ci95": null,
+            "n": null
+          },
+          "specificity": {
+            "estimate": null,
+            "ci95": null,
+            "n": null
+          },
+          "LR+": {
+            "estimate": null,
+            "ci95": null,
+            "n": null
+          },
+          "LR-": {
+            "estimate": null,
+            "ci95": null,
+            "n": null
+          }
+        }
+      }
+    ],
+    "LR+": [
+      {
+        "pmid": "40284728",
+        "overall_rob": "high",
+        "overall_applicability": "high",
+        "summary": "This study is most informative for concordance and conditioned performance in a reference-positive enriched sample set, not for real diagnostic accuracy in an unselected clinical cohort.",
+        "quadas2_domains": {
+          "patient_selection": "high",
+          "index_test": "unclear",
+          "reference_standard": "low",
+          "flow_and_timing": "high"
+        },
+        "quantitative_data": {
+          "sensitivity": {
+            "estimate": null,
+            "ci95": null,
+            "n": null
+          },
+          "specificity": {
+            "estimate": null,
+            "ci95": null,
+            "n": null
+          },
+          "LR+": {
+            "estimate": null,
+            "ci95": null,
+            "n": null
+          },
+          "LR-": {
+            "estimate": null,
+            "ci95": null,
+            "n": null
+          }
+        }
+      },
+      {
+        "pmid": "39892371",
+        "overall_rob": "high",
+        "overall_applicability": "high",
+        "summary": "This study is clinically more relevant than several earlier analytical evaluations because it uses a retrospective cohort of suspected community-acquired meningoencephalitis, but inference for full syndromic diagnostic accuracy remains limited by remnant-sample selection, exclusion of viral cases, retrospective frozen-sample testing, and heterogeneous comparators.",
+        "quadas2_domains": {
+          "patient_selection": "high",
+          "index_test": "unclear",
+          "reference_standard": "unclear",
+          "flow_and_timing": "high"
+        },
+        "quantitative_data": {
+          "sensitivity": {
+            "estimate": null,
+            "ci95": null,
+            "n": null
+          },
+          "specificity": {
+            "estimate": null,
+            "ci95": null,
+            "n": null
+          },
+          "LR+": {
+            "estimate": null,
+            "ci95": null,
+            "n": null
+          },
+          "LR-": {
+            "estimate": null,
+            "ci95": null,
+            "n": null
+          }
+        }
+      },
+      {
+        "pmid": "39410652",
+        "overall_rob": "high",
+        "overall_applicability": "high",
+        "summary": "This study is limited primarily by explicit incorporation bias, because the index test forms part of the process that defines the reference standard. This limitation is different from 40284728, where the main issue was an enriched reference-positive cohort. Here, the design compromises independent estimation of diagnostic accuracy even though the cohort is prospective.",
+        "quadas2_domains": {
+          "patient_selection": "high",
+          "index_test": "unclear",
+          "reference_standard": "high",
+          "flow_and_timing": "high"
+        },
+        "quantitative_data": {
+          "sensitivity": {
+            "estimate": null,
+            "ci95": null,
+            "n": null
+          },
+          "specificity": {
+            "estimate": null,
+            "ci95": null,
+            "n": null
+          },
+          "LR+": {
+            "estimate": null,
+            "ci95": null,
+            "n": null
+          },
+          "LR-": {
+            "estimate": null,
+            "ci95": null,
+            "n": null
+          }
+        }
+      },
+      {
+        "pmid": "38667448",
+        "overall_rob": "high",
+        "overall_applicability": "high",
+        "summary": "This study has a clinically relevant consecutive cohort and directly evaluates QIAstat-Dx ME, but independent diagnostic-accuracy estimation is weakened by delayed testing on frozen residual samples and by a heterogeneous composite reference standard that blends conventional microbiology with clinical diagnosis.",
+        "quadas2_domains": {
+          "patient_selection": "low",
+          "index_test": "high",
+          "reference_standard": "high",
+          "flow_and_timing": "high"
+        },
+        "quantitative_data": {
+          "sensitivity": {
+            "estimate": null,
+            "ci95": null,
+            "n": null
+          },
+          "specificity": {
+            "estimate": null,
+            "ci95": null,
+            "n": null
+          },
+          "LR+": {
+            "estimate": null,
+            "ci95": null,
+            "n": null
+          },
+          "LR-": {
+            "estimate": null,
+            "ci95": null,
+            "n": null
+          }
+        }
+      },
+      {
+        "pmid": "38206519",
+        "overall_rob": "high",
+        "overall_applicability": "high",
+        "summary": "This multicenter study is relatively robust in microbiological reference methods and multicenter execution, but it remains limited for real-world diagnostic-accuracy inference because it uses a retrospective, reference-positive enriched sample set with remnant-volume selection and delayed testing on stored specimens.",
+        "quadas2_domains": {
+          "patient_selection": "high",
+          "index_test": "unclear",
+          "reference_standard": "low",
+          "flow_and_timing": "high"
+        },
+        "quantitative_data": {
+          "sensitivity": {
+            "estimate": null,
+            "ci95": null,
+            "n": null
+          },
+          "specificity": {
+            "estimate": null,
+            "ci95": null,
+            "n": null
+          },
+          "LR+": {
+            "estimate": null,
+            "ci95": null,
+            "n": null
+          },
+          "LR-": {
+            "estimate": null,
+            "ci95": null,
+            "n": null
+          }
+        }
+      },
+      {
+        "pmid": "37702495",
+        "overall_rob": "high",
+        "overall_applicability": "high",
+        "summary": "This study is best interpreted as a multicenter platform-comparison study rather than a real-world diagnostic-accuracy study, because retrospective residual specimens were supplemented with contrived samples and performance was anchored primarily to FilmArray agreement instead of an independent reference standard.",
+        "quadas2_domains": {
+          "patient_selection": "high",
+          "index_test": "low",
+          "reference_standard": "unclear",
+          "flow_and_timing": "high"
+        },
+        "quantitative_data": {
+          "sensitivity": {
+            "estimate": null,
+            "ci95": null,
+            "n": null
+          },
+          "specificity": {
+            "estimate": null,
+            "ci95": null,
+            "n": null
+          },
+          "LR+": {
+            "estimate": null,
+            "ci95": null,
+            "n": null
+          },
+          "LR-": {
+            "estimate": null,
+            "ci95": null,
+            "n": null
+          }
+        }
+      },
+      {
+        "pmid": "37042772",
+        "overall_rob": "high",
+        "overall_applicability": "high",
+        "summary": "This study is useful mainly as an analytical and comparative performance evaluation of QIAstat-Dx ME, not as a clean real-world diagnostic-accuracy study, because the sample set is enriched and mixed with dilution/QC material and the reference framework is heterogeneous across targets.",
+        "quadas2_domains": {
+          "patient_selection": "high",
+          "index_test": "unclear",
+          "reference_standard": "unclear",
+          "flow_and_timing": "high"
+        },
+        "quantitative_data": {
+          "sensitivity": {
+            "estimate": null,
+            "ci95": null,
+            "n": null
+          },
+          "specificity": {
+            "estimate": null,
+            "ci95": null,
+            "n": null
+          },
+          "LR+": {
+            "estimate": null,
+            "ci95": null,
+            "n": null
+          },
+          "LR-": {
+            "estimate": null,
+            "ci95": null,
+            "n": null
+          }
+        }
+      },
+      {
+        "pmid": "36980418",
+        "overall_rob": "high",
+        "overall_applicability": "high",
+        "summary": "This study is best interpreted as an analytical performance evaluation with a minimal clinical component, not as a real-world diagnostic-accuracy study, because the evidence base relies mainly on spiked CSF pools and controlled laboratory experiments rather than an unselected clinical cohort.",
+        "quadas2_domains": {
+          "patient_selection": "high",
+          "index_test": "low",
+          "reference_standard": "low",
+          "flow_and_timing": "high"
+        },
+        "quantitative_data": {
+          "sensitivity": {
+            "estimate": null,
+            "ci95": null,
+            "n": null
+          },
+          "specificity": {
+            "estimate": null,
+            "ci95": null,
+            "n": null
+          },
+          "LR+": {
+            "estimate": null,
+            "ci95": null,
+            "n": null
+          },
+          "LR-": {
+            "estimate": null,
+            "ci95": null,
+            "n": null
+          }
+        }
+      }
+    ],
+    "LR-": [
+      {
+        "pmid": "40284728",
+        "overall_rob": "high",
+        "overall_applicability": "high",
+        "summary": "This study is most informative for concordance and conditioned performance in a reference-positive enriched sample set, not for real diagnostic accuracy in an unselected clinical cohort.",
+        "quadas2_domains": {
+          "patient_selection": "high",
+          "index_test": "unclear",
+          "reference_standard": "low",
+          "flow_and_timing": "high"
+        },
+        "quantitative_data": {
+          "sensitivity": {
+            "estimate": null,
+            "ci95": null,
+            "n": null
+          },
+          "specificity": {
+            "estimate": null,
+            "ci95": null,
+            "n": null
+          },
+          "LR+": {
+            "estimate": null,
+            "ci95": null,
+            "n": null
+          },
+          "LR-": {
+            "estimate": null,
+            "ci95": null,
+            "n": null
+          }
+        }
+      },
+      {
+        "pmid": "39892371",
+        "overall_rob": "high",
+        "overall_applicability": "high",
+        "summary": "This study is clinically more relevant than several earlier analytical evaluations because it uses a retrospective cohort of suspected community-acquired meningoencephalitis, but inference for full syndromic diagnostic accuracy remains limited by remnant-sample selection, exclusion of viral cases, retrospective frozen-sample testing, and heterogeneous comparators.",
+        "quadas2_domains": {
+          "patient_selection": "high",
+          "index_test": "unclear",
+          "reference_standard": "unclear",
+          "flow_and_timing": "high"
+        },
+        "quantitative_data": {
+          "sensitivity": {
+            "estimate": null,
+            "ci95": null,
+            "n": null
+          },
+          "specificity": {
+            "estimate": null,
+            "ci95": null,
+            "n": null
+          },
+          "LR+": {
+            "estimate": null,
+            "ci95": null,
+            "n": null
+          },
+          "LR-": {
+            "estimate": null,
+            "ci95": null,
+            "n": null
+          }
+        }
+      },
+      {
+        "pmid": "39410652",
+        "overall_rob": "high",
+        "overall_applicability": "high",
+        "summary": "This study is limited primarily by explicit incorporation bias, because the index test forms part of the process that defines the reference standard. This limitation is different from 40284728, where the main issue was an enriched reference-positive cohort. Here, the design compromises independent estimation of diagnostic accuracy even though the cohort is prospective.",
+        "quadas2_domains": {
+          "patient_selection": "high",
+          "index_test": "unclear",
+          "reference_standard": "high",
+          "flow_and_timing": "high"
+        },
+        "quantitative_data": {
+          "sensitivity": {
+            "estimate": null,
+            "ci95": null,
+            "n": null
+          },
+          "specificity": {
+            "estimate": null,
+            "ci95": null,
+            "n": null
+          },
+          "LR+": {
+            "estimate": null,
+            "ci95": null,
+            "n": null
+          },
+          "LR-": {
+            "estimate": null,
+            "ci95": null,
+            "n": null
+          }
+        }
+      },
+      {
+        "pmid": "38667448",
+        "overall_rob": "high",
+        "overall_applicability": "high",
+        "summary": "This study has a clinically relevant consecutive cohort and directly evaluates QIAstat-Dx ME, but independent diagnostic-accuracy estimation is weakened by delayed testing on frozen residual samples and by a heterogeneous composite reference standard that blends conventional microbiology with clinical diagnosis.",
+        "quadas2_domains": {
+          "patient_selection": "low",
+          "index_test": "high",
+          "reference_standard": "high",
+          "flow_and_timing": "high"
+        },
+        "quantitative_data": {
+          "sensitivity": {
+            "estimate": null,
+            "ci95": null,
+            "n": null
+          },
+          "specificity": {
+            "estimate": null,
+            "ci95": null,
+            "n": null
+          },
+          "LR+": {
+            "estimate": null,
+            "ci95": null,
+            "n": null
+          },
+          "LR-": {
+            "estimate": null,
+            "ci95": null,
+            "n": null
+          }
+        }
+      },
+      {
+        "pmid": "38206519",
+        "overall_rob": "high",
+        "overall_applicability": "high",
+        "summary": "This multicenter study is relatively robust in microbiological reference methods and multicenter execution, but it remains limited for real-world diagnostic-accuracy inference because it uses a retrospective, reference-positive enriched sample set with remnant-volume selection and delayed testing on stored specimens.",
+        "quadas2_domains": {
+          "patient_selection": "high",
+          "index_test": "unclear",
+          "reference_standard": "low",
+          "flow_and_timing": "high"
+        },
+        "quantitative_data": {
+          "sensitivity": {
+            "estimate": null,
+            "ci95": null,
+            "n": null
+          },
+          "specificity": {
+            "estimate": null,
+            "ci95": null,
+            "n": null
+          },
+          "LR+": {
+            "estimate": null,
+            "ci95": null,
+            "n": null
+          },
+          "LR-": {
+            "estimate": null,
+            "ci95": null,
+            "n": null
+          }
+        }
+      },
+      {
+        "pmid": "37702495",
+        "overall_rob": "high",
+        "overall_applicability": "high",
+        "summary": "This study is best interpreted as a multicenter platform-comparison study rather than a real-world diagnostic-accuracy study, because retrospective residual specimens were supplemented with contrived samples and performance was anchored primarily to FilmArray agreement instead of an independent reference standard.",
+        "quadas2_domains": {
+          "patient_selection": "high",
+          "index_test": "low",
+          "reference_standard": "unclear",
+          "flow_and_timing": "high"
+        },
+        "quantitative_data": {
+          "sensitivity": {
+            "estimate": null,
+            "ci95": null,
+            "n": null
+          },
+          "specificity": {
+            "estimate": null,
+            "ci95": null,
+            "n": null
+          },
+          "LR+": {
+            "estimate": null,
+            "ci95": null,
+            "n": null
+          },
+          "LR-": {
+            "estimate": null,
+            "ci95": null,
+            "n": null
+          }
+        }
+      },
+      {
+        "pmid": "37042772",
+        "overall_rob": "high",
+        "overall_applicability": "high",
+        "summary": "This study is useful mainly as an analytical and comparative performance evaluation of QIAstat-Dx ME, not as a clean real-world diagnostic-accuracy study, because the sample set is enriched and mixed with dilution/QC material and the reference framework is heterogeneous across targets.",
+        "quadas2_domains": {
+          "patient_selection": "high",
+          "index_test": "unclear",
+          "reference_standard": "unclear",
+          "flow_and_timing": "high"
+        },
+        "quantitative_data": {
+          "sensitivity": {
+            "estimate": null,
+            "ci95": null,
+            "n": null
+          },
+          "specificity": {
+            "estimate": null,
+            "ci95": null,
+            "n": null
+          },
+          "LR+": {
+            "estimate": null,
+            "ci95": null,
+            "n": null
+          },
+          "LR-": {
+            "estimate": null,
+            "ci95": null,
+            "n": null
+          }
+        }
+      },
+      {
+        "pmid": "36980418",
+        "overall_rob": "high",
+        "overall_applicability": "high",
+        "summary": "This study is best interpreted as an analytical performance evaluation with a minimal clinical component, not as a real-world diagnostic-accuracy study, because the evidence base relies mainly on spiked CSF pools and controlled laboratory experiments rather than an unselected clinical cohort.",
+        "quadas2_domains": {
+          "patient_selection": "high",
+          "index_test": "low",
+          "reference_standard": "low",
+          "flow_and_timing": "high"
+        },
+        "quantitative_data": {
+          "sensitivity": {
+            "estimate": null,
+            "ci95": null,
+            "n": null
+          },
+          "specificity": {
+            "estimate": null,
+            "ci95": null,
+            "n": null
+          },
+          "LR+": {
+            "estimate": null,
+            "ci95": null,
+            "n": null
+          },
+          "LR-": {
+            "estimate": null,
+            "ci95": null,
+            "n": null
+          }
+        }
+      }
+    ]
+  },
+  "core_pmids": [
+    {
+      "pmid": "40284728",
+      "overall_rob": "high",
+      "overall_applicability": "high",
+      "summary": "This study is most informative for concordance and conditioned performance in a reference-positive enriched sample set, not for real diagnostic accuracy in an unselected clinical cohort.",
+      "quadas2_domains": {
+        "patient_selection": "high",
+        "index_test": "unclear",
+        "reference_standard": "low",
+        "flow_and_timing": "high"
+      },
+      "quantitative_data": {
+        "sensitivity": {
+          "estimate": null,
+          "ci95": null,
+          "n": null
+        },
+        "specificity": {
+          "estimate": null,
+          "ci95": null,
+          "n": null
+        },
+        "LR+": {
+          "estimate": null,
+          "ci95": null,
+          "n": null
+        },
+        "LR-": {
+          "estimate": null,
+          "ci95": null,
+          "n": null
+        }
+      }
+    },
+    {
+      "pmid": "39892371",
+      "overall_rob": "high",
+      "overall_applicability": "high",
+      "summary": "This study is clinically more relevant than several earlier analytical evaluations because it uses a retrospective cohort of suspected community-acquired meningoencephalitis, but inference for full syndromic diagnostic accuracy remains limited by remnant-sample selection, exclusion of viral cases, retrospective frozen-sample testing, and heterogeneous comparators.",
+      "quadas2_domains": {
+        "patient_selection": "high",
+        "index_test": "unclear",
+        "reference_standard": "unclear",
+        "flow_and_timing": "high"
+      },
+      "quantitative_data": {
+        "sensitivity": {
+          "estimate": null,
+          "ci95": null,
+          "n": null
+        },
+        "specificity": {
+          "estimate": null,
+          "ci95": null,
+          "n": null
+        },
+        "LR+": {
+          "estimate": null,
+          "ci95": null,
+          "n": null
+        },
+        "LR-": {
+          "estimate": null,
+          "ci95": null,
+          "n": null
+        }
+      }
+    },
+    {
+      "pmid": "39410652",
+      "overall_rob": "high",
+      "overall_applicability": "high",
+      "summary": "This study is limited primarily by explicit incorporation bias, because the index test forms part of the process that defines the reference standard. This limitation is different from 40284728, where the main issue was an enriched reference-positive cohort. Here, the design compromises independent estimation of diagnostic accuracy even though the cohort is prospective.",
+      "quadas2_domains": {
+        "patient_selection": "high",
+        "index_test": "unclear",
+        "reference_standard": "high",
+        "flow_and_timing": "high"
+      },
+      "quantitative_data": {
+        "sensitivity": {
+          "estimate": null,
+          "ci95": null,
+          "n": null
+        },
+        "specificity": {
+          "estimate": null,
+          "ci95": null,
+          "n": null
+        },
+        "LR+": {
+          "estimate": null,
+          "ci95": null,
+          "n": null
+        },
+        "LR-": {
+          "estimate": null,
+          "ci95": null,
+          "n": null
+        }
+      }
+    },
+    {
+      "pmid": "38667448",
+      "overall_rob": "high",
+      "overall_applicability": "high",
+      "summary": "This study has a clinically relevant consecutive cohort and directly evaluates QIAstat-Dx ME, but independent diagnostic-accuracy estimation is weakened by delayed testing on frozen residual samples and by a heterogeneous composite reference standard that blends conventional microbiology with clinical diagnosis.",
+      "quadas2_domains": {
+        "patient_selection": "low",
+        "index_test": "high",
+        "reference_standard": "high",
+        "flow_and_timing": "high"
+      },
+      "quantitative_data": {
+        "sensitivity": {
+          "estimate": null,
+          "ci95": null,
+          "n": null
+        },
+        "specificity": {
+          "estimate": null,
+          "ci95": null,
+          "n": null
+        },
+        "LR+": {
+          "estimate": null,
+          "ci95": null,
+          "n": null
+        },
+        "LR-": {
+          "estimate": null,
+          "ci95": null,
+          "n": null
+        }
+      }
+    },
+    {
+      "pmid": "38206519",
+      "overall_rob": "high",
+      "overall_applicability": "high",
+      "summary": "This multicenter study is relatively robust in microbiological reference methods and multicenter execution, but it remains limited for real-world diagnostic-accuracy inference because it uses a retrospective, reference-positive enriched sample set with remnant-volume selection and delayed testing on stored specimens.",
+      "quadas2_domains": {
+        "patient_selection": "high",
+        "index_test": "unclear",
+        "reference_standard": "low",
+        "flow_and_timing": "high"
+      },
+      "quantitative_data": {
+        "sensitivity": {
+          "estimate": null,
+          "ci95": null,
+          "n": null
+        },
+        "specificity": {
+          "estimate": null,
+          "ci95": null,
+          "n": null
+        },
+        "LR+": {
+          "estimate": null,
+          "ci95": null,
+          "n": null
+        },
+        "LR-": {
+          "estimate": null,
+          "ci95": null,
+          "n": null
+        }
+      }
+    },
+    {
+      "pmid": "37702495",
+      "overall_rob": "high",
+      "overall_applicability": "high",
+      "summary": "This study is best interpreted as a multicenter platform-comparison study rather than a real-world diagnostic-accuracy study, because retrospective residual specimens were supplemented with contrived samples and performance was anchored primarily to FilmArray agreement instead of an independent reference standard.",
+      "quadas2_domains": {
+        "patient_selection": "high",
+        "index_test": "low",
+        "reference_standard": "unclear",
+        "flow_and_timing": "high"
+      },
+      "quantitative_data": {
+        "sensitivity": {
+          "estimate": null,
+          "ci95": null,
+          "n": null
+        },
+        "specificity": {
+          "estimate": null,
+          "ci95": null,
+          "n": null
+        },
+        "LR+": {
+          "estimate": null,
+          "ci95": null,
+          "n": null
+        },
+        "LR-": {
+          "estimate": null,
+          "ci95": null,
+          "n": null
+        }
+      }
+    },
+    {
+      "pmid": "37042772",
+      "overall_rob": "high",
+      "overall_applicability": "high",
+      "summary": "This study is useful mainly as an analytical and comparative performance evaluation of QIAstat-Dx ME, not as a clean real-world diagnostic-accuracy study, because the sample set is enriched and mixed with dilution/QC material and the reference framework is heterogeneous across targets.",
+      "quadas2_domains": {
+        "patient_selection": "high",
+        "index_test": "unclear",
+        "reference_standard": "unclear",
+        "flow_and_timing": "high"
+      },
+      "quantitative_data": {
+        "sensitivity": {
+          "estimate": null,
+          "ci95": null,
+          "n": null
+        },
+        "specificity": {
+          "estimate": null,
+          "ci95": null,
+          "n": null
+        },
+        "LR+": {
+          "estimate": null,
+          "ci95": null,
+          "n": null
+        },
+        "LR-": {
+          "estimate": null,
+          "ci95": null,
+          "n": null
+        }
+      }
+    },
+    {
+      "pmid": "36980418",
+      "overall_rob": "high",
+      "overall_applicability": "high",
+      "summary": "This study is best interpreted as an analytical performance evaluation with a minimal clinical component, not as a real-world diagnostic-accuracy study, because the evidence base relies mainly on spiked CSF pools and controlled laboratory experiments rather than an unselected clinical cohort.",
+      "quadas2_domains": {
+        "patient_selection": "high",
+        "index_test": "low",
+        "reference_standard": "low",
+        "flow_and_timing": "high"
+      },
+      "quantitative_data": {
+        "sensitivity": {
+          "estimate": null,
+          "ci95": null,
+          "n": null
+        },
+        "specificity": {
+          "estimate": null,
+          "ci95": null,
+          "n": null
+        },
+        "LR+": {
+          "estimate": null,
+          "ci95": null,
+          "n": null
+        },
+        "LR-": {
+          "estimate": null,
+          "ci95": null,
+          "n": null
+        }
+      }
+    }
+  ]
+}

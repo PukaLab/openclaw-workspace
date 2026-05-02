@@ -207,3 +207,42 @@ Application:
  explícitamente su level antes de ser ejecutable.
 - Cualquier subagente nuevo debe nacer con todas sus tareas etiquetadas.
 - Esta regla es invariante hasta routing v2.0.
+
+## Repository history & operational rule
+
+### History — two parallel lines (resolved 2026-05-02)
+
+Entre el 18 abril y el 02 mayo 2026 el repo tuvo dos historias paralelas sin
+merge-base común: Puka-line (origin/master, firma OpenClaw, estructura plana
+en raíz) y Toxo-line (master local, firma Toxo, estructura anidada bajo
+`workspace/`). El 02 mayo se resolvió a favor de Puka-line por estructura
+coherente con runtime, trabajo más reciente, y firmas del agente operativo.
+Toxo-line preservada íntegra como `archive/local-toxo-line-frozen-2026-05-02`
+(commit `3029187`) y tag homónimo, accesible para auditoría histórica.
+
+### Operational rule — origin/master is the single source of truth
+
+`origin/master` es la única fuente de verdad. Toda sesión —Toxo, Puka, sibling
+agents— empieza con `git fetch origin && git rebase origin/master master`
+antes de cualquier modificación. Commits locales que diverjan de origin sin
+razón documentada son deuda técnica a resolver inmediatamente, no a "mirar
+después".
+
+### GitHub auth — SSH Deploy Keys
+
+Auth via SSH Deploy Keys (par `openclaw_deploy_ed25519` por entorno):
+
+- **host VPS ubuntu**: `/home/ubuntu/.ssh/openclaw_deploy_ed25519`,
+  registrada en GitHub como `vps-host-ubuntu`.
+- **container Puka**: `/data/.ssh/openclaw_deploy_ed25519`,
+  registrada en GitHub como `container-puka`.
+
+Host alias SSH: `github-openclaw`.
+Remote URL canónica: `git@github-openclaw:PukaLab/puka-agent.git`.
+
+**Pendiente**: symlink `/root/.ssh -> /data/.ssh` dentro del container.
+Puka usa `$HOME=/data` pero ssh lee config desde `/etc/passwd` que dice
+`/root`. Workaround temporal: `ssh -F /data/.ssh/config ...`.
+
+No usar PATs en chat. PAT classic `puka-vps-seguro` (1Password) queda como
+fallback hasta confirmar que SSH cubre todos los casos.

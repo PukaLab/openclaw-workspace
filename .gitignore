@@ -22,3 +22,7 @@ send_weekly_report.sh
 subagents/*/__pycache__/
 subagents/*/scripts/__pycache__/
 subagents/*/.bootstrap/
+
+# Backup files
+*.bak
+*.bak.*
